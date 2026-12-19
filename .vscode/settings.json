@@ -1,0 +1,8 @@
+{
+  "markdown.copyFiles.destination": {
+    "src/content/guides/*.md": "/public/images/guides/${documentBaseName}/${fileName}"
+  },
+  "markdown.copyFiles.overwriteBehavior": "nameIncrementally",
+  "markdown.editor.drop.copyIntoWorkspace": "mediaFiles",
+  "markdown.editor.filePaste.copyIntoWorkspace": "mediaFiles"
+}

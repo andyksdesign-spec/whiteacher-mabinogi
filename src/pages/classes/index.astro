@@ -1,0 +1,90 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ClassDirectory from '../../components/ClassDirectory';
+import CommunityFeedbackBar from '../../components/CommunityFeedbackBar.astro';
+
+const classesCol = await getCollection('classes');
+const classes = classesCol.map((c) => c.data);
+
+const classFaqs = [
+  {
+    q: 'Q1. 職業等級 45 等學滿技能後，還要繼續往上升嗎？',
+    badge: '多人實測',
+    a: '要！45 等並不是上限。繼續升職業等級會持續提高職業徽章的「追加攻擊力」，60 等前後會再解鎖被動技能，65 等則可取得專屬稱號。',
+  },
+  {
+    q: 'Q2. 一定要真的換武器去打怪，才能升副職業等級嗎？',
+    badge: '多人實測',
+    a: '不用！打開「選單 → 角色 → 職業」，把右上角的「持有裝備」篩選關閉，就能直接用「精靈的痕跡」幫任意職業升級。1～30 等花費極低（先把各職業點到 25 等拿大師勳章非常划算），升到 40 等約需 3,800～3,900 個痕跡。切記：系統跳通知叫你吃痕跡升級時別順手全餵給主職！',
+  },
+  {
+    q: 'Q3. 「千把劍 6 職」跟「帳號等級 675」可以用分身一起湊嗎？',
+    badge: '多人實測',
+    a: '兩套算法完全不同！「帳號等級 675」可用同伺服器最多 6 隻角色的職業等級合併計算（但重複職業只採最高的那隻，所以分身要錯開練）；而武器符文「千把劍」的 6 個劍類職業（戰士、大劍戰士、劍術士、盜賊、雙刀客、冰霜術士）Lv.40 條件，必須集中在裝上千把劍的「同一隻角色」身上，分身不能代湊。',
+  },
+  {
+    q: 'Q4. 為什麼我練完劍職、裝了千把劍，但「戰力數字」完全沒變？',
+    badge: '多人實測',
+    a: '這是正常機制！角色「戰力（角色分數）」不會把符文被動／條件式效果算進去。請改看角色詳細面板上的「攻擊力」數值，就能清楚確認千把劍 +4%～+24% 攻擊力是否已正確生效。',
+  },
+  {
+    q: 'Q5. 轉職後找不到新職業的「職業徽章」放不了絕招，是 Bug 嗎？',
+    badge: '多人實測',
+    a: '不是 Bug，職業徽章要自己兌換！每個職業升到 25／35／45／55／65 等會各給 1 個「職業大師勳章」（可放共用保管箱給同帳號角色流通），集滿 5 個就能去找 NPC 阿蘭雯兌換 1 個職業徽章。',
+  },
+  {
+    q: 'Q6. 切換回原本職業時，升級獎勵卡會被清空嗎？「可能性」稱號怎麼拿？',
+    badge: '多人實測',
+    a: '已選好的升級獎勵卡組會自動記憶，不需要重選——但換職跳出提示時千萬別順手按「推薦」覆蓋自己的設定。另外「〇〇的可能性」成就只認當初 Lv.25 左右找阿蘭雯轉職那一刻選的職業（不可逆），事後換武器練滿並不會補發。',
+  },
+];
+---
+
+<BaseLayout
+  title="全職業與轉職圖鑑・21 職橫向比較與養成 FAQ"
+  description="《瑪奇 Mobile》台港澳服 6 大系列 20 職（含最新暗黑術士、電擊術士）與韓服未來視「騎士」完整圖鑑，支援橫向比較表、千把劍 6 職篩選與養成避坑 FAQ。"
+>
+  <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+    <header class="mb-8 border-b border-[var(--border-subtle)] pb-6">
+      <span class="status-badge status-tw-live">台港澳服 20 職實裝 · 支援橫向比較表與韓服未來視切換</span>
+      <h1 class="mt-3 text-3xl font-black text-[var(--ink-primary)] sm:text-4xl">
+        職業與轉職圖鑑
+      </h1>
+      <p class="mt-2 max-w-3xl text-sm leading-relaxed text-[var(--ink-secondary)]">
+        涵蓋戰士、弓手、魔法師、治癒師（含 12/16 最新實裝「暗黑術士」）、吟遊詩人與盜賊 6 大系列。可自由切換「卡片」與「橫向比較表」檢視自動／手動適性與查證等級，並一鍵載入符文配裝。
+      </p>
+    </header>
+
+    <ClassDirectory client:load classes={classes} />
+
+    <!-- 職業養成與千把劍避坑 FAQ -->
+    <section id="class-faq" class="mt-14 scroll-mt-24">
+      <div class="mb-5">
+        <span class="text-xs font-bold text-[var(--brand-gold)]">新手到老手最常問的 6 大坑</span>
+        <h2 class="mt-1 text-2xl font-bold text-[var(--ink-primary)]">
+          職業等級、精靈的痕跡與千把劍避坑 FAQ
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+        {
+          classFaqs.map((item) => (
+            <details class="chronicle-card group p-5" open>
+              <summary class="flex cursor-pointer list-none items-start justify-between gap-3 font-bold text-sm text-[var(--ink-primary)]">
+                <span>{item.q}</span>
+                <span class="shrink-0 rounded-full bg-[var(--brand-gold-soft)] px-2 py-0.5 text-[10px] font-bold text-[var(--brand-gold)]">
+                  {item.badge}
+                </span>
+              </summary>
+              <p class="mt-3 border-t border-[var(--border-subtle)] pt-3 text-xs leading-relaxed text-[var(--ink-secondary)]">
+                {item.a}
+              </p>
+            </details>
+          ))
+        }
+      </div>
+    </section>
+
+    <CommunityFeedbackBar contextTitle="職業與轉職圖鑑" />
+  </div>
+</BaseLayout>

@@ -1,0 +1,234 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import YouTubeFacade from '../../components/YouTubeFacade';
+import AssetThumb from '../../components/AssetThumb';
+import CommunityFeedbackBar from '../../components/CommunityFeedbackBar.astro';
+import { SERVER_STATUS_META } from '../../config/site';
+
+export async function getStaticPaths() {
+  const classes = await getCollection('classes');
+  return classes.map((entry) => ({
+    params: { id: entry.data.id },
+    props: { cls: entry.data },
+  }));
+}
+
+const { cls } = Astro.props;
+const [runesCol, videosCol] = await Promise.all([
+  getCollection('runes'),
+  getCollection('videos'),
+]);
+
+const recommendedRunes = cls.recommendedRuneIds
+  .map((id) => runesCol.find((r) => r.data.id === id)?.data)
+  .filter((r): r is NonNullable<typeof r> => Boolean(r));
+
+const relatedVideos = cls.relatedVideoIds
+  .map((id) => videosCol.find((v) => v.data.id === id)?.data)
+  .filter((v): v is NonNullable<typeof v> => Boolean(v));
+
+const status = SERVER_STATUS_META[cls.serverStatus];
+
+const slotLabels = {
+  weapon: '武器',
+  armor: '防具',
+  accessory: '飾品',
+  emblem: '徽章',
+} as const;
+---
+
+<BaseLayout
+  title={`${cls.name} (${cls.krName}) 養成與符文配裝`}
+  description={`${cls.name}（${cls.lineage}・${cls.role}）完整解析：武器防具定位、優缺點、Lv.35 自選箱方向、推薦符文配置與小白老師實戰影片。`}
+>
+  <div class="mx-auto max-w-5xl px-4 py-10 sm:px-6 lg:px-8">
+    <nav class="mb-6 text-xs text-[var(--ink-muted)]">
+      <a href="/" class="hover:text-[var(--brand-emerald)]">首頁</a>
+      <span class="mx-2">/</span>
+      <a href="/classes" class="hover:text-[var(--brand-emerald)]">職業圖鑑</a>
+      <span class="mx-2">/</span>
+      <span class="text-[var(--ink-primary)]">{cls.name}</span>
+    </nav>
+
+    <!-- 職業標頭卡 -->
+    <header class="chronicle-card p-6 sm:p-8">
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="text-xs font-bold text-[var(--brand-emerald)]">{cls.lineage}</span>
+        <span class={`status-badge ${status.badgeClass}`}>{status.label}</span>
+        {
+          cls.countsForThousandSwords && (
+            <span class="rounded-full bg-[var(--brand-gold-soft)] px-2.5 py-0.5 text-xs font-bold text-[var(--brand-gold)]">
+              ✦ 計入千把劍 6 職名單
+            </span>
+          )
+        }
+      </div>
+
+      <div class="mt-3 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-4">
+          <AssetThumb
+            client:load
+            src={cls.icon}
+            alt={`${cls.name} 職業圖示`}
+            fallbackText={cls.name}
+            size="lg"
+            shape="circle"
+            zoomable={true}
+          />
+          <div>
+            <h1 class="text-3xl font-black text-[var(--ink-primary)] sm:text-4xl">
+              {cls.name}
+              <span class="ml-2 font-sans text-lg font-medium text-[var(--ink-muted)]">
+                {cls.krName}
+              </span>
+            </h1>
+            <p class="mt-1.5 text-xs text-[var(--ink-muted)]">{cls.twReleaseNote}</p>
+          </div>
+        </div>
+
+        <a href={`/runes?class=${cls.id}`} class="btn-primary !text-xs">
+          套用到互動配裝板 →
+        </a>
+      </div>
+
+      <p class="mt-4 text-base leading-relaxed text-[var(--ink-secondary)]">{cls.summary}</p>
+
+      <div class="mt-6 grid grid-cols-2 gap-3 border-t border-[var(--border-subtle)] pt-5 sm:grid-cols-4">
+        <div class="chronicle-panel p-3">
+          <span class="text-[11px] font-semibold text-[var(--ink-muted)]">戰鬥定位</span>
+          <p class="mt-1 text-sm font-bold text-[var(--ink-primary)]">{cls.role}</p>
+        </div>
+        <div class="chronicle-panel p-3">
+          <span class="text-[11px] font-semibold text-[var(--ink-muted)]">專屬武器</span>
+          <p class="mt-1 text-sm font-bold text-[var(--ink-primary)]">{cls.weapon}</p>
+        </div>
+        <div class="chronicle-panel p-3">
+          <span class="text-[11px] font-semibold text-[var(--ink-muted)]">偏好防具</span>
+          <p class="mt-1 text-sm font-bold text-[var(--ink-primary)]">{cls.armor}</p>
+        </div>
+        <div class="chronicle-panel p-3">
+          <span class="text-[11px] font-semibold text-[var(--ink-muted)]">操作難度</span>
+          <p class="mt-1 font-mono text-sm font-bold text-[var(--brand-gold)]">
+            {'★'.repeat(cls.difficulty)}{'☆'.repeat(5 - cls.difficulty)}
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <!-- 優缺點分析 -->
+    <section class="mt-8 grid grid-cols-1 gap-5 md:grid-cols-2">
+      <div class="chronicle-card p-6">
+        <h2 class="text-lg font-bold text-[var(--brand-emerald)]">職業優勢</h2>
+        <ul class="mt-3 space-y-2 text-sm leading-relaxed text-[var(--ink-secondary)]">
+          {cls.pros.map((item) => <li class="flex gap-2"><span class="font-bold text-[var(--brand-emerald)]">＋</span><span>{item}</span></li>)}
+        </ul>
+      </div>
+      <div class="chronicle-card p-6">
+        <h2 class="text-lg font-bold text-[var(--brand-crimson)]">需要注意的弱點</h2>
+        <ul class="mt-3 space-y-2 text-sm leading-relaxed text-[var(--ink-secondary)]">
+          {cls.cons.map((item) => <li class="flex gap-2"><span class="font-bold text-[var(--brand-crimson)]">－</span><span>{item}</span></li>)}
+        </ul>
+      </div>
+    </section>
+
+    <!-- 養成與實戰心法 -->
+    <section class="chronicle-card mt-8 p-6">
+      <h2 class="text-xl font-bold text-[var(--ink-primary)]">Lv.35 獎勵箱與實戰養成心法</h2>
+      <div class="mt-3 rounded-xl bg-[var(--brand-gold-soft)] px-4 py-3 text-sm text-[var(--ink-primary)]">
+        <strong class="text-[var(--brand-gold)]">Lv.35 自選優先方向：</strong>
+        {cls.lv35BoxPick}
+      </div>
+      <ul class="mt-4 space-y-2.5 text-sm leading-relaxed text-[var(--ink-secondary)]">
+        {
+          cls.playstyleTips.map((tip, i) => (
+            <li class="flex gap-3">
+              <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[var(--bg-subtle)] font-mono text-xs font-bold text-[var(--brand-emerald)]">
+                {i + 1}
+              </span>
+              <span>{tip}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <!-- 推薦符文清單 -->
+    <section class="mt-8">
+      <div class="mb-4 flex items-center justify-between gap-2">
+        <h2 class="text-xl font-bold text-[var(--ink-primary)]">推薦核心符文配置</h2>
+        <a href={`/runes?class=${cls.id}`} class="text-sm font-semibold text-[var(--brand-emerald)] hover:underline">
+          在配裝板自訂並分享連結 →
+        </a>
+      </div>
+      <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+        {
+          recommendedRunes.map((rune) => (
+            <div class="chronicle-card flex items-start gap-3.5 p-4">
+              <AssetThumb
+                client:load
+                src={rune.icon}
+                alt={`${rune.name} 符文圖示`}
+                fallbackText={rune.name}
+                accentColor="var(--brand-gold)"
+                size="md"
+                zoomable={true}
+              />
+              <div class="min-w-0 flex-1">
+                <div class="flex items-center justify-between gap-2 text-xs">
+                  <span class="font-bold text-[var(--brand-gold)]">
+                    {slotLabels[rune.slot]}符文 · {rune.season}
+                  </span>
+                  <span class={`status-badge ${SERVER_STATUS_META[rune.serverStatus].badgeClass}`}>
+                    {SERVER_STATUS_META[rune.serverStatus].shortLabel}
+                  </span>
+                </div>
+                <h3 class="mt-1 text-base font-bold text-[var(--ink-primary)]">
+                  {rune.name}{' '}
+                  <span class="font-sans text-xs font-normal text-[var(--ink-muted)]">
+                    {rune.krName}
+                  </span>
+                </h3>
+                <p class="mt-1.5 text-xs leading-relaxed text-[var(--ink-secondary)]">{rune.effect}</p>
+              </div>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <!-- 內嵌小白老師相關影片 -->
+    {
+      relatedVideos.length > 0 && (
+        <section class="mt-10">
+          <div class="mb-4 flex items-center justify-between">
+            <h2 class="text-xl font-bold text-[var(--ink-primary)]">
+              小白老師相關實戰影片與 Shorts
+            </h2>
+            <a href="/videos" class="text-xs font-semibold text-[var(--brand-emerald)] hover:underline">
+              看更多影片 →
+            </a>
+          </div>
+          <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
+            {relatedVideos.map((v) => (
+              <article class="chronicle-card p-4">
+                <YouTubeFacade
+                  client:load
+                  videoId={v.id}
+                  title={v.title}
+                  aspect="video"
+                  duration={v.duration}
+                  typeLabel={v.type === 'short' ? 'Shorts' : v.type === 'stream' ? '實況' : '長影片'}
+                />
+                <h3 class="mt-3 font-sans text-sm font-bold text-[var(--ink-primary)]">{v.title}</h3>
+                <p class="mt-1 text-xs text-[var(--ink-secondary)]">{v.summary}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    <CommunityFeedbackBar contextTitle={`職業頁：${cls.name}`} />
+  </div>
+</BaseLayout>

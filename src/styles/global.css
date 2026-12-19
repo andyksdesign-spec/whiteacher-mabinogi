@@ -1,0 +1,314 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ============================================================================
+   愛爾琳奇幻手札設計系統 (Erinn Adventurer's Chronicle Design Tokens)
+   Light: 暖羊皮紙 × 森林翡翠 × 古銅金
+   Dark:  深夜營火黑曜石 × 溫潤鼠尾草綠 × 營火暖金 (絕無暗底紫光)
+   ============================================================================ */
+
+:root {
+  --bg-canvas: #f7f2e8;
+  --bg-surface: #fffdf8;
+  --bg-subtle: #efe7d7;
+  --bg-inset: #e8decb;
+
+  --ink-primary: #221d17;
+  --ink-secondary: #584d3f;
+  --ink-muted: #7d705e;
+
+  --brand-emerald: #1c664e;
+  --brand-emerald-hover: #144d3b;
+  --brand-emerald-soft: rgba(28, 102, 78, 0.1);
+
+  --brand-gold: #a97021;
+  --brand-gold-soft: rgba(181, 124, 42, 0.14);
+  --brand-crimson: #bd3b30;
+  --brand-crimson-soft: rgba(189, 59, 48, 0.11);
+
+  --border-subtle: rgba(110, 88, 56, 0.16);
+  --border-strong: rgba(110, 88, 56, 0.3);
+
+  --shadow-card: 0 1px 2px rgba(45, 34, 18, 0.05), 0 8px 24px -12px rgba(45, 34, 18, 0.12);
+  --shadow-hover: 0 4px 12px rgba(45, 34, 18, 0.08), 0 16px 32px -14px rgba(45, 34, 18, 0.16);
+
+  /* 符文稀有度語意色 */
+  --rarity-mythic: #b84a1e;
+  --rarity-legendary: #b57718;
+  --rarity-epic: #2c6e8a;
+  --rarity-rare: #2c7a56;
+}
+
+.dark {
+  --bg-canvas: #141715;
+  --bg-surface: #1d221f;
+  --bg-subtle: #252b27;
+  --bg-inset: #101311;
+
+  --ink-primary: #f2ece1;
+  --ink-secondary: #c0b7a8;
+  --ink-muted: #938a7c;
+
+  --brand-emerald: #44b58d;
+  --brand-emerald-hover: #5ac8a0;
+  --brand-emerald-soft: rgba(68, 181, 141, 0.14);
+
+  --brand-gold: #e2aa54;
+  --brand-gold-soft: rgba(226, 170, 84, 0.15);
+  --brand-crimson: #e4665b;
+  --brand-crimson-soft: rgba(228, 102, 91, 0.16);
+
+  --border-subtle: rgba(224, 206, 176, 0.12);
+  --border-strong: rgba(224, 206, 176, 0.24);
+
+  --shadow-card: 0 2px 6px rgba(0, 0, 0, 0.32), 0 10px 26px -12px rgba(0, 0, 0, 0.48);
+  --shadow-hover: 0 6px 16px rgba(0, 0, 0, 0.4), 0 18px 36px -14px rgba(0, 0, 0, 0.56);
+
+  --rarity-mythic: #ef7c4d;
+  --rarity-legendary: #eab349;
+  --rarity-epic: #5ab1d4;
+  --rarity-rare: #52c28e;
+}
+
+@layer base {
+  html {
+    font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: var(--bg-canvas);
+    background-image:
+      radial-gradient(ellipse 90% 50% at 50% -10%, rgba(181, 124, 42, 0.08), transparent 60%),
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.028'/%3E%3C/svg%3E");
+    color: var(--ink-primary);
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .dark body {
+    background-image:
+      radial-gradient(ellipse 80% 45% at 50% -10%, rgba(68, 181, 141, 0.07), transparent 60%),
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Noto Serif TC", Georgia, serif;
+    letter-spacing: -0.01em;
+  }
+
+  code, pre, .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
+
+/* 基礎手札卡片與元件樣式 */
+.chronicle-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  border-radius: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.chronicle-card-interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--border-strong);
+}
+
+.chronicle-panel {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.875rem;
+}
+
+/* 官方合作夥伴燙金印記 */
+.partner-seal {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--brand-gold);
+  background-color: var(--brand-gold-soft);
+  border: 1px solid rgba(181, 124, 42, 0.32);
+}
+
+/* 伺服器狀態標籤 */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 9999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.status-tw-live {
+  background-color: var(--brand-emerald-soft);
+  color: var(--brand-emerald);
+}
+
+.status-tw-adjusted {
+  background-color: var(--brand-gold-soft);
+  color: var(--brand-gold);
+}
+
+.status-kr-upcoming {
+  background-color: var(--brand-crimson-soft);
+  color: var(--brand-crimson);
+}
+
+/* 按鈕系統 */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.25rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  font-size: 0.925rem;
+  background-color: var(--brand-emerald);
+  color: #fffdf8;
+  transition: background-color 0.18s ease, transform 0.15s ease;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: var(--brand-emerald-hover);
+}
+
+.dark .btn-primary {
+  color: #0e1612;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.15rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  font-size: 0.925rem;
+  background-color: var(--bg-surface);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-strong);
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background-color: var(--bg-subtle);
+}
+
+.btn-youtube {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.25rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  font-size: 0.925rem;
+  background-color: var(--brand-crimson);
+  color: #ffffff;
+  transition: filter 0.18s ease, transform 0.15s ease;
+  cursor: pointer;
+}
+
+.btn-youtube:hover {
+  filter: brightness(1.08);
+}
+
+/* 攻略內文排版覆寫 */
+.prose-chronicle {
+  color: var(--ink-primary);
+  line-height: 1.85;
+}
+
+.prose-chronicle h2,
+.prose-chronicle h3,
+.prose-chronicle h4 {
+  color: var(--ink-primary);
+  font-family: "Noto Serif TC", Georgia, serif;
+  scroll-margin-top: 5.5rem;
+}
+
+.prose-chronicle p,
+.prose-chronicle li {
+  color: var(--ink-secondary);
+}
+
+.prose-chronicle strong {
+  color: var(--ink-primary);
+}
+
+.prose-chronicle a {
+  color: var(--brand-emerald);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.prose-chronicle blockquote {
+  border-left: 3px solid var(--brand-gold);
+  background-color: var(--bg-subtle);
+  padding: 0.85rem 1.15rem;
+  border-radius: 0 0.75rem 0.75rem 0;
+  color: var(--ink-primary);
+  font-style: normal;
+}
+
+.prose-chronicle table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.92rem;
+}
+
+.prose-chronicle th {
+  background-color: var(--bg-subtle);
+  color: var(--ink-primary);
+  text-align: left;
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--border-strong);
+}
+
+.prose-chronicle td {
+  padding: 0.6rem 0.85rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.prose-chronicle img {
+  border-radius: 0.875rem;
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-card);
+  margin: 1.5rem auto;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.prose-chronicle img:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* 橫向滑動條隱藏 (Shorts 快看列) */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

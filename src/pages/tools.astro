@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ToolsHubApp from '../components/ToolsHubApp';
+import CommunityFeedbackBar from '../components/CommunityFeedbackBar.astro';
+---
+
+<BaseLayout
+  title="實用計算器：交易所損益與 9/9 寶石鍊金術"
+  description="《瑪奇 Mobile》台港澳服實用試算工具：交易所實收、材料成本、損益兩平與三種保證金情境試算，以及 9/9 官方新配方星光稜晶／星光稜晶 S 瓶頸材料計算器。"
+>
+  <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+    <header class="mb-8 border-b border-[var(--border-subtle)] pb-6">
+      <span class="status-badge status-tw-live">純瀏覽器本地運算 · 明確標示官方規則與資料邊界</span>
+      <h1 class="mt-3 text-3xl font-black text-[var(--ink-primary)] sm:text-4xl">
+        冒險者實用計算器工具箱
+      </h1>
+      <p class="mt-2 max-w-3xl text-sm leading-relaxed text-[var(--ink-secondary)]">
+        整合台服最常算錯虧錢的兩大系統：上架交易所前先算實收與損益平衡價，合成星光稜晶前先算左右半組數與卡關瓶頸石，不臆測未公開機率、不踩不可逆資源陷阱。
+      </p>
+    </header>
+
+    <ToolsHubApp client:load />
+
+    <CommunityFeedbackBar contextTitle="實用計算器工具箱" />
+  </div>
+</BaseLayout>

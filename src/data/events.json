@@ -1,0 +1,60 @@
+{
+  "events": [
+    {
+      "id": "dark-mage-growth-202612",
+      "title": "新職業「暗黑術士」培育活動：達標送 ★8 傳說防具符文箱",
+      "category": "改版福利",
+      "evidenceLevel": "official",
+      "deadlineIso": "2027-01-13T05:59:00+08:00",
+      "deadlineNote": "2027/01/13 05:59（台灣時間）",
+      "summary": "培育 12/16 實裝的治癒師系第 4 轉職「暗黑術士」，可領取 ★8 傳說防具符文箱、時裝票券、史詩鍊金術再燃燒催化劑與 ★6 附魔卷軸：狐狸。",
+      "href": "/guides/dark-mage-s1-build-guide"
+    },
+    {
+      "id": "winter-festival-202612",
+      "title": "冬季慶典出席與雪人商店：登入 4 天送妖精時裝、刷本換喵腳掌印章",
+      "category": "季節活動",
+      "evidenceLevel": "official",
+      "deadlineIso": "2027-01-06T05:59:00+08:00",
+      "deadlineNote": "2027/01/06 05:59（台灣時間）",
+      "summary": "期間累計出席 4 天即領冬季慶典妖精時裝套組；通關地下城與狩獵場收集冬季喵腳掌印章，記得在活動結束前到雪人商店兌換完畢。",
+      "href": "/tracker"
+    },
+    {
+      "id": "weekly-abyss-raid-cutoff",
+      "title": "本週深淵三本＋格里斯貝恩＋白魅魔＋茉莉傳說符文兌換",
+      "category": "每週重置",
+      "evidenceLevel": "official",
+      "deadlineIso": "weekly_monday_0600",
+      "deadlineNote": "每週一 06:00（台灣時間）",
+      "summary": "格里斯貝恩各難度共用每角色每週 1 次通關獎勵，要打高難者請勿先用掉入門次數；白魅魔與小格分開計算。",
+      "href": "/guides/abyss-and-weekly-raid-guide"
+    }
+  ],
+  "pitfalls": [
+    {
+      "id": "pitfall-enchant",
+      "title": "附魔覆蓋與分解防損",
+      "evidenceLevel": "official",
+      "detail": "附魔覆蓋會直接替換原基本效果，材料裝備的附魔不會隨性能改善繼承，分解也不返還卷軸；符文催化劑順序為「武器＞防具＞飾品＞徽章」，按確認前務必看預覽。"
+    },
+    {
+      "id": "pitfall-traces",
+      "title": "「精靈的痕跡」別順手全餵給主職",
+      "evidenceLevel": "verified",
+      "detail": "主職平常打怪就會自動升級！若打算湊「千把劍」6 個劍職 Lv.40（每職約需 3,800～3,900 個痕跡），建議把痕跡留給副職，在選單→角色→職業關閉「持有裝備」直接升級。"
+    },
+    {
+      "id": "pitfall-trade-appraise",
+      "title": "裝備「鑑定後」會立刻失去交易資格",
+      "evidenceLevel": "verified",
+      "detail": "未鑑定時顯示可交易的裝備，一旦鑑定就會變成無法上架交易所！打算賣錢的掉落物請先別手滑鑑定，並留意遊戲內標記。"
+    },
+    {
+      "id": "pitfall-gem-909",
+      "title": "9/9 改版後別再照舊圖先合三重石英／暗光石",
+      "evidenceLevel": "official",
+      "detail": "9/9 後直接用「3 種不同色粗糙石 S ＋ 黑曜石 S ＋ 鑽石 S」就能直合粗糙星光稜晶 S；舊有菁英以上非星光石無法鍊金，需用道具卡「轉換」。"
+    }
+  ]
+}

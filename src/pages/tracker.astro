@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AltTrackerApp from '../components/AltTrackerApp';
+import CommunityFeedbackBar from '../components/CommunityFeedbackBar.astro';
+---
+
+<BaseLayout
+  title="每日／每週與分身日課追蹤器"
+  description="《瑪奇 Mobile》台港澳服專用日課與週常追蹤工具：精準依每日 06:00 與每週一 06:00（UTC+8）倒數並自動歸零，支援多角色分身矩陣與跨裝置備份碼。"
+>
+  <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+    <header class="mb-8 border-b border-[var(--border-subtle)] pb-6">
+      <span class="status-badge status-tw-live">免登入本地儲存 · 支援備份碼跨裝置同步</span>
+      <h1 class="mt-3 text-3xl font-black text-[var(--ink-primary)] sm:text-4xl">
+        每日／每週與分身追蹤器
+      </h1>
+      <p class="mt-2 max-w-3xl text-sm leading-relaxed text-[var(--ink-secondary)]">
+        為本尊與分身管理深淵三本、8 人小格、4 人白魅魔、茉莉每週傳說符文與每日銀幣消耗。所有資料存在瀏覽器本地，過了台港澳服重置線（06:00 UTC+8）自動幫你歸零！
+      </p>
+    </header>
+
+    <AltTrackerApp client:load />
+
+    <CommunityFeedbackBar contextTitle="每日／每週與分身追蹤器" />
+  </div>
+</BaseLayout>

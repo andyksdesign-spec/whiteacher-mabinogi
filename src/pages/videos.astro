@@ -1,0 +1,53 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import VideoHub from '../components/VideoHub';
+import CommunityFeedbackBar from '../components/CommunityFeedbackBar.astro';
+import { SITE_CONFIG } from '../config/site';
+
+const videosCol = await getCollection('videos');
+const videos = videosCol
+  .map((v) => v.data)
+  .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+---
+
+<BaseLayout
+  title="小白老師影音攻略館"
+  description="彙整 NEXON 官方合作夥伴「小白老師」所有《瑪奇 Mobile》YouTube Shorts、深度機制長影片與改版實況紀錄，依遊戲系統分類並支援站內即時播放。"
+>
+  <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+    <header class="mb-8 flex flex-col justify-between gap-4 border-b border-[var(--border-subtle)] pb-6 md:flex-row md:items-end">
+      <div>
+        <span class="partner-seal">✦ {SITE_CONFIG.creator.partnerBadge} · 影音專區</span>
+        <h1 class="mt-3 text-3xl font-black text-[var(--ink-primary)] sm:text-4xl">
+          小白老師影音攻略館
+        </h1>
+        <p class="mt-2 max-w-2xl text-sm leading-relaxed text-[var(--ink-secondary)]">
+          一次整理所有《瑪奇 Mobile》60 秒 Shorts 快看技巧、深淵與團本長片解析及改版直播存檔。站內採用輕量點擊播放，滑起來一樣順暢。
+        </p>
+      </div>
+      <div class="flex shrink-0 flex-wrap gap-2.5">
+        <a
+          href={SITE_CONFIG.creator.youtubeSubscribeUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-youtube !text-xs"
+        >
+          訂閱 {SITE_CONFIG.creator.handle}
+        </a>
+        <a
+          href={SITE_CONFIG.creator.playlistUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-secondary !text-xs"
+        >
+          YouTube 完整清單 ↗
+        </a>
+      </div>
+    </header>
+
+    <VideoHub client:load videos={videos} />
+
+    <CommunityFeedbackBar contextTitle="小白老師影音攻略館" />
+  </div>
+</BaseLayout>

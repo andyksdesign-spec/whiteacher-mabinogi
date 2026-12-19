@@ -1,0 +1,44 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import GuidesIndexApp from '../../components/GuidesIndexApp';
+import CommunityFeedbackBar from '../../components/CommunityFeedbackBar.astro';
+
+const guidesCol = await getCollection('guides');
+const guides = guidesCol
+  .sort((a, b) => b.data.updatedAt.localeCompare(a.data.updatedAt))
+  .map((g) => ({
+    slug: g.id,
+    title: g.data.title,
+    description: g.data.description,
+    category: g.data.category,
+    serverStatus: g.data.serverStatus,
+    patchNote: g.data.patchNote,
+    updatedAt: g.data.updatedAt,
+    author: g.data.author,
+    tags: g.data.tags,
+    readingMinutes: g.data.readingMinutes,
+    hasVideos: g.data.relatedVideoIds.length > 0,
+  }));
+---
+
+<BaseLayout
+  title="攻略文章中心"
+  description="小白老師整理的《瑪奇 Mobile》系統化圖文攻略：新手第一天入坑、12/16 暗黑術士 S1 配裝、千把劍 6 職避坑、深淵與團本每週進度與台韓版本前瞻。"
+>
+  <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+    <header class="mb-8 border-b border-[var(--border-subtle)] pb-6">
+      <span class="status-badge status-tw-live">圖文攻略 ＋ 對應影片雙向互嵌</span>
+      <h1 class="mt-3 text-3xl font-black text-[var(--ink-primary)] sm:text-4xl">
+        攻略文章中心
+      </h1>
+      <p class="mt-2 max-w-3xl text-sm leading-relaxed text-[var(--ink-secondary)]">
+        所有攻略皆明確標註適用版本，並在文內嵌入小白老師對應的實戰影片與 Shorts，讓你快速查文字重點、同時看影片示範。
+      </p>
+    </header>
+
+    <GuidesIndexApp client:load guides={guides} />
+
+    <CommunityFeedbackBar contextTitle="攻略文章中心" />
+  </div>
+</BaseLayout>

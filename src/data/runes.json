@@ -1,0 +1,594 @@
+[
+  {
+    "id": "thousand-swords",
+    "name": "千把劍",
+    "krName": "천 자루 검",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "依特定 6 個劍類職業達標等級提升攻擊力，每練滿 1 職（Lv.40）提供 +4%，最多疊滿 6 職提供 +24% 攻擊力（攻擊力亦會同步提升治療量）。",
+    "triggerNote": "需將戰士、大劍戰士、劍術士、盜賊、雙刀客、冰霜術士（沒錯，冰法也算！）練至指定職業等級。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "ice-mage",
+      "rogue",
+      "dual-blade",
+      "healer",
+      "mage",
+      "monk"
+    ],
+    "tags": [
+      "攻擊力",
+      "全職通用",
+      "中後期畢業",
+      "千劍6職"
+    ],
+    "source": "深淵商店每週碎片兌換／高階傳說符文合成",
+    "icon": "/images/runes/thousand-swords.webp"
+  },
+  {
+    "id": "sword-dance-plus",
+    "name": "劍舞+",
+    "krName": "검무+",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "連續命中敵人時快速疊加傷害增幅層數，適合高頻多段攻擊與爆發職業作為 S1 開荒主力武器符文。",
+    "triggerNote": "連擊頻率越高暖機越快，與雙劍、劍術士及暗黑術士相性極佳。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "swordmaster",
+      "dual-blade",
+      "rogue"
+    ],
+    "tags": [
+      "連擊",
+      "S1開荒",
+      "多段輸出"
+    ],
+    "source": "深淵掉落／傳說武器符文合成"
+  },
+  {
+    "id": "crystal-core",
+    "name": "結晶",
+    "krName": "결정의 검",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "穩定提高技能傷害與常駐攻擊倍率，無嚴苛前置門檻，是千把劍尚未練滿 6 職前極佳的過渡與主力武器符文。",
+    "triggerNote": "無職業等級門檻，剛進深淵開荒即可馬上發揮完整戰力。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "archer",
+      "crossbow",
+      "lightning-mage",
+      "dancer",
+      "musician"
+    ],
+    "tags": [
+      "S1開荒",
+      "穩定增傷",
+      "遠程法系"
+    ],
+    "source": "深淵地下城／符文合成"
+  },
+  {
+    "id": "tyrant-fang",
+    "name": "暴君",
+    "krName": "폭군",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "大幅強化高倍率爆發技能與強擊傷害，在短時間爆發窗口（如黃昏時刻、滿蓄力狙擊）收益極高。",
+    "triggerNote": "搭配團隊破防期或大招爆發軸使用效益最佳。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "fire-mage",
+      "longbow",
+      "fighter",
+      "greatsword"
+    ],
+    "tags": [
+      "強擊",
+      "單輪爆發",
+      "S1開荒"
+    ],
+    "source": "團隊副本／傳說符文合成"
+  },
+  {
+    "id": "soul-reaper",
+    "name": "靈魂收割者",
+    "krName": "영혼 수확자",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "兼顧攻擊力與技能循環效益，深受治癒師、祭司與吟遊詩人在單刷白魅魔與高壓副本時青睞。",
+    "triggerNote": "攻擊力提升可直接轉化為治療量，讓輔助職單人通關更輕鬆。",
+    "recommendedClassIds": [
+      "healer",
+      "priest",
+      "bard"
+    ],
+    "tags": [
+      "輔助推薦",
+      "單刷續航",
+      "治療增益"
+    ],
+    "source": "深淵地下城／茉莉每週商店"
+  },
+  {
+    "id": "rock-blade",
+    "name": "岩石刀刃（未來視）",
+    "krName": "바위 칼날",
+    "slot": "weapon",
+    "rarity": "mythic",
+    "serverStatus": "kr_upcoming",
+    "season": "S2",
+    "effect": "韓服 S2 進階武器符文，提供高額進階最終傷害與重擊穿透，為暗黑術士與近戰輸出後期升級目標。",
+    "triggerNote": "韓服 S2 賽季開放，實際數值與中文譯名以台服屆時公告為準。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "knight",
+      "greatsword",
+      "swordmaster"
+    ],
+    "tags": [
+      "S2進階",
+      "韓服未來視",
+      "最終傷害"
+    ],
+    "source": "韓服 S2 高難深淵與團隊副本"
+  },
+  {
+    "id": "overwhelming-power",
+    "name": "壓倒性力量",
+    "krName": "압도적인 힘",
+    "slot": "armor",
+    "rarity": "legendary",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "「覺醒套裝」核心防具符文之一，直接拉高攻擊力與技能威力，幾乎適用於所有輸出與半輸出職業。",
+    "triggerNote": "常與「細膩手法」搭配組成 S1 開荒最穩定的覺醒防具組合。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "warrior",
+      "greatsword",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "crossbow",
+      "longbow",
+      "fighter",
+      "healer",
+      "monk"
+    ],
+    "tags": [
+      "覺醒套裝",
+      "攻擊力",
+      "泛用畢業"
+    ],
+    "source": "深淵掉落／傳說防具符文箱"
+  },
+  {
+    "id": "delicate-craft",
+    "name": "細膩手法",
+    "krName": "섬세한 손길",
+    "slot": "armor",
+    "rarity": "legendary",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "提升連擊觸發效率、暴擊穩定度與手感流暢度，與「壓倒性力量」並列 S1 覺醒防具組雙壁。",
+    "triggerNote": "極度適合高頻連擊職（劍術士、弓手、電法、雙刀客、吟遊詩人）。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "swordmaster",
+      "greatsword",
+      "archer",
+      "fire-mage",
+      "lightning-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "dual-blade",
+      "priest"
+    ],
+    "tags": [
+      "覺醒套裝",
+      "手感循環",
+      "連擊暴擊"
+    ],
+    "source": "深淵掉落／傳說防具符文箱"
+  },
+  {
+    "id": "eternal-vow",
+    "name": "永恆",
+    "krName": "영원",
+    "slot": "armor",
+    "rarity": "legendary",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "「缺陷套裝」核心防具符文，在持續戰鬥中穩定累積常駐增傷與續航優勢，長線團本表現優異。",
+    "triggerNote": "可與「無法者」搭配走缺陷套高上限路線，也深受法師與輔助愛用。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "warrior",
+      "longbow",
+      "mage",
+      "ice-mage",
+      "healer",
+      "priest",
+      "monk",
+      "bard",
+      "musician"
+    ],
+    "tags": [
+      "缺陷套裝",
+      "長線團本",
+      "常駐增益"
+    ],
+    "source": "團隊副本／傳說防具符文合成"
+  },
+  {
+    "id": "outlaw-edge",
+    "name": "無法者",
+    "krName": "무법자",
+    "slot": "armor",
+    "rarity": "legendary",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "「缺陷套裝」高風險高回報輸出防具符文，放大爆發期的傷害上限，適合操作熟練的輸出玩家。",
+    "triggerNote": "搭配「永恆」組缺陷套裝，適合深淵競速與團本高輸出位。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "archer",
+      "crossbow",
+      "lightning-mage",
+      "dancer",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "缺陷套裝",
+      "高上限",
+      "競速輸出"
+    ],
+    "source": "團隊副本／高階防具符文合成"
+  },
+  {
+    "id": "dragon-slayer",
+    "name": "屠龍者（未來視）",
+    "krName": "드래곤 슬레이어",
+    "slot": "armor",
+    "rarity": "mythic",
+    "serverStatus": "kr_upcoming",
+    "season": "S2",
+    "effect": "韓服 S2 頂級首領戰防具符文，針對團隊首領提供大幅最終傷害加成與生存抗性。",
+    "triggerNote": "韓服 S2 實裝內容，常與交錯的鎖鏈、蛋白石聖杯並列進階配裝。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "knight",
+      "swordmaster",
+      "lightning-mage"
+    ],
+    "tags": [
+      "S2進階",
+      "韓服未來視",
+      "團本特化"
+    ],
+    "source": "韓服 S2 團隊副本掉落"
+  },
+  {
+    "id": "roar-onslaught",
+    "name": "咆哮・猛攻",
+    "krName": "포효 맹공",
+    "slot": "accessory",
+    "rarity": "epic",
+    "serverStatus": "tw_adjusted",
+    "serverNote": "台服 9/9 調整突擊即時最大蓄力觸發",
+    "season": "S1",
+    "effect": "戰士專屬飾品符文組合，強化戰吼增益與突擊最大蓄力斬擊，顯著改善近戰起手節奏。",
+    "triggerNote": "台服 9/9 改版後突擊可即時觸發最大蓄力效果，實戰流暢度大增。",
+    "recommendedClassIds": [
+      "warrior"
+    ],
+    "tags": [
+      "戰士專屬",
+      "Lv.35自選推薦",
+      "台服調整"
+    ],
+    "source": "Lv.35 職業獎勵箱／飾品符文合成"
+  },
+  {
+    "id": "whirlwind-cleave",
+    "name": "迴旋・反擊",
+    "krName": "회전 반격",
+    "slot": "accessory",
+    "rarity": "epic",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "大劍戰士核心飾品符文，提升迴旋斬範圍與反擊傷害倍率，清群怪與硬扛換血必備。",
+    "triggerNote": "自動掛機推迴旋，手操抓反擊可搭彈力／會心。",
+    "recommendedClassIds": [
+      "greatsword"
+    ],
+    "tags": [
+      "大劍專屬",
+      "Lv.35自選推薦",
+      "範圍爆發"
+    ],
+    "source": "Lv.35 職業獎勵箱／深層地下城"
+  },
+  {
+    "id": "fierce-pierce",
+    "name": "猛烈・貫穿",
+    "krName": "맹렬 관통",
+    "slot": "accessory",
+    "rarity": "epic",
+    "serverStatus": "tw_adjusted",
+    "season": "S1",
+    "effect": "劍術士核心飾品符文，強化貫穿連段與舞姬流派爆發，讓手操連擊傷害倍增。",
+    "triggerNote": "搭配 12/16 劍術士技能強化後表現更為出色。",
+    "recommendedClassIds": [
+      "swordmaster"
+    ],
+    "tags": [
+      "劍術士專屬",
+      "Lv.35自選推薦",
+      "連段爆發"
+    ],
+    "source": "Lv.35 職業獎勵箱／飾品符文合成"
+  },
+  {
+    "id": "falcon-agility",
+    "name": "脫逃・獵鷹",
+    "krName": "탈출 매의 눈",
+    "slot": "accessory",
+    "rarity": "epic",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "弓手核心飾品符文，提供脫逃反擊致命加成與獵鷹疊層增益，維持高速風箏輸出。",
+    "triggerNote": "第三顆飾品可依手感補「敏捷」或「輕盈」。",
+    "recommendedClassIds": [
+      "archer"
+    ],
+    "tags": [
+      "弓手專屬",
+      "Lv.35自選推薦",
+      "機動風箏"
+    ],
+    "source": "Lv.35 職業獎勵箱／深層地下城"
+  },
+  {
+    "id": "chain-shock",
+    "name": "妨礙・連鎖感電",
+    "krName": "방해 연쇄 감전",
+    "slot": "accessory",
+    "rarity": "epic",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "弩手核心飾品符文，觸發連鎖弩箭與感電追加傷害，大幅拉高單體與小範圍 DPS。",
+    "triggerNote": "搭配反轉刻印能最大化連射爆發期。",
+    "recommendedClassIds": [
+      "crossbow"
+    ],
+    "tags": [
+      "弩手專屬",
+      "Lv.35自選推薦",
+      "感電連鎖"
+    ],
+    "source": "Lv.35 職業獎勵箱／飾品符文合成"
+  },
+  {
+    "id": "sonic-shatter",
+    "name": "破碎・超音波",
+    "krName": "파쇄 초음파",
+    "slot": "accessory",
+    "rarity": "epic",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "長弓兵核心飾品符文，強化超音波箭破甲與內傷持續傷害，提升遠距狙擊斬殺線。",
+    "triggerNote": "可再搭配集中或堅韌維持蓄力穩定度。",
+    "recommendedClassIds": [
+      "longbow"
+    ],
+    "tags": [
+      "長弓兵專屬",
+      "Lv.35自選推薦",
+      "破防狙擊"
+    ],
+    "source": "Lv.35 職業獎勵箱／飾品符文合成"
+  },
+  {
+    "id": "meteor-avalanche",
+    "name": "山崩・隕石",
+    "krName": "산사태 메테오",
+    "slot": "accessory",
+    "rarity": "epic",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "魔法師核心飾品符文，增強隕石墜落範圍與冰刺聯動傷害，打本清怪效率極高。",
+    "triggerNote": "另一主流配法可選擇山崩＋增幅。",
+    "recommendedClassIds": [
+      "mage"
+    ],
+    "tags": [
+      "魔法師專屬",
+      "Lv.35自選推薦",
+      "範圍法術"
+    ],
+    "source": "Lv.35 職業獎勵箱／飾品符文合成"
+  },
+  {
+    "id": "ember-eruption",
+    "name": "火力・餘燼噴發",
+    "krName": "화력 잔불 분출",
+    "slot": "accessory",
+    "rarity": "epic",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "火焰術士核心飾品符文，縮短噴發與火柱冷卻並引爆餘燼，將持續灼燒轉為瞬間爆發。",
+    "triggerNote": "火柱流派必備核心，顯著改善法術循環。",
+    "recommendedClassIds": [
+      "fire-mage"
+    ],
+    "tags": [
+      "火法專屬",
+      "Lv.35自選推薦",
+      "灼燒引爆"
+    ],
+    "source": "Lv.35 職業獎勵箱／飾品符文合成"
+  },
+  {
+    "id": "winter-aurora",
+    "name": "寒冬・極光冰劍",
+    "krName": "혹한 오로라 빙검",
+    "slot": "accessory",
+    "rarity": "epic",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "冰霜術士核心飾品符文，同時強化極光範圍凍結、冰劍輸出與北風護盾覆蓋。",
+    "triggerNote": "S1 冰法最泛用的三件飾品核心方向，攻守兼備。",
+    "recommendedClassIds": [
+      "ice-mage"
+    ],
+    "tags": [
+      "冰法專屬",
+      "Lv.35自選推薦",
+      "護盾控場"
+    ],
+    "source": "Lv.35 職業獎勵箱／飾品符文合成"
+  },
+  {
+    "id": "thunder-conduit",
+    "name": "雷鳴・力場導管",
+    "krName": "뇌명 역장 도관",
+    "slot": "accessory",
+    "rarity": "epic",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "電擊術士核心飾品符文，強化落雷連鎖與雷電力場導管效應，極致縮短循環冷卻。",
+    "triggerNote": "9/9 電擊術士實裝後最主流的飾品三件套路線。",
+    "recommendedClassIds": [
+      "lightning-mage"
+    ],
+    "tags": [
+      "電法專屬",
+      "Lv.35自選推薦",
+      "技能循環"
+    ],
+    "source": "Lv.35 職業獎勵箱／飾品符文合成"
+  },
+  {
+    "id": "suppression-seal",
+    "name": "壓抑刻印",
+    "krName": "억압의 각인",
+    "slot": "accessory",
+    "rarity": "epic",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "改變治癒師「幻痛」技能形態與輔助效益，搭配靈魂收割者可同時兼顧治療量與補傷害。",
+    "triggerNote": "純補流與半輸出流差異關鍵，入手前請確認自己習慣的技能形態。",
+    "recommendedClassIds": [
+      "healer",
+      "priest"
+    ],
+    "tags": [
+      "治癒系專屬",
+      "技能改質",
+      "團本實用"
+    ],
+    "source": "Lv.35 職業獎勵箱／飾品符文合成"
+  },
+  {
+    "id": "astonish-cycle",
+    "name": "驚異",
+    "krName": "경이",
+    "slot": "accessory",
+    "rarity": "epic",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "盜賊質變級核心飾品符文，大幅縮短關鍵技能冷卻並重置循環，讓匕首連招不斷檔。",
+    "triggerNote": "主玩盜賊強烈建議第一優先鎖定此符文。",
+    "recommendedClassIds": [
+      "rogue"
+    ],
+    "tags": [
+      "盜賊必備",
+      "循環質變",
+      "Lv.35自選推薦"
+    ],
+    "source": "Lv.35 職業獎勵箱／飾品符文合成"
+  },
+  {
+    "id": "distant-light",
+    "name": "遙遠之光",
+    "krName": "아득한 빛",
+    "slot": "emblem",
+    "rarity": "legendary",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "effect": "S1 開荒全職業最穩健的萬金油徽章符文，提供穩定常駐攻擊與技能增益，過渡期與開荒首選。",
+    "triggerNote": "無論暗黑術士、冰法、戰士或輔助職，S1 第一顆徽章選遙遠之光絕不踩雷。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1必備徽章",
+      "全職通用",
+      "常駐增益"
+    ],
+    "source": "深淵每週獎勵／徽章符文合成"
+  },
+  {
+    "id": "liberation-emblem",
+    "name": "解放（未來視）",
+    "krName": "해방",
+    "slot": "emblem",
+    "rarity": "mythic",
+    "serverStatus": "kr_upcoming",
+    "season": "S2",
+    "effect": "韓服 S2 高階進階徽章符文（與永恆之夜、褪色之星並列），大幅解放終極大招與爆發期傷害上限。",
+    "triggerNote": "韓服 S2 實裝內容，建議等台服 S2 開啟前預留合成資源。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "knight",
+      "lightning-mage",
+      "ice-mage",
+      "swordmaster"
+    ],
+    "tags": [
+      "S2進階",
+      "韓服未來視",
+      "爆發徽章"
+    ],
+    "source": "韓服 S2 高階深淵與團本"
+  }
+]

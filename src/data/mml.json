@@ -1,0 +1,104 @@
+[
+  {
+    "id": "tir-chonaill-breeze",
+    "title": "堤爾克那的晨風",
+    "subtitle": "原創愛爾琳凱爾特田園三軌小品",
+    "composer": "小白老師愛爾琳工坊（原創公有譜）",
+    "category": "愛爾琳原創風",
+    "recommendedInstrument": "lute",
+    "tempo": 108,
+    "difficulty": "入門",
+    "description": "以凱爾特五聲音階編寫的溫暖田園旋律，非常適合在杜巴頓廣場營火旁或 My Home 小屋裡用魯特琴彈奏。",
+    "tags": ["營火必備", "魯特琴", "凱爾特風", "原創"],
+    "tracks": {
+      "melody": "t108v12l8o5d4e4f+4a4b4a4f+4d4e4f+4g4f+4e2.r4d4e4f+4a4>d4c+4<b4a4g4f+4e4f+4d2.r4a4b4>d4<a4b4>c+4d4<a4g4f+4e4d4e2.r4d4e4f+4a4b4a4f+4e4d2.r4",
+      "chord1": "t108v9l4o4f+af+af+af+agbgbgege f+af+af+af+agbgea2r2f+af+agbgbegega2r2f+af+agbgbf+2.r4",
+      "chord2": "t108v8l2o3d1d1g1a1d1d1g2a2d1d1g1e1a1d1g2a2d1"
+    }
+  },
+  {
+    "id": "greensleeves-erinn",
+    "title": "綠袖子（Greensleeves）",
+    "subtitle": "經典英格蘭中世紀民謠・愛爾琳酒館版",
+    "composer": "英格蘭傳統民謠（公有領域）",
+    "category": "民謠與慶典",
+    "recommendedInstrument": "harp",
+    "tempo": 96,
+    "difficulty": "入門",
+    "description": "最具中世紀吟遊詩人氛圍的經典民謠，豎琴或魯特琴演奏起來格外悠揚，三軌和聲飽滿不刺耳。",
+    "tags": ["中世紀", "豎琴推薦", "經典民謠", "獨奏"],
+    "tracks": {
+      "melody": "t96v12l4o4a>c2d8e8f8e8d2<b4g.a8b8>c2<a4a.g+8a8b2g+4e2a4>c2d8e8f8e8d2<b4g.a8b8>c8.<b16a4g+8f+8g+4a2a2",
+      "chord1": "t96v9l4o4eaeacecegdgdgbgbeaeaeaeag+eg+eg+eg+eeaeacecegdgdgbgbeaeag+eg+ea2a2",
+      "chord2": "t96v8l2o3a1>c1<g1g1a1f1e1e1a1>c1<g1g1f2e2a1"
+    }
+  },
+  {
+    "id": "canon-in-d-campfire",
+    "title": "D 大調卡農（營火精簡版）",
+    "subtitle": "帕海貝爾經典弦樂・三軌輪奏改編",
+    "composer": "Johann Pachelbel（公有領域）",
+    "category": "古典名曲",
+    "recommendedInstrument": "harp",
+    "tempo": 84,
+    "difficulty": "進階",
+    "description": "廣場掛機最受歡迎的療癒神曲！保留經典低音頑固進行與優美雙聲部交織，豎琴與鋼琴音色都超搭。",
+    "tags": ["古典名曲", "療癒掛機", "豎琴", "鋼琴"],
+    "tracks": {
+      "melody": "t84v12l4o5f+2e2d2c+2<b2a2b2>c+2l8f+af+gege d f+d e c+ec+<b d b a c+ a b d b >c+ e c+ f+2e2d2c+2<b2a2b2>c+2d1",
+      "chord1": "t84v9l4o4a2g2f+2e2d2c+2d2e2a2g2f+2e2d2c+2d2e2f+2e2d2c+2<b2a2b2>c+2f+1",
+      "chord2": "t84v8l2o3d<a>b f+gda d<a>b f+gda d<a>b f+gda d1"
+    }
+  },
+  {
+    "id": "scarborough-fair-ballad",
+    "title": "史卡博羅市集（Scarborough Fair）",
+    "subtitle": "多利亞調式奇幻抒情編曲",
+    "composer": "英格蘭傳統民謠（公有領域）",
+    "category": "民謠與慶典",
+    "recommendedInstrument": "flute",
+    "tempo": 92,
+    "difficulty": "入門",
+    "description": "帶有淡淡神秘感的古老民謠，用長笛或豎琴演奏就像置身精靈森林與古代遺跡，極具瑪奇故事感。",
+    "tags": ["長笛推薦", "精靈森林感", "抒情", "傳統民謠"],
+    "tracks": {
+      "melody": "t92v12l4o4d2d4a2a4e.f8e4d2.r4a2>c4d2c4<a4b4g4a2.r4>d2d4d2c4<a4g4f4e4c2d2a4g4f4e4d2.r4",
+      "chord1": "t92v9l4o4fafafafagegefafafafagegefafafafafafagegefafageged2.r4",
+      "chord2": "t92v8l2.o3d2.d2.c2.d2.f2.g2.d2.d2.f2.c2.d2.c2.d2."
+    }
+  },
+  {
+    "id": "moonlight-dunbarton",
+    "title": "月光下的杜巴頓夜曲",
+    "subtitle": "原創深夜小屋鋼琴三軌曲",
+    "composer": "小白老師愛爾琳工坊（原創公有譜）",
+    "category": "愛爾琳原創風",
+    "recommendedInstrument": "piano",
+    "tempo": 78,
+    "difficulty": "進階",
+    "description": "為 My Home 深夜休息與公會聊天創作的舒緩鋼琴小夜曲，輕柔分解和弦搭配清澈高音旋律。",
+    "tags": ["My Home", "鋼琴推薦", "深夜療癒", "原創"],
+    "tracks": {
+      "melody": "t78v11l8o5e4.g4b4>c4.<b4g4a4.g4e4f+2.r4e4.g4b4>d4.c4<b4a4.b4g4e2.r4c4.e4g4b4.a4g4f+4.g4a4b2.r4e4.g4b4a4.g4f+4e2.r4",
+      "chord1": "t78v8l8o4egb>e<bg ceg>c<ge cfa>c<af df+a>d<af egb>e<bg df+b>d<bf ceg>c<ge egb>e<bg ceg>c<ge dgb>d<bg df+a>d<af egb>e<bg egb>e<bg df+a>d<af e2.r4",
+      "chord2": "t78v7l2.o3e2.c2.a2.b2.e2.g2.a2.e2.c2.g2.d2.e2.c2.d2.e2."
+    }
+  },
+  {
+    "id": "ode-to-joy-guild",
+    "title": "歡樂頌（公會團本慶功版）",
+    "subtitle": "貝多芬第九號交響曲・輕快合奏改編",
+    "composer": "Ludwig van Beethoven（公有領域）",
+    "category": "輕鬆小品",
+    "recommendedInstrument": "lute",
+    "tempo": 120,
+    "difficulty": "合奏推薦",
+    "description": "剛打完 8 人格里斯貝恩或白魅魔首通必備的慶祝曲！節奏明快，字數精簡，新手零門檻直接演奏。",
+    "tags": ["團本慶功", "合奏", "新手友善", "古典"],
+    "tracks": {
+      "melody": "t120v12l4o5eefggfedccdee.d8d2eefggfedccded.c8c2ddecdefecdefedcd<g2>eefggfedccded.c8c2",
+      "chord1": "t120v9l4o4ccddcc<bb>ccee<g2g2>ccddcc<bb>cc<bb>c2c2<ggggggggggggg2g2>ccddcc<bb>cc<bb>c2c2",
+      "chord2": "t120v8l2o3cgcgcfg2cgcgcfgc g1g1g1g2g2 cgcgcfgc"
+    }
+  }
+]

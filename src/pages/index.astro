@@ -1,0 +1,358 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import YouTubeFacade from '../components/YouTubeFacade';
+import EventAlertsPanel, { type EventAlertItem, type PitfallItem } from '../components/EventAlertsPanel';
+import { SITE_CONFIG, SERVER_STATUS_META } from '../config/site';
+import eventsData from '../data/events.json';
+
+const [guides, classes, runes, videos, mmlScores] = await Promise.all([
+  getCollection('guides'),
+  getCollection('classes'),
+  getCollection('runes'),
+  getCollection('videos'),
+  getCollection('mml'),
+]);
+
+const featuredGuides = guides
+  .filter((g) => g.data.featured)
+  .sort((a, b) => b.data.updatedAt.localeCompare(a.data.updatedAt))
+  .slice(0, 4);
+
+const featuredShorts = videos.filter((v) => v.data.type === 'short').slice(0, 2);
+const featuredLongVideos = videos
+  .filter((v) => v.data.type !== 'short')
+  .sort((a, b) => b.data.publishedAt.localeCompare(a.data.publishedAt))
+  .slice(0, 3);
+
+const twLiveClassCount = classes.filter((c) => c.data.serverStatus !== 'kr_upcoming').length;
+const twLiveRuneCount = runes.filter((r) => r.data.serverStatus !== 'kr_upcoming').length;
+
+const modules = [
+  {
+    title: '職業圖鑑與比較表',
+    href: '/classes',
+    stat: `${twLiveClassCount} 職實裝＋千把劍 6 職`,
+    desc: '卡片／橫向比較表切換、自動手動適性與精靈的痕跡避坑 FAQ。',
+  },
+  {
+    title: '符文資料庫與配裝板',
+    href: '/runes',
+    stat: `${twLiveRuneCount}+ 代表符文與網址分享`,
+    desc: '中韓文雙語檢索、各職業主流流派，自選 7 槽位一鍵產生分享連結。',
+  },
+  {
+    title: '交易所與寶石計算器',
+    href: '/tools',
+    stat: '9/9 星光稜晶＋損益兩平',
+    desc: '上架前算實收與三種保證金情境，鍊金前找出星光稜晶 S 卡關瓶頸石。',
+  },
+  {
+    title: '每日／每週分身追蹤器',
+    href: '/tracker',
+    stat: '台服 06:00 歸零＋連續打卡',
+    desc: '多角色分身矩陣、深淵三本／小格／白魅魔避坑與備份碼同步。',
+  },
+  {
+    title: 'MML 樂譜與 6 軌合奏',
+    href: '/mml',
+    stat: `${mmlScores.length} 首精選譜＋合奏計算機`,
+    desc: '瀏覽器四樂器 Web Audio 試聽、6 軌合奏人數試算與 NPC 生活力表。',
+  },
+];
+---
+
+<BaseLayout>
+  <!-- Hero 區塊：愛爾琳奇幻手札主視覺 + 小白老師官方合作夥伴 -->
+  <section class="relative overflow-hidden border-b border-[var(--border-subtle)]">
+    <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8 lg:py-16">
+      <div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
+        <div class="lg:col-span-6">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span class="partner-seal">
+              ✦ {SITE_CONFIG.creator.partnerBadge}
+            </span>
+            <span class="text-xs font-semibold text-[var(--ink-muted)]">
+              {SITE_CONFIG.server.currentTwPatch}
+            </span>
+          </div>
+
+          <h1 class="mt-4 text-3xl font-black leading-tight text-[var(--ink-primary)] sm:text-4xl lg:text-[2.75rem]">
+            小白老師的《瑪奇 Mobile》
+            <span class="block text-[var(--brand-emerald)]">愛爾琳冒險攻略手札</span>
+          </h1>
+
+          <p class="mt-4 text-base leading-relaxed text-[var(--ink-secondary)]">
+            以<strong>台港澳服現行版本</strong>為基準並標註查證等級，整合小白老師的實戰 Shorts 與深度影片、全職業比較表、可分享網址的符文配裝板、交易所與 9/9 寶石計算器、分身日課追蹤器與 MML 試聽庫。
+          </p>
+
+          <div class="mt-7 flex flex-wrap items-center gap-3">
+            <a href="/videos" class="btn-primary">
+              進入影音攻略館
+            </a>
+            <a href="/tools" class="btn-secondary">
+              交易所＆寶石計算器
+            </a>
+            <a
+              href={SITE_CONFIG.creator.youtubeSubscribeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-youtube"
+            >
+              訂閱 YouTube 頻道
+            </a>
+          </div>
+
+          <p class="mt-4 text-xs text-[var(--ink-muted)]">
+            小提示：隨時可按 <kbd class="rounded border border-[var(--border-strong)] bg-[var(--bg-surface)] px-1.5 py-0.5 font-mono text-[11px]">Ctrl + K</kbd> 進行中／韓文全站搜尋，或在右上角切換「韓服未來視」與深夜暗色模式。
+          </p>
+        </div>
+
+        <!-- 主視覺插畫框 -->
+        <div class="lg:col-span-6">
+          <figure class="chronicle-card overflow-hidden p-2">
+            <img
+              src="/images/erinn-hero.jpg"
+              alt="愛爾琳奇幻原野與營火魯特琴插畫"
+              class="aspect-[16/10] w-full rounded-xl object-cover"
+            />
+            <figcaption class="flex flex-wrap items-center justify-between gap-2 px-3 py-2.5 text-xs text-[var(--ink-secondary)]">
+              <span class="font-medium">「{SITE_CONFIG.tagline}」— {SITE_CONFIG.creator.name}</span>
+              <span class="font-mono text-[11px] text-[var(--brand-emerald)]">官方資料 → 多人實測 → 核對中</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 五大高頻工具與資料庫入口 -->
+  <section class="mx-auto max-w-7xl px-4 pt-12 sm:px-6 lg:px-8">
+    <div class="mb-6 flex flex-wrap items-end justify-between gap-3">
+      <div>
+        <h2 class="text-2xl font-bold text-[var(--ink-primary)] sm:text-3xl">
+          冒險者核心工具與資料庫
+        </h2>
+        <p class="mt-1 text-sm text-[var(--ink-secondary)]">
+          免登入即可使用，查完馬上回到愛爾琳實戰
+        </p>
+      </div>
+      <a href="/guides" class="text-sm font-semibold text-[var(--brand-emerald)] hover:underline">
+        瀏覽全部攻略文章 →
+      </a>
+    </div>
+
+    <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+      {
+        modules.map((mod) => (
+          <a
+            href={mod.href}
+            class="chronicle-card chronicle-card-interactive group flex flex-col p-5"
+          >
+            <span class="text-xs font-bold text-[var(--brand-gold)]">{mod.stat}</span>
+            <h3 class="mt-2 text-lg font-bold text-[var(--ink-primary)] group-hover:text-[var(--brand-emerald)]">
+              {mod.title}
+            </h3>
+            <p class="mt-2 flex-1 text-xs leading-relaxed text-[var(--ink-secondary)]">
+              {mod.desc}
+            </p>
+            <span class="mt-4 text-xs font-bold text-[var(--brand-emerald)]">
+              前往使用 →
+            </span>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- 台服活動倒數與防損避坑快訊板 -->
+  <section class="mx-auto max-w-7xl px-4 pt-14 sm:px-6 lg:px-8">
+    <EventAlertsPanel
+      client:load
+      events={eventsData.events as EventAlertItem[]}
+      pitfalls={eventsData.pitfalls as PitfallItem[]}
+    />
+  </section>
+
+  <!-- 小白老師影音攻略精選：Shorts + 最新長片／直播 -->
+  <section class="mx-auto max-w-7xl px-4 pt-16 sm:px-6 lg:px-8">
+    <div class="mb-6 flex flex-wrap items-end justify-between gap-3">
+      <div>
+        <span class="text-xs font-bold tracking-wider text-[var(--brand-crimson)] uppercase">
+          YOUTUBE @little.whiteacher
+        </span>
+        <h2 class="mt-1 text-2xl font-bold text-[var(--ink-primary)] sm:text-3xl">
+          小白老師影音攻略與 Shorts 快看
+        </h2>
+      </div>
+      <a href="/videos" class="text-sm font-semibold text-[var(--brand-emerald)] hover:underline">
+        進入完整影音攻略館 ({videos.length}) →
+      </a>
+    </div>
+
+    <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
+      <!-- 左側 2 支豎屏 Shorts -->
+      <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:col-span-5">
+        {
+          featuredShorts.map((v) => (
+            <article class="chronicle-card flex flex-col p-3">
+              <YouTubeFacade
+                client:load
+                videoId={v.data.id}
+                title={v.data.title}
+                aspect="short"
+                duration={v.data.duration}
+                typeLabel="Shorts"
+              />
+              <h3 class="mt-3 line-clamp-2 font-sans text-sm font-bold leading-snug text-[var(--ink-primary)]">
+                {v.data.title}
+              </h3>
+              <p class="mt-1 line-clamp-2 text-xs text-[var(--ink-secondary)]">
+                {v.data.summary}
+              </p>
+            </article>
+          ))
+        }
+      </div>
+
+      <!-- 右側 3 支長片與改版實況 -->
+      <div class="flex flex-col gap-4 lg:col-span-7">
+        {
+          featuredLongVideos.map((v) => (
+            <article class="chronicle-card grid grid-cols-1 items-center gap-4 p-3.5 sm:grid-cols-12">
+              <div class="sm:col-span-5">
+                <YouTubeFacade
+                  client:load
+                  videoId={v.data.id}
+                  title={v.data.title}
+                  aspect="video"
+                  duration={v.data.duration}
+                  typeLabel={v.data.type === 'stream' ? '實況直播' : '深度攻略'}
+                />
+              </div>
+              <div class="sm:col-span-7">
+                <div class="flex items-center gap-2 text-xs text-[var(--ink-muted)]">
+                  <span class="font-semibold text-[var(--brand-emerald)]">{v.data.category}</span>
+                  <span>·</span>
+                  <span>{v.data.publishedAt}</span>
+                </div>
+                <h3 class="mt-1.5 font-sans text-base font-bold leading-snug text-[var(--ink-primary)]">
+                  {v.data.title}
+                </h3>
+                <p class="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[var(--ink-secondary)]">
+                  {v.data.summary}
+                </p>
+                <div class="mt-2.5 flex flex-wrap gap-1.5">
+                  {v.data.tags.slice(0, 3).map((tag) => (
+                    <span class="rounded bg-[var(--bg-subtle)] px-2 py-0.5 text-[11px] text-[var(--ink-secondary)]">
+                      #{tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- 精選圖文攻略 -->
+  <section class="mx-auto max-w-7xl px-4 pt-16 sm:px-6 lg:px-8">
+    <div class="mb-6 flex flex-wrap items-end justify-between gap-3">
+      <div>
+        <h2 class="text-2xl font-bold text-[var(--ink-primary)] sm:text-3xl">
+          最新與必讀圖文攻略
+        </h2>
+        <p class="mt-1 text-sm text-[var(--ink-secondary)]">
+          每篇皆標示適用伺服器版本，並內嵌對應的小白老師實戰影片
+        </p>
+      </div>
+      <a href="/guides" class="text-sm font-semibold text-[var(--brand-emerald)] hover:underline">
+        查看全部文章 ({guides.length}) →
+      </a>
+    </div>
+
+    <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
+      {
+        featuredGuides.map((g) => {
+          const status = SERVER_STATUS_META[g.data.serverStatus];
+          return (
+            <article class="chronicle-card chronicle-card-interactive flex flex-col p-6">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-bold text-[var(--brand-emerald)]">{g.data.category}</span>
+                <span class={`status-badge ${status.badgeClass}`}>{status.shortLabel}</span>
+                <span class="text-xs text-[var(--ink-muted)]">更新：{g.data.updatedAt}</span>
+              </div>
+              <h3 class="mt-2.5 text-xl font-bold leading-snug text-[var(--ink-primary)]">
+                <a href={`/guides/${g.id}`} class="hover:text-[var(--brand-emerald)]">
+                  {g.data.title}
+                </a>
+              </h3>
+              <p class="mt-2 flex-1 text-sm leading-relaxed text-[var(--ink-secondary)]">
+                {g.data.description}
+              </p>
+              <div class="mt-4 flex items-center justify-between border-t border-[var(--border-subtle)] pt-3.5 text-xs">
+                <span class="text-[var(--ink-muted)]">預計閱讀 {g.data.readingMinutes} 分鐘</span>
+                <a
+                  href={`/guides/${g.id}`}
+                  class="font-bold text-[var(--brand-emerald)] hover:underline"
+                >
+                  閱讀全文 →
+                </a>
+              </div>
+            </article>
+          );
+        })
+      }
+    </div>
+  </section>
+
+  <!-- 官方合作夥伴創作者簡介卡片 -->
+  <section class="mx-auto max-w-7xl px-4 pt-16 sm:px-6 lg:px-8">
+    <div class="chronicle-card flex flex-col items-start gap-6 p-6 sm:flex-row sm:items-center sm:p-8">
+      <img
+        src={SITE_CONFIG.creator.avatar}
+        alt={SITE_CONFIG.creator.name}
+        class="h-24 w-24 shrink-0 rounded-2xl border-2 border-[var(--brand-gold)]/45 object-cover shadow-md"
+      />
+      <div class="flex-1">
+        <div class="flex flex-wrap items-center gap-2.5">
+          <h2 class="text-2xl font-bold text-[var(--ink-primary)]">
+            關於 {SITE_CONFIG.creator.name}
+          </h2>
+          <span class="partner-seal">✦ {SITE_CONFIG.creator.partnerBadge}</span>
+        </div>
+        <p class="mt-2 text-sm leading-relaxed text-[var(--ink-secondary)]">
+          {SITE_CONFIG.creator.bio}
+        </p>
+        <div class="mt-4 flex flex-wrap gap-3">
+          <a
+            href={SITE_CONFIG.creator.youtubeSubscribeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-youtube !py-2 !text-xs"
+          >
+            訂閱 YouTube（{SITE_CONFIG.creator.handle}）
+          </a>
+          <a
+            href={SITE_CONFIG.links.discord}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-secondary !py-2 !text-xs"
+          >
+            加入 Discord 玩家交流
+          </a>
+          <a
+            href={SITE_CONFIG.links.errorReport}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-secondary !py-2 !text-xs"
+          >
+            資料勘誤／許願題材
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
