@@ -5,7 +5,7 @@ import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  site: 'https://whiteacher-mabinogi-m.pages.dev',
+  site: 'https://whiteacher-mabinogi.andyks-design.workers.dev',
   integrations: [react(), sitemap()],
   vite: {
     plugins: [tailwindcss()],

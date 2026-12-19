@@ -5,7 +5,7 @@ export const SITE_CONFIG = {
   tagline: '遊戲，我們的第二人生',
   description:
     'NEXON 官方合作夥伴「小白老師」打造的《瑪奇 Mobile》（瑪奇M）繁體中文綜合攻略站：涵蓋台港澳服職業比較與圖鑑、符文配裝模擬、交易所與寶石計算器、圖文與影音 Shorts 攻略、每日每週分身追蹤器與 MML 六軌合奏／三軌試聽庫。',
-  url: 'https://whiteacher-mabinogi-m.pages.dev',
+  url: 'https://whiteacher-mabinogi.andyks-design.workers.dev',
   /** 若日後改用 Cloudflare R2／獨立圖床，在此填入網域前綴（如 https://cdn.example.com），留空即讀取站內 public/ */
   assetBaseUrl: '',
   locale: 'zh-TW',
