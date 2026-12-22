@@ -1,0 +1,47 @@
+name: Auto-sync YouTube Shorts
+
+on:
+  schedule:
+    # 每天 08:00 與 20:00（台灣/香港時間 UTC+8）自動檢查最新 Shorts
+    - cron: '0 0,12 * * *'
+  workflow_dispatch:
+    inputs:
+      max_items:
+        description: '最多掃描最近幾支 Shorts（預設 8）'
+        required: false
+        default: '8'
+
+permissions:
+  contents: write
+
+jobs:
+  sync-shorts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Sync latest YouTube Shorts
+        run: node scripts/sync-youtube.mjs --handle=@little.whiteacher --shorts --max=${{ inputs.max_items || 8 }}
+
+      - name: Validate build and push if videos.json changed
+        run: |
+          if git diff --quiet src/data/videos.json; then
+            echo "No new Shorts detected. Skipping build and commit."
+            exit 0
+          fi
+          npm run build
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/videos.json
+          git commit -m "chore(videos): auto-sync new YouTube Shorts"
+          git push
