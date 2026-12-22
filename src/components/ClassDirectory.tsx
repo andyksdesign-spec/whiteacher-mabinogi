@@ -34,7 +34,7 @@ export interface ClassEntry {
   summary: string;
   pros: string[];
   cons: string[];
-  lv35BoxPick: string;
+  s1CoreDirection: string;
   recommendedRuneIds: string[];
   playstyleTips: string[];
   relatedVideoIds: string[];
@@ -227,7 +227,7 @@ export default function ClassDirectory({ classes }: ClassDirectoryProps) {
                 <th className="py-2.5 pr-4">職業（韓文原名）</th>
                 <th className="px-3 py-2.5">定位・武器／防具</th>
                 <th className="px-3 py-2.5">操作適性</th>
-                <th className="px-3 py-2.5">Lv.35 推薦方向</th>
+                <th className="px-3 py-2.5">S1 核心飾品方向</th>
                 <th className="px-3 py-2.5">資料狀態</th>
                 <th className="py-2.5 pl-3 text-right">快速入口</th>
               </tr>
@@ -280,7 +280,7 @@ export default function ClassDirectory({ classes }: ClassDirectoryProps) {
                       </span>
                     </td>
                     <td className="max-w-[230px] px-3 py-3 text-[var(--ink-secondary)]">
-                      {cls.lv35BoxPick}
+                      {cls.s1CoreDirection}
                     </td>
                     <td className="px-3 py-3">
                       <div className="flex flex-col items-start gap-1">
@@ -385,8 +385,8 @@ export default function ClassDirectory({ classes }: ClassDirectoryProps) {
                 </p>
 
                 <div className="mt-4 rounded-xl bg-[var(--bg-subtle)] px-3.5 py-2.5 text-xs">
-                  <span className="font-semibold text-[var(--ink-primary)]">Lv.35 推薦方向：</span>
-                  <span className="text-[var(--ink-secondary)]">{cls.lv35BoxPick}</span>
+                  <span className="font-semibold text-[var(--ink-primary)]">S1 核心飾品方向：</span>
+                  <span className="text-[var(--ink-secondary)]">{cls.s1CoreDirection}</span>
                 </div>
 
                 <div className="mt-4 flex items-center justify-between gap-2 border-t border-[var(--border-subtle)] pt-3.5">

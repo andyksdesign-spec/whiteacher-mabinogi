@@ -21,8 +21,13 @@ export interface RuneEntry {
   icon?: string;
   slot: 'weapon' | 'armor' | 'accessory' | 'emblem';
   rarity: 'mythic' | 'legendary' | 'epic' | 'rare';
+  stars?: number;
+  baseStat?: string;
+  skillSlot?: string;
   serverStatus: ServerStatus;
   season: 'S0' | 'S1' | 'S2';
+  officialEffect?: string;
+  transcendNote?: string;
   effect: string;
   triggerNote: string;
   recommendedClassIds: string[];
@@ -65,7 +70,7 @@ const SLOT_LABELS: Record<RuneEntry['slot'], string> = {
 };
 
 const RARITY_META: Record<RuneEntry['rarity'], { label: string; colorVar: string }> = {
-  mythic: { label: '神話／S2', colorVar: 'var(--rarity-mythic)' },
+  mythic: { label: '神話', colorVar: 'var(--rarity-mythic)' },
   legendary: { label: '傳說', colorVar: 'var(--rarity-legendary)' },
   epic: { label: '史詩', colorVar: 'var(--rarity-epic)' },
   rare: { label: '稀有', colorVar: 'var(--rarity-rare)' },
@@ -73,6 +78,7 @@ const RARITY_META: Record<RuneEntry['rarity'], { label: string; colorVar: string
 
 export default function RuneBuilderApp({ runes, classes }: RuneBuilderAppProps) {
   const [showKr, setShowKr] = useShowKrUpcoming();
+  const [seasonFilter, setSeasonFilter] = useState<'S1' | 'S0' | 'S2' | 'all'>('S1');
   const [slotFilter, setSlotFilter] = useState<'all' | RuneEntry['slot']>('all');
   const [query, setQuery] = useState('');
   const [loadout, setLoadout] = useState<LoadoutState>(EMPTY_LOADOUT);
@@ -182,22 +188,36 @@ export default function RuneBuilderApp({ runes, classes }: RuneBuilderAppProps) 
     window.setTimeout(() => setCopiedUrl(false), 2400);
   };
 
+  const seasonCounts = useMemo(() => {
+    const counts = { S1: 0, S0: 0, S2: 0, all: 0 };
+    for (const r of runes) {
+      if (!showKr && r.serverStatus === 'kr_upcoming') continue;
+      counts[r.season] += 1;
+      counts.all += 1;
+    }
+    return counts;
+  }, [runes, showKr]);
+
   const filteredRunes = useMemo(() => {
     return runes.filter((r) => {
       if (!showKr && r.serverStatus === 'kr_upcoming') return false;
+      if (seasonFilter !== 'all' && r.season !== seasonFilter) return false;
       if (slotFilter !== 'all' && r.slot !== slotFilter) return false;
       if (query.trim()) {
         const q = query.trim().toLowerCase();
         return (
           r.name.toLowerCase().includes(q) ||
           r.krName.toLowerCase().includes(q) ||
+          (r.officialEffect ?? '').toLowerCase().includes(q) ||
+          (r.skillSlot ?? '').toLowerCase().includes(q) ||
+          (r.baseStat ?? '').toLowerCase().includes(q) ||
           r.effect.toLowerCase().includes(q) ||
           r.tags.some((t) => t.toLowerCase().includes(q))
         );
       }
       return true;
     });
-  }, [runes, showKr, slotFilter, query]);
+  }, [runes, showKr, seasonFilter, slotFilter, query]);
 
   const equippedList = useMemo(() => {
     const ids = [
@@ -243,7 +263,12 @@ export default function RuneBuilderApp({ runes, classes }: RuneBuilderAppProps) 
             </div>
             <button
               type="button"
-              onClick={() => setShowKr(!showKr)}
+              onClick={() => {
+                const next = !showKr;
+                setShowKr(next);
+                if (next && seasonFilter === 'S0') setSeasonFilter('all');
+                if (!next && seasonFilter === 'S2') setSeasonFilter('S1');
+              }}
               className={`inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-xl border px-3.5 py-2.5 text-xs font-semibold transition ${
                 showKr
                   ? 'border-[var(--brand-crimson)] bg-[var(--brand-crimson-soft)] text-[var(--brand-crimson)]'
@@ -255,7 +280,67 @@ export default function RuneBuilderApp({ runes, classes }: RuneBuilderAppProps) 
             </button>
           </div>
 
-          <div className="mt-3.5 flex flex-wrap gap-2 border-t border-[var(--border-subtle)] pt-3.5">
+          {/* 賽季分流篩選（嚴格區分 S1 現行 ★8 與 S0 經典 ★6） */}
+          <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border-subtle)] pt-3.5">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-xs font-semibold text-[var(--ink-muted)]">賽季：</span>
+              <button
+                type="button"
+                data-season-filter="S1"
+                onClick={() => setSeasonFilter('S1')}
+                className={`cursor-pointer rounded-full px-3 py-1 text-xs font-semibold transition ${
+                  seasonFilter === 'S1'
+                    ? 'bg-[var(--brand-gold)] text-[#fffdf8] dark:text-[#14110b]'
+                    : 'bg-[var(--bg-subtle)] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
+                }`}
+              >
+                S1 現行 ★8（{seasonCounts.S1}）
+              </button>
+              <button
+                type="button"
+                data-season-filter="S0"
+                onClick={() => setSeasonFilter('S0')}
+                className={`cursor-pointer rounded-full px-3 py-1 text-xs font-semibold transition ${
+                  seasonFilter === 'S0'
+                    ? 'bg-[var(--ink-primary)] text-[var(--bg-canvas)]'
+                    : 'bg-[var(--bg-subtle)] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
+                }`}
+              >
+                S0 經典 ★6（{seasonCounts.S0}）
+              </button>
+              {showKr && (
+                <button
+                  type="button"
+                  data-season-filter="S2"
+                  onClick={() => setSeasonFilter('S2')}
+                  className={`cursor-pointer rounded-full px-3 py-1 text-xs font-semibold transition ${
+                    seasonFilter === 'S2'
+                      ? 'bg-[var(--brand-crimson)] text-[#fffdf8]'
+                      : 'bg-[var(--bg-subtle)] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
+                  }`}
+                >
+                  S2 未來視 ★10（{seasonCounts.S2}）
+                </button>
+              )}
+              <button
+                type="button"
+                data-season-filter="all"
+                onClick={() => setSeasonFilter('all')}
+                className={`cursor-pointer rounded-full px-3 py-1 text-xs font-semibold transition ${
+                  seasonFilter === 'all'
+                    ? 'bg-[var(--brand-emerald)] text-[#fffdf8] dark:text-[#0e1612]'
+                    : 'bg-[var(--bg-subtle)] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
+                }`}
+              >
+                全部賽季（{seasonCounts.all}）
+              </button>
+            </div>
+            <span className="font-mono text-xs text-[var(--ink-muted)]">
+              顯示 {filteredRunes.length} / {seasonCounts.all} 枚
+            </span>
+          </div>
+
+          <div className="mt-3 flex flex-wrap gap-2 border-t border-[var(--border-subtle)] pt-3">
             {(
               [
                 { id: 'all', label: '全部部位' },
@@ -283,6 +368,36 @@ export default function RuneBuilderApp({ runes, classes }: RuneBuilderAppProps) 
 
         {/* 符文清單 */}
         <div className="space-y-3.5">
+          {filteredRunes.length === 0 && (
+            <div className="chronicle-card p-6 text-center">
+              <p className="text-sm font-semibold text-[var(--ink-primary)]">
+                在目前「{seasonFilter === 'all' ? '全部賽季' : `${seasonFilter} 賽季`}」篩選下找不到符合的符文
+              </p>
+              <p className="mt-1 text-xs text-[var(--ink-secondary)]">
+                若要尋找 S0 舊版經典符文（如千把劍、驚異+）或 S2 韓服未來視，請切換上方賽季頁籤。
+              </p>
+              <div className="mt-4 flex flex-wrap justify-center gap-2">
+                {seasonFilter !== 'all' && (
+                  <button
+                    type="button"
+                    onClick={() => setSeasonFilter('all')}
+                    className="cursor-pointer rounded-lg bg-[var(--brand-emerald)] px-3.5 py-1.5 text-xs font-semibold text-[#fffdf8] dark:text-[#0e1612]"
+                  >
+                    切換至全部賽季（含 S0 ★6 經典）
+                  </button>
+                )}
+                {query && (
+                  <button
+                    type="button"
+                    onClick={() => setQuery('')}
+                    className="cursor-pointer rounded-lg bg-[var(--bg-subtle)] px-3.5 py-1.5 text-xs font-semibold text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]"
+                  >
+                    清除搜尋文字
+                  </button>
+                )}
+              </div>
+            </div>
+          )}
           {filteredRunes.map((rune) => {
             const status = SERVER_STATUS_META[rune.serverStatus];
             const rarity = RARITY_META[rune.rarity];
@@ -311,18 +426,36 @@ export default function RuneBuilderApp({ runes, classes }: RuneBuilderAppProps) 
                         >
                           {rarity.label}・{SLOT_LABELS[rune.slot]}
                         </span>
+                        <span
+                          className={`rounded-md px-2 py-0.5 font-mono text-[11px] font-bold ${
+                            rune.season === 'S0'
+                              ? 'bg-[var(--bg-subtle)] text-[var(--ink-muted)]'
+                              : rune.season === 'S2'
+                                ? 'bg-[var(--brand-crimson-soft)] text-[var(--brand-crimson)]'
+                                : 'bg-[var(--brand-gold-soft)] text-[var(--brand-gold)]'
+                          }`}
+                        >
+                          {rune.season} ★{rune.stars ?? 8}
+                        </span>
                         <span className={`status-badge ${status.badgeClass}`}>
                           {status.shortLabel}
                         </span>
-                        <span className="font-mono text-[11px] text-[var(--ink-muted)]">
-                          {rune.season}
-                        </span>
+                        {rune.skillSlot && (
+                          <span className="rounded-md bg-[var(--bg-subtle)] px-2 py-0.5 text-[11px] font-semibold text-[var(--ink-secondary)]">
+                            {rune.skillSlot}
+                          </span>
+                        )}
                       </div>
-                      <h3 className="mt-1 flex items-baseline gap-2 text-lg font-bold text-[var(--ink-primary)]">
+                      <h3 className="mt-1.5 flex flex-wrap items-baseline gap-2 text-lg font-bold text-[var(--ink-primary)]">
                         <span>{rune.name}</span>
                         <span className="font-sans text-xs font-normal text-[var(--ink-muted)]">
                           {rune.krName}
                         </span>
+                        {rune.baseStat && (
+                          <span className="rounded-md bg-[var(--bg-subtle)] px-2 py-0.5 font-mono text-[11px] font-semibold text-[var(--brand-emerald)]">
+                            {rune.baseStat}
+                          </span>
+                        )}
                       </h3>
                     </div>
                   </div>
@@ -341,10 +474,28 @@ export default function RuneBuilderApp({ runes, classes }: RuneBuilderAppProps) 
                   </button>
                 </div>
 
+                {rune.officialEffect && (
+                  <div className="mt-3 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-subtle)]/70 px-3.5 py-2.5">
+                    <div className="mb-1 flex items-center justify-between gap-2 text-[11px] font-semibold text-[var(--brand-emerald)]">
+                      <span>遊戲內完整效果原文</span>
+                      {rune.baseStat && <span className="font-mono">{rune.baseStat}</span>}
+                    </div>
+                    <p className="text-[13px] leading-relaxed text-[var(--ink-primary)]">
+                      {rune.officialEffect}
+                    </p>
+                    {rune.transcendNote && (
+                      <p className="mt-1.5 border-t border-[var(--border-subtle)] pt-1.5 text-[11px] leading-relaxed text-[var(--ink-muted)]">
+                        超凡階級：{rune.transcendNote}
+                      </p>
+                    )}
+                  </div>
+                )}
+
                 <p className="mt-2.5 text-sm leading-relaxed text-[var(--ink-primary)]">
+                  <span className="font-semibold text-[var(--brand-gold)]">核心解析：</span>
                   {rune.effect}
                 </p>
-                <p className="mt-1.5 text-xs leading-relaxed text-[var(--ink-secondary)]">
+                <p className="mt-1 text-xs leading-relaxed text-[var(--ink-secondary)]">
                   實戰備註：{rune.triggerNote}
                 </p>
 
@@ -414,7 +565,7 @@ export default function RuneBuilderApp({ runes, classes }: RuneBuilderAppProps) 
             </div>
             {selectedClass && (
               <p className="mt-1.5 text-xs text-[var(--ink-muted)]">
-                Lv.35 推薦方向：{selectedClass.lv35BoxPick}
+                S1 核心飾品方向：{selectedClass.s1CoreDirection}
               </p>
             )}
           </div>
@@ -489,13 +640,19 @@ export default function RuneBuilderApp({ runes, classes }: RuneBuilderAppProps) 
                 請從左側點擊「加入配裝板」或切換上方職業套用推薦配置。
               </p>
             ) : (
-              <ul className="mt-2 space-y-1.5 text-xs leading-relaxed text-[var(--ink-secondary)]">
+              <ul className="mt-2 space-y-2 text-xs leading-relaxed text-[var(--ink-secondary)]">
                 {equippedList.map((r, idx) => (
                   <li key={`${r.id}-${idx}`} className="flex gap-1.5">
                     <span className="shrink-0 font-bold text-[var(--brand-gold)]">•</span>
                     <span>
-                      <strong className="text-[var(--ink-primary)]">{r.name}：</strong>
-                      {r.effect}
+                      <strong className="text-[var(--ink-primary)]">
+                        {r.name}
+                        <span className="ml-1 font-mono text-[10px] font-semibold text-[var(--brand-emerald)]">
+                          [{r.season} ★{r.stars ?? 8}]
+                        </span>
+                        ：
+                      </strong>
+                      {r.officialEffect ?? r.effect}
                     </span>
                   </li>
                 ))}

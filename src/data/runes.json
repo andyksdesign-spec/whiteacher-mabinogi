@@ -1,127 +1,4394 @@
 [
   {
-    "id": "thousand-swords",
-    "name": "千把劍",
-    "krName": "천 자루 검",
+    "id": "white-crow",
+    "name": "白烏鴉的刻印",
+    "krName": "백색 까마귀",
     "slot": "weapon",
-    "rarity": "legendary",
+    "rarity": "mythic",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
     "serverStatus": "tw_live",
     "season": "S1",
-    "effect": "依特定 6 個劍類職業達標等級提升攻擊力，每練滿 1 職（Lv.40）提供 +4%，最多疊滿 6 職提供 +24% 攻擊力（攻擊力亦會同步提升治療量）。",
-    "triggerNote": "需將戰士、大劍戰士、劍術士、盜賊、雙刀客、冰霜術士（沒錯，冰法也算！）練至指定職業等級。",
+    "officialEffect": "攻擊、移動、技能使用速度、施法與蓄力速度、技能冷卻時間恢復速度增加 10%。裝備強化至 +10 時，對敵人造成的傷害增加 7%。裝備強化至 +15 時，攻擊力增加 7%。",
+    "effect": "全速 +10%（攻速/移速/詠唱/技能速度/冷卻恢復），+10 增傷 7%、+15 攻擊力 +7%，全職業汎用神話畢業首選。",
+    "triggerNote": "幾乎無門檻、無副作用，同時兼顧手感與傷害；只要裝備達 +15 就能吃滿所有加成。",
     "recommendedClassIds": [
       "warrior",
       "greatsword",
       "swordmaster",
-      "ice-mage",
-      "rogue",
-      "dual-blade",
-      "healer",
+      "archer",
+      "crossbow",
+      "longbow",
       "mage",
-      "monk"
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
     ],
     "tags": [
-      "攻擊力",
-      "全職通用",
-      "中後期畢業",
-      "千劍6職"
+      "S1神話",
+      "8星武器",
+      "全速增益",
+      "畢業首選"
     ],
-    "source": "深淵商店每週碎片兌換／高階傳說符文合成",
-    "icon": "/images/runes/thousand-swords.webp"
+    "source": "S1 神話符文掉落／神話碎片合成"
   },
   {
-    "id": "sword-dance-plus",
-    "name": "劍舞+",
-    "krName": "검무+",
+    "id": "myriad-streams",
+    "name": "萬道水流的刻印",
+    "krName": "만갈래 물길",
     "slot": "weapon",
-    "rarity": "legendary",
+    "rarity": "mythic",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
     "serverStatus": "tw_live",
     "season": "S1",
-    "effect": "連續命中敵人時快速疊加傷害增幅層數，適合高頻多段攻擊與爆發職業作為 S1 開荒主力武器符文。",
-    "triggerNote": "連擊頻率越高暖機越快，與雙劍、劍術士及暗黑術士相性極佳。",
+    "officialEffect": "攻擊力增加 15%。每達成職業等級 50 時，攻擊力額外增加 1%，該效果最多可疊加 20 次。（所有職業皆可使用，依角色達成的職業等級資訊套用效果）",
+    "effect": "基礎常駐攻擊力 +15%，帳號同角色每達一個職業 Lv.50 再 +1%（最多 20 職 = 合計 +35% 常駐攻擊力）。",
+    "triggerNote": "可視為 S0「千把劍」的 S1 8★ 神話上位版；且不限劍職，任何職業練到 Lv.50 都能疊加。",
     "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1神話",
+      "8星武器",
+      "職業等級成長",
+      "最高+35%攻擊"
+    ],
+    "source": "S1 神話符文掉落／神話碎片合成"
+  },
+  {
+    "id": "infinity-weapon",
+    "name": "無限的刻印",
+    "krName": "무한",
+    "slot": "weapon",
+    "rarity": "mythic",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "使用基本攻擊時，所有技能的冷卻時間減少 9%。攻擊力增加 20%，使用技能時 5 秒期間攻擊速度增加 12%。",
+    "effect": "攻擊力 +20%、施放技能攻速 +12%，普攻命中減少全技能冷卻 9%（S0「驚異+」的 S1 神話上位版）。",
+    "triggerNote": "盜賊、修道士、暗黑術士等依賴普攻穿插減冷卻的職業極致畢業武器。",
+    "recommendedClassIds": [
+      "rogue",
+      "monk",
       "dark-mage",
       "swordmaster",
       "dual-blade",
-      "rogue"
+      "healer"
     ],
     "tags": [
-      "連擊",
-      "S1開荒",
-      "多段輸出"
+      "S1神話",
+      "8星武器",
+      "普攻減CD",
+      "攻速"
     ],
-    "source": "深淵掉落／傳說武器符文合成"
+    "source": "S1 神話符文掉落／神話碎片合成"
+  },
+  {
+    "id": "echoing-wrath",
+    "name": "迴盪震怒的刻印",
+    "krName": "메아리치는 진노",
+    "slot": "weapon",
+    "rarity": "mythic",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "連擊命中時，對前方廣範圍的敵人造成 11 倍基準傷害的傷害和 3.5 倍基準傷害的持續傷害：冰凍。重擊命中時，對前方廣範圍的敵人造成 11 倍基準傷害的傷害和 3.5 倍基準傷害的持續傷害：灼燒。此外，攻擊力增加 5%。裝備強化至 +10、+15 時，攻擊力各自額外增加 3%。（冷卻時間：各 8 秒）",
+    "effect": "連擊與重擊各觸發一次 11 倍廣範圍直傷並附帶冰凍／灼燒（CD 各 8 秒），+15 合計提供 +11% 攻擊力，兼顧元素觸發器。",
+    "triggerNote": "同時自帶「冰凍＋灼燒」兩種持續傷害，能直接幫防具觸發雪山、混沌或元素連動特效。",
+    "recommendedClassIds": [
+      "greatsword",
+      "warrior",
+      "fire-mage",
+      "ice-mage",
+      "dark-mage",
+      "fighter"
+    ],
+    "tags": [
+      "S1神話",
+      "8星武器",
+      "冰凍灼燒雙觸發",
+      "範圍直傷"
+    ],
+    "source": "S1 神話符文掉落／神話碎片合成"
   },
   {
     "id": "crystal-core",
-    "name": "結晶",
-    "krName": "결정의 검",
+    "name": "結晶的刻印",
+    "krName": "결정",
     "slot": "weapon",
     "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
     "serverStatus": "tw_live",
     "season": "S1",
-    "effect": "穩定提高技能傷害與常駐攻擊倍率，無嚴苛前置門檻，是千把劍尚未練滿 6 職前極佳的過渡與主力武器符文。",
-    "triggerNote": "無職業等級門檻，剛進深淵開荒即可馬上發揮完整戰力。",
+    "officialEffect": "追加打擊機率增加 18%。攻擊命中時，造成 35.6 倍基準傷害的持續傷害：冰凍。（冷卻時間：10 秒）",
+    "effect": "常駐追加打擊機率 +18%，攻擊附帶 35.6 倍基準傷害「冰凍」持續傷害（冷卻 10 秒）。",
+    "triggerNote": "無任何負面缺陷與暖機門檻，S1 開荒泛用度極高；同時能穩定提供冰凍異常觸發「雪山的刻印」。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "追加打擊",
+      "冰凍觸發"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成／未知符文"
+  },
+  {
+    "id": "flame-brand",
+    "name": "烈焰的刻印",
+    "krName": "불길",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "暴擊率增加 18%。攻擊命中時，造成 35.6 倍基準傷害的持續傷害：灼燒。（冷卻時間：10 秒）",
+    "effect": "常駐暴擊率 +18%，攻擊附帶 35.6 倍基準傷害「灼燒」持續傷害（冷卻 10 秒）。",
+    "triggerNote": "高暴擊配裝（搭配遙遠之光等高暴傷徽章）極強的 T1 武器符文，但若暴擊已溢出（如部分劍術士極限配置）需注意邊際遞減。",
+    "recommendedClassIds": [
+      "swordmaster",
+      "crossbow",
+      "fire-mage",
+      "dual-blade",
+      "dark-mage",
+      "archer"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "暴擊率",
+      "灼燒觸發"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成／未知符文"
+  },
+  {
+    "id": "fear-weapon",
+    "name": "恐怖的刻印",
+    "krName": "공포",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "暴擊傷害增加 18%。攻擊命中時，造成 35.6 倍基準傷害的持續傷害：絕望。（冷卻時間：10 秒）",
+    "effect": "暴擊傷害 +18%，並於攻擊命中時觸發 35.6 倍基準傷害「絕望」持續傷害（冷卻 10 秒）。",
+    "triggerNote": "因暴傷需乘上實際暴擊率，若無極高暴擊率或急需絕望觸發防具「混沌」，實戰常不如烈焰、結晶、終焉+ 或夜晚+；若已有滿層 S0 6★ 千把劍不建議硬換這顆過渡。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "swordmaster"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "暴擊傷害",
+      "絕望持續傷"
+    ],
+    "source": "S1 深淵／8星傳說武器符文箱／未知符文"
+  },
+  {
+    "id": "night-plus",
+    "name": "夜晚的刻印+",
+    "krName": "밤+",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加 20%。攻擊命中時，造成 35.6 倍基準傷害的持續傷害：恐懼。（冷卻時間：10 秒）",
+    "effect": "無條件常駐攻擊力 +20%，並附加 35.6 倍基準傷害「恐懼」持續傷害（冷卻 10 秒）。",
+    "triggerNote": "穩定不挑職的 S1 8★ 攻增底線選擇，自帶恐懼持續傷害亦能觸發防具「幻影的刻印+」破甲。",
+    "recommendedClassIds": [
+      "musician",
+      "bard",
+      "healer",
+      "priest",
+      "dark-mage",
+      "mage"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "常駐攻擊力",
+      "恐懼觸發"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成"
+  },
+  {
+    "id": "final-end-plus",
+    "name": "終焉的刻印+",
+    "krName": "종언+",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "累積：當與自己戰鬥中的敵人被擊殺時，攻擊力在 20 秒期間內增加 2%。該效果最多可疊加 10 次，持續時間各層獨立計算。攻擊力增加 24%。",
+    "effect": "常駐攻擊力 +24%，擊殺戰鬥中敵人再疊加最多 +20% 攻擊力（合計最高 +44%）。",
+    "triggerNote": "光看基礎就有常駐 +24% 攻（等同直接內建滿層千把劍白字條件），深淵多怪關卡極強；單體純王戰則吃常駐 24%。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "greatsword",
+      "fire-mage",
+      "ice-mage",
+      "dual-blade",
+      "archer"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "常駐24%攻",
+      "深淵清怪"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成"
+  },
+  {
+    "id": "gladiator-plus",
+    "name": "角鬥士的刻印+",
+    "krName": "투사+",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "對敵人造成的傷害增加 33%。缺陷：多段攻擊傷害減少 10%。",
+    "effect": "對敵人傷害大幅增加 +33%，代價為「多段攻擊（多目標擴散）傷害減少 10%」。",
+    "triggerNote": "對單體首領戰（如團本王房）屬於極高上限 T1 武器；若搭配神話防具「永恆」可移除缺陷副作用。",
+    "recommendedClassIds": [
+      "greatsword",
+      "longbow",
+      "fighter",
+      "swordmaster",
+      "dark-mage"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "高增傷",
+      "單體首領"
+    ],
+    "source": "S1 傳說武器符文合成／未知符文"
+  },
+  {
+    "id": "forgotten-plus",
+    "name": "遺忘的刻印+",
+    "krName": "망각+",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加 19%。基本攻擊命中時，所有技能的冷卻時間減少 9%。",
+    "effect": "攻擊力 +19%，且普攻命中可使所有技能冷卻減少 9%（可視為 S0「驚異+」的 8★ 加攻版）。",
+    "triggerNote": "盜賊、修道士等技能循環高度吃普攻減冷卻的職業在 S1 的傳說畢業首選。",
+    "recommendedClassIds": [
+      "rogue",
+      "monk",
+      "healer",
+      "priest",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "普攻減CD",
+      "循環核心"
+    ],
+    "source": "S1 傳說武器符文合成／未知符文"
+  },
+  {
+    "id": "wave-blade",
+    "name": "波動之刃的刻印",
+    "krName": "물결치는 날",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "使用技能時，下次基本攻擊命中時對目標額外造成 15.2 倍基準傷害的傷害，並使下 1 次攻擊的攻擊速度增加 10%。",
+    "effect": "技能接普攻可觸發 15.2 倍基準額外直傷並提速 10%。",
+    "triggerNote": "特別之處在於：暗黑術士的「暗影召喚手」普攻也能穩定觸發這條 15.2 倍直傷，在暗黑術士手中實戰佔比極高。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "swordmaster",
+      "monk"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "普攻直傷",
+      "暗黑術士特化"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成"
+  },
+  {
+    "id": "golden-crest",
+    "name": "金色紋章的刻印",
+    "krName": "황금 문장",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "對敵人造成的傷害增加 20%。裝備金色聖騎士神器時，攻擊力額外增加 10%。",
+    "effect": "常駐造成傷害 +20%，搭特定聖騎士神器再額外增加 10% 攻擊力。",
+    "triggerNote": "無條件 20% 增傷做為開荒過渡相當穩定。",
+    "recommendedClassIds": [
+      "warrior",
+      "priest",
+      "monk"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "常駐增傷"
+    ],
+    "source": "S1 賽季活動／8星傳說武器符文"
+  },
+  {
+    "id": "ancient-mage",
+    "name": "古代魔法師的刻印",
+    "krName": "옛 마법사",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "冷卻時間恢復速度增加 29%。缺陷：對敵人造成的傷害減少 10%。",
+    "effect": "冷卻恢復速度大幅 +29%（約等同縮減 22.5% 冷卻時間），缺陷為造成傷害 -10%。",
+    "triggerNote": "適合極度吃轉速／輔助 Buff 覆蓋的娛樂或輔助配法；若搭神話「永恆」可消除 -10% 傷害缺陷。",
+    "recommendedClassIds": [
+      "priest",
+      "healer",
+      "bard"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "冷卻恢復",
+      "缺陷詞條"
+    ],
+    "source": "S1 8星傳說武器符文合成"
+  },
+  {
+    "id": "eternal-mythic",
+    "name": "永恆的刻印",
+    "krName": "영원",
+    "slot": "armor",
+    "rarity": "mythic",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "移除所有缺陷效果。技能傷害量與基本攻擊傷害量增加 15%。",
+    "effect": "移除全身裝備所有「缺陷」負面詞條，並常駐技能＋普攻傷害 +15%。",
+    "triggerNote": "缺陷套裝的絕對核心！搭配「無法者」、「執政官」、「近衛兵+」、「角鬥士+」等高面板缺陷符文時能直接白嫖全部增傷而無副作用。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1神話",
+      "8星防具",
+      "消除缺陷",
+      "缺陷套核心"
+    ],
+    "source": "S1 神話防具符文掉落／神話碎片合成"
+  },
+  {
+    "id": "nameless-chaos",
+    "name": "無名混沌的刻印",
+    "krName": "이름 없는 혼돈",
+    "slot": "armor",
+    "rarity": "mythic",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "戰鬥中，每 5 秒使攻擊力在 5 秒內增加 10% ~ 30%。裝備強化至 +15 時，攻擊力增加的最大值變更為 40%。",
+    "effect": "全程常駐浮動 +10%～+30% 攻擊力（+15 防具上限變 +40%，平均 +25% 攻）。",
+    "triggerNote": "泛用性極高的純攻擊向神話防具，+15 防具部位直接拉出最高期待值。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1神話",
+      "8星防具",
+      "高攻擊力",
+      "強化+15質變"
+    ],
+    "source": "S1 神話防具符文掉落／神話碎片合成"
+  },
+  {
+    "id": "shattered-light",
+    "name": "碎裂之光的刻印",
+    "krName": "부서지는 빛",
+    "slot": "armor",
+    "rarity": "mythic",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "每次使用技能時，8 秒期間攻擊力增加 5.5%。該效果最多可疊加 5 次。裝備強化至 +15 時，有 50% 機率額外疊加一層。",
+    "effect": "每次用技能疊 +5.5% 攻擊力，滿 5 層常駐 +27.5% 攻擊力（+15 可更快疊滿）。",
+    "triggerNote": "技能循環快的職業基本全程滿層，與壓倒性力量並列防具頂點之一。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "lightning-mage",
+      "swordmaster",
+      "dual-blade",
+      "archer",
+      "rogue"
+    ],
+    "tags": [
+      "S1神話",
+      "8星防具",
+      "技能疊攻",
+      "最高27.5%"
+    ],
+    "source": "S1 神話防具符文掉落／神話碎片合成"
+  },
+  {
+    "id": "world-malice",
+    "name": "吞噬世界惡意的刻印",
+    "krName": "세상을 집어삼키는 악의",
+    "slot": "armor",
+    "rarity": "mythic",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "對持有元素持續傷害的敵人造成的傷害增加 16%，對敵人造成的無防備傷害增加 16%。裝備強化至 +10、+15 時，對敵人造成的傷害分別額外增加 3%。",
+    "effect": "對元素異常敵人 +16% 傷、無防備 +16% 傷，+15 再多 +6% 增傷。",
+    "triggerNote": "隊伍或武器帶灼燒／冰凍／觸電時收益驚人，深淵破防速刷表現極佳。",
+    "recommendedClassIds": [
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "crossbow",
+      "monk"
+    ],
+    "tags": [
+      "S1神話",
+      "8星防具",
+      "元素異常增傷",
+      "無防備增傷"
+    ],
+    "source": "S1 神話防具符文掉落／神話碎片合成"
+  },
+  {
+    "id": "darkened-aura",
+    "name": "染黑光環的刻印",
+    "krName": "검게 물든 아우라",
+    "slot": "armor",
+    "rarity": "mythic",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "受到的傷害增加 15%，對敵人造成的傷害增加 15%。恢復隊友或使用恢復藥水時，15 秒期間受到傷害增加的效果無效。裝備強化至 +10、+15 時，對敵人造成的傷害分別額外增加 6%。",
+    "effect": "+15 合計提供 +27% 對敵傷害，且治療隊友或喝水可抵消 15 秒易傷副作用。",
+    "triggerNote": "對治癒師／祭司等可頻繁回血隊友的輔助職而言基本零副作用，滿強高達 +27% 增傷。",
+    "recommendedClassIds": [
+      "healer",
+      "priest",
+      "monk",
+      "bard"
+    ],
+    "tags": [
+      "S1神話",
+      "8星防具",
+      "輔助高傷",
+      "喝水消副作用"
+    ],
+    "source": "S1 神話防具符文掉落／神話碎片合成"
+  },
+  {
+    "id": "sealed-fate",
+    "name": "封閉命運的刻印",
+    "krName": "닫힌 운명",
+    "slot": "armor",
+    "rarity": "mythic",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊命中時，生成結界對目標及其周圍造成 6.8 倍基準傷害的傷害，並賦予弱化效果：防具破壞，在 10 秒期間內使受到的傷害增加 10%。結界會以 1、2、4 層疊加，達到最大值後會重新回到 1 層。（冷卻時間：5 秒）防具破壞不會重複適用。",
+    "effect": "每 5 秒生成結界造成 6.8 倍範圍傷，並附加 10 秒「防具破壞（易傷 +10%）」。",
+    "triggerNote": "集直傷與團隊破甲（防具破壞）於一體，團隊只須 1 人帶防具破壞即可覆蓋全隊。",
+    "recommendedClassIds": [
+      "warrior",
+      "monk",
+      "bard",
+      "priest",
+      "greatsword"
+    ],
+    "tags": [
+      "S1神話",
+      "8星防具",
+      "防具破壞",
+      "團隊增傷"
+    ],
+    "source": "S1 神話防具符文掉落／神話碎片合成"
+  },
+  {
+    "id": "shadow-corridor",
+    "name": "暗影交織迴廊的刻印",
+    "krName": "그림자 엮인 회랑",
+    "slot": "armor",
+    "rarity": "mythic",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "戰鬥中分別每 2 秒、3 秒、4 秒發射魔力鎖鏈，對前方的敵人造成 2.5 倍基準傷害的傷害。裝備強化至 +15 時，追加每 5 秒發射一次的魔力鎖鏈。",
+    "effect": "自動定期朝前方發射 2.5 倍基準傷害魔力鎖鏈，高頻補充直接傷害。",
+    "triggerNote": "站樁或貼身近戰穩定吃滿前方判定，裝備 +15 多一條 5 秒軸鎖鏈。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "dark-mage",
+      "fighter"
+    ],
+    "tags": [
+      "S1神話",
+      "8星防具",
+      "自動直傷",
+      "近戰貼身"
+    ],
+    "source": "S1 神話防具符文掉落／神話碎片合成"
+  },
+  {
+    "id": "falling-stars",
+    "name": "傾瀉之星的刻印",
+    "krName": "쏟아지는 별",
+    "slot": "armor",
+    "rarity": "mythic",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "戰鬥中每 15 秒以閃光打擊自身周圍 15m 範圍內的隨機敵人，對目標造成 31.5 倍基準傷害的傷害，並對目標周圍 2m 範圍內的對象造成 4.5 倍基準傷害的傷害。使用絕招時，以閃光打擊自身周圍 15m 範圍內的所有敵人。",
+    "effect": "每 15 秒轟出 31.5 倍閃光打擊，開絕招時打擊 15m 範圍所有敵人。",
+    "triggerNote": "絕招循環快的職業爆發力十足，深淵清怪亦極具觀賞性與傷害貢獻。",
+    "recommendedClassIds": [
+      "mage",
+      "fire-mage",
+      "lightning-mage",
+      "dark-mage",
+      "musician"
+    ],
+    "tags": [
+      "S1神話",
+      "8星防具",
+      "絕招連動",
+      "高倍率直傷"
+    ],
+    "source": "S1 神話防具符文掉落／神話碎片合成"
+  },
+  {
+    "id": "overwhelming-power",
+    "name": "壓倒性力量的刻印",
+    "krName": "압도적인 힘",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "強擊傷害增加 6%，攻擊力增加 6%，暴擊機率增加 4%。徽章的覺醒效果啟用時，20 秒內此符文增加的能力值變為兩倍。",
+    "effect": "常駐強擊 +6%、攻擊力 +6%、暴擊 +4%；觸發徽章覺醒期間 20 秒內全部變兩倍（12% / 12% / 8%）。",
+    "triggerNote": "S1 覺醒體系必備萬金油防具，與遙遠之光、大魔法師、山脈君主等覺醒徽章完美連動；搭配「盲眼預言者」縮減覺醒冷卻覆蓋率更高。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "覺醒連動",
+      "全職泛用"
+    ],
+    "source": "S1 深淵／8星傳說防具符文箱"
+  },
+  {
+    "id": "outlaw-edge",
+    "name": "無法者的刻印",
+    "krName": "무법자",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "戰鬥中，每 5 秒有 75% 機率在 5 秒期間使對敵人造成的傷害增加 20%，暴擊機率增加 10%。缺陷：若未增加，則減少相同數值。",
+    "effect": "每 5 秒 75% 機率「增傷 +20%、暴率 +10%」，25% 機率反扣同數值（平均期望 +10% 增傷 / +5% 暴率）。",
+    "triggerNote": "搭配神話「永恆的刻印」移除缺陷後，就變成穩賺不賠的超高期望值神防具；無永恆時則屬於高波動賭臉輸出位。",
     "recommendedClassIds": [
       "dark-mage",
       "archer",
       "crossbow",
       "lightning-mage",
       "dancer",
-      "musician"
+      "rogue"
     ],
     "tags": [
-      "S1開荒",
-      "穩定增傷",
-      "遠程法系"
+      "S1傳說",
+      "8星防具",
+      "缺陷套",
+      "搭配永恆無副作用"
     ],
-    "source": "深淵地下城／符文合成"
+    "source": "S1 8星傳說防具符文合成／未知符文"
   },
   {
-    "id": "tyrant-fang",
-    "name": "暴君",
-    "krName": "폭군",
-    "slot": "weapon",
+    "id": "archon-armor",
+    "name": "執政官的刻印",
+    "krName": "집정관",
+    "slot": "armor",
     "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
     "serverStatus": "tw_live",
     "season": "S1",
-    "effect": "大幅強化高倍率爆發技能與強擊傷害，在短時間爆發窗口（如黃昏時刻、滿蓄力狙擊）收益極高。",
-    "triggerNote": "搭配團隊破防期或大招爆發軸使用效益最佳。",
+    "officialEffect": "對敵人造成的傷害增加 23%。缺陷：技能使用速度與施法及蓄力速度減少 8%。",
+    "effect": "常駐對敵人傷害大幅 +23%，缺陷為技能與詠唱蓄力速度 -8%。",
+    "triggerNote": "純論單顆防具的 23% 增傷非常暴力；有「永恆」可直接免除減速副作用。",
     "recommendedClassIds": [
       "dark-mage",
-      "fire-mage",
       "longbow",
+      "greatsword",
+      "fire-mage"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "高增傷23%",
+      "缺陷詞條"
+    ],
+    "source": "S1 8星傳說防具符文合成／未知符文"
+  },
+  {
+    "id": "royal-guard-plus",
+    "name": "近衛兵的刻印+",
+    "krName": "근위병+",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加 23%。缺陷：冷卻時間恢復速度減少 7%。",
+    "effect": "常駐攻擊力 +23%，缺陷為冷卻恢復速度 -7%。",
+    "triggerNote": "缺陷套「永恆」的好朋友之一；無永恆時不建議給吃技能轉速的職業配戴。",
+    "recommendedClassIds": [
+      "greatsword",
+      "longbow",
+      "archer"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "攻擊力+23%",
+      "缺陷詞條"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "templar-armor",
+    "name": "神殿騎士的刻印",
+    "krName": "성전사",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "連擊傷害增加 23%。缺陷：暴擊率減少 8%。",
+    "effect": "連擊傷害 +23%，缺陷為暴擊率 -8%。",
+    "triggerNote": "若搭配神話「永恆」移除降暴率，是連擊系職業的極高輸出拼圖。",
+    "recommendedClassIds": [
+      "swordmaster",
+      "dual-blade",
+      "dancer"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "連擊傷害",
+      "缺陷詞條"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "forged-light",
+    "name": "鍛造之光的刻印",
+    "krName": "단조의 빛",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "對敵人造成的傷害增加 24%。無防備傷害減少 15%。",
+    "effect": "常駐造成傷害 +24%，對破防（無防備）目標傷害 -15%。",
+    "triggerNote": "對不易進入破防或非破防打木樁時間多的王很穩，注意扣無防備不屬「缺陷」字眼（永恆無法消除）。",
+    "recommendedClassIds": [
+      "archer",
+      "crossbow",
+      "mage",
+      "fire-mage",
+      "dark-mage"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "常駐24%傷"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "unstable-power",
+    "name": "不穩之力的刻印",
+    "krName": "불안정한 힘",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "戰鬥開始時，對敵人造成的傷害增加 22%。被破防時效果消失，並在 30 秒後重新啟用。",
+    "effect": "進戰即享常駐 +22% 增傷；只有自己吃招被破防時才會暫時失效 30 秒。",
+    "triggerNote": "只要走位閃掉強控不讓自己被破防，實戰等於無條件 +22% 增傷，遠程與熟手近戰神卡。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "archer",
+      "longbow",
+      "crossbow",
+      "mage",
+      "ice-mage"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "無條件22%傷",
+      "躲破防保持"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成"
+  },
+  {
+    "id": "commander-armor",
+    "name": "指揮官的刻印",
+    "krName": "지휘관",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "強擊、連擊、無防備、暴擊、追擊攻擊時，8 秒期間攻擊力增加 4.5%，該效果最多可疊加 5 次。每層攻擊力增加效果的持續時間各自獨立計算。",
+    "effect": "觸發任意強化判定（強擊/連擊/無防備/暴擊/追擊）即疊 +4.5% 攻，滿 5 層常駐 +22.5% 攻擊力。",
+    "triggerNote": "極度容易在實戰 2～3 秒內疊滿，無任何副作用的 S1 頂級通用輸出防具。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
       "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "常駐22.5%攻",
+      "極易疊滿"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成"
+  },
+  {
+    "id": "dusk-armor",
+    "name": "黃昏的刻印",
+    "krName": "황혼",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "累積：每次攻擊命中時，在 8 秒內對敵人造成的傷害增加 1.4%。該效果最多可疊加 16 次，每層持續時間獨立計算。",
+    "effect": "每次攻擊命中疊 +1.4% 傷，滿 16 層最高提供 +22.4% 傷害（持續 8 秒）。",
+    "triggerNote": "高攻速、多段數職業（雙刀、劍術士、格鬥家、暗黑術士、樂師）幾乎全程滿層。",
+    "recommendedClassIds": [
+      "dual-blade",
+      "swordmaster",
+      "fighter",
+      "dark-mage",
+      "bard",
+      "musician",
+      "rogue"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "最高22.4%傷",
+      "高段數適配"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成"
+  },
+  {
+    "id": "emerald-forest",
+    "name": "翡翠森林的刻印",
+    "krName": "에메랄드 숲",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "積累：累積效果所需次數時，額外累積 1 次。對敵人造成的傷害增加 10%。",
+    "effect": "所有「積累」型符文所需次數加速 +1，並常駐造成傷害 +10%。",
+    "triggerNote": "配合妖精群、水晶花瓣、木鹿、蒼翠巨木等積累型防具可大幅提升觸發頻率。",
+    "recommendedClassIds": [
+      "mage",
+      "ice-mage",
+      "dark-mage",
+      "bard"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "積累加速",
+      "常駐10%傷"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "sky-forge",
+    "name": "天穹熔爐的刻印",
+    "krName": "하늘 용광로",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加 10%。累積：戰鬥時，每 5 秒獲得天空烈焰效果。此效果最多可疊加 8 次。使用終極技時，消耗所有天空烈焰，在 15 秒內對敵人造成的傷害每消耗一層疊加增加 3.5%。戰鬥開始時，立即獲得 2 層疊加。",
+    "effect": "常駐 +10% 攻，大招期配合滿層天空烈焰可爆發額外 +28% 傷害（持續 15 秒）。",
+    "triggerNote": "大招爆發流職業（搭配純粹之力徽章）的優秀防具拼圖。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "longbow",
+      "fire-mage",
       "greatsword"
     ],
     "tags": [
-      "強擊",
-      "單輪爆發",
-      "S1開荒"
+      "S1傳說",
+      "8星防具",
+      "大招爆發",
+      "最高28%傷"
     ],
-    "source": "團隊副本／傳說符文合成"
+    "source": "S1 8星傳說防具符文合成"
   },
   {
-    "id": "soul-reaper",
-    "name": "靈魂收割者",
+    "id": "setting-moon",
+    "name": "西沉之月的刻印",
+    "krName": "서쪽 하늘의 달",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "累積：攻擊力和防禦力增加 6%。戰鬥開始時，直到戰鬥結束為止，每 30 秒攻擊力和防禦力額外增加 2%，該效果最多可疊加 10 次。",
+    "effect": "進戰即享攻防 +6%，每 30 秒額外 +2% 攻防（打滿 5 分鐘疊到合計 +26% 攻防）。",
+    "triggerNote": "長線團本或單挑高難副本越打越強、越打越硬。",
+    "recommendedClassIds": [
+      "warrior",
+      "monk",
+      "priest",
+      "healer",
+      "ice-mage"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "長線攻防",
+      "最高26%"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "morning-star",
+    "name": "晨星的刻印",
+    "krName": "새벽별",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "累積：每次使用技能時，在 8 秒內技能冷卻時間恢復速度提升 3%。該效果最多可疊加 6 次，每層持續時間獨立計算。",
+    "effect": "每次用技能提升冷卻恢復 3%，滿 6 層最高提供 +18% 冷卻時間恢復速度。",
+    "triggerNote": "吟遊詩人、祭司、樂師與高頻法系保持技能不間斷的實用防具。",
+    "recommendedClassIds": [
+      "bard",
+      "musician",
+      "priest",
+      "healer",
+      "lightning-mage"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "冷卻恢復18%",
+      "循環流"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "blind-prophet",
+    "name": "盲眼預言者的刻印",
+    "krName": "눈먼 예언자",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "覺醒的冷卻時間減少 38 秒。",
+    "effect": "將徽章覺醒冷卻從 90 秒大幅縮短至 52 秒（覆蓋率大幅提升）。",
+    "triggerNote": "搭配「遙遠之光」、「大魔法師」、「山脈君主」、「破碎天空」等強覺醒徽章＋「壓倒性力量」時效益超高。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "fire-mage",
+      "lightning-mage",
+      "swordmaster",
+      "greatsword"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "覺醒CD-38秒",
+      "覺醒套核心"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "immortal-armor",
+    "name": "不死的刻印",
+    "krName": "불멸",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "對敵人造成的傷害增加 18%。阻擋 1 次使角色陷入無法行動的攻擊並大量恢復體力。此後 3 秒期間內受到的傷害減少 80%。與同類的抵抗無法行動效果共享冷卻時間。（冷卻時間：180 秒）無法防止超過最大體力 2 倍的傷害。",
+    "effect": "常駐 +18% 增傷＋自帶 1 次免死急救（補血＋3 秒減傷 80%，冷卻 180 秒）。",
+    "triggerNote": "開荒地獄高難深淵、白魅魔的頂級保命兼輸出防具（相當於 8★ 升級帶增傷的茉麗安恩寵）。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "免死一次",
+      "常駐18%傷"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成"
+  },
+  {
+    "id": "bark-armor",
+    "name": "樹皮的刻印",
+    "krName": "나무껍질",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "對敵人造成的傷害增加 20%，使用快捷欄道具時，10 秒內受到的傷害減少 10%。戰鬥中受到持續傷害時，會自動使用繃帶。（冷卻時間：20 秒）",
+    "effect": "常駐對敵傷害 +20%，喝水減傷 10%，且自動繃帶解持續傷害。",
+    "triggerNote": "不用看條件直接給足 +20% 增傷，省心又穩定，高難掛機與開荒都很實用。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "常駐20%傷",
+      "生存便利"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "golden-field",
+    "name": "黃金原野的刻印",
+    "krName": "황금 들판",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "體力在 75% 以上時，攻擊力增加 20%。",
+    "effect": "高血線（HP ≥ 75%）時常駐攻擊力 +20%。",
+    "triggerNote": "遠程職、冰法或團隊有主補時幾乎等同常駐 +20% 攻；吃持續自傷的暗黑術士需留意血線維持。",
+    "recommendedClassIds": [
+      "healer",
+      "priest",
+      "archer",
+      "longbow",
+      "mage",
+      "ice-mage"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "高血線+20%攻"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "silent-mountain",
+    "name": "沉默之山的刻印",
+    "krName": "침묵하는 산",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "4 秒期間若未移動，攻擊力增加 22%。",
+    "effect": "站樁 4 秒未移動即獲得攻擊力 +22%。",
+    "triggerNote": "長弓兵等遠距離定點砲台收益很高；近戰或高機動風箏職不建議用。",
+    "recommendedClassIds": [
+      "longbow",
+      "fire-mage",
+      "mage"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "站樁+22%攻"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "verdant-tree",
+    "name": "蒼翠巨木的刻印",
+    "krName": "푸른 거목",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "積累：技能使用 5 次時，直到戰鬥結束為止技能傷害量增加 2.2%。此效果最多可疊加 10 次。",
+    "effect": "戰鬥中每放 5 次技能永久增加技能傷害 2.2%，滿 10 層整場 +22% 技能傷害量。",
+    "triggerNote": "長線團本必熱機疊滿 22% 技能傷害量，注意短程爆發房暖機較慢。",
+    "recommendedClassIds": [
+      "mage",
+      "lightning-mage",
+      "dark-mage",
+      "bard",
+      "musician"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "積累疊傷",
+      "長線+22%技傷"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "holy-edict",
+    "name": "神聖敕令的刻印",
+    "krName": "신성한 칙령",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "恢復隊友體力時，5 秒期間攻擊力增加 15%，恢復量增加 9%。",
+    "effect": "治療隊友時提供 5 秒 +15% 攻擊力與 +9% 恢復量。",
+    "triggerNote": "治癒師與祭司的本命輔助防具，攻擊力提高亦會二次放大治療量。",
+    "recommendedClassIds": [
+      "healer",
+      "priest",
+      "monk"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "治療專屬",
+      "攻補雙增"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "phantom-plus",
+    "name": "幻影的刻印+",
+    "krName": "환영+",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加 18%。攻擊擁有持續傷害：恐懼的敵人時，賦予弱化效果：防具破壞，在 10 秒期間內使其受到的傷害增加 10%。（冷卻時間：3 秒）防具破壞不會重複適用。",
+    "effect": "攻擊力 +18%，且攻擊帶「恐懼」持續傷害的敵人可附加 10 秒防具破壞（團隊易傷 +10%）。",
+    "triggerNote": "搭配「夜晚的刻印+」或暗黑術士恐懼來源非常好用。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "musician",
+      "bard",
+      "rogue"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "攻擊力+18%",
+      "防具破壞"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "solver-plus",
+    "name": "解決者的刻印+",
+    "krName": "해결사+",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "對敵人造成的傷害增加 7%。攻擊速度增加 30%，基本攻擊的追擊機率增加 30%。",
+    "effect": "傷害 +7%、攻速 +30%、普攻追擊機率 +30%。",
+    "triggerNote": "吃普攻減冷卻（遺忘+/無限）或暗黑術士召喚手／普攻頻率高的職業手感神卡。",
+    "recommendedClassIds": [
+      "rogue",
+      "monk",
+      "dark-mage",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "攻速+30%",
+      "普攻追擊"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "chaos-armor",
+    "name": "混沌的刻印",
+    "krName": "혼돈",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "被自身攻擊命中的目標從自身受到持續傷害：灼燒、持續傷害：冰凍、持續傷害：觸電、持續傷害：創傷、持續傷害：中毒、持續傷害：絕望、持續傷害：恐懼、持續傷害：審判效果時，每次都會累積層數。當層數累積至 3 次時，消耗全部層數造成 10.2 倍基準傷害的傷害。此效果對每個目標在 4 秒內只能發動一次。",
+    "effect": "自身對敵人施加任 3 次持續傷害後消耗層數引爆 10.2 倍基準傷害（每目標 CD 4 秒）。",
+    "triggerNote": "火法、暗黑術士、盜賊或帶元素持續傷武器（如烈焰、結晶、恐怖）時可穩定觸發額外直傷。",
+    "recommendedClassIds": [
+      "fire-mage",
+      "dark-mage",
+      "rogue",
+      "ice-mage"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "持續傷害引爆",
+      "10.2倍直傷"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "snow-mountain",
+    "name": "雪山的刻印",
+    "krName": "설산",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊擁有持續傷害：冰凍的敵人時，追擊機率在 5 秒內增加 16%。（冷卻時間：3 秒）",
+    "effect": "打冰凍狀態敵人可使追擊（追加打擊）機率 5 秒內 +16%。",
+    "triggerNote": "冰霜術士或配戴「結晶的刻印」武器時幾乎常駐 16% 追擊率。",
+    "recommendedClassIds": [
+      "ice-mage",
+      "crossbow",
+      "archer",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "冰凍連動",
+      "追擊機率+16%"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "sandstorm-armor",
+    "name": "沙塵暴的刻印",
+    "krName": "모래폭풍",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "技能使用速度和攻擊速度增加 10%。命中無防備狀態的敵人時，10 秒期間技能使用速度和攻擊速度額外增加 24%。",
+    "effect": "常駐攻速與技速 +10%，擊中無防備（破防）敵人再額外 +24%（合計 +34% 雙速）。",
+    "triggerNote": "深淵小怪／團本破防階段手感起飛。",
+    "recommendedClassIds": [
+      "dual-blade",
+      "swordmaster",
+      "monk",
+      "fighter"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "攻速技速",
+      "無防備提速"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "shatter-plus",
+    "name": "粉碎的刻印+",
+    "krName": "분쇄+",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加 6%。命中無防備狀態的敵人時，10 秒期間對敵人造成的傷害增加 28%。",
+    "effect": "攻擊力 +6%，打中破防（無防備）目標後 10 秒內傷害大幅 +28%。",
+    "triggerNote": "深淵競速／多破防隊伍爆發專用核心防具（經常搭「鉤爪的刻印+」）。",
+    "recommendedClassIds": [
+      "monk",
+      "warrior",
+      "longbow",
+      "greatsword",
+      "fighter"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "無防備+28%傷",
+      "深淵競速"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "claw-plus",
+    "name": "鉤爪的刻印+",
+    "krName": "갈퀴발톱+",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "破防技能造成的傷害增加 24%。此外，對敵人造成的破防傷害增加 24%，無防備傷害增加 24%。",
+    "effect": "破防技能傷、破防量與無防備傷害全面 +24%。",
+    "triggerNote": "修道士、戰士、長弓兵與深淵破防手在副本快速削條與搶無防備爆發的神兵。",
+    "recommendedClassIds": [
+      "monk",
+      "warrior",
+      "longbow",
+      "fighter"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "破防+24%",
+      "無防備+24%"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "torrent-plus",
+    "name": "奔流的刻印+",
+    "krName": "격류+",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "使用技能時，25% 機率 5 秒期間施法與蓄力速度及技能使用速度增加 20%。",
+    "effect": "施法與蓄力、技能速度觸發時 +20%（5 秒）。",
+    "triggerNote": "蓄力/讀條職業（長弓、法師、大劍）的手感補充備案，常駐穩定度則優先看「執念的刻印+」。",
+    "recommendedClassIds": [
+      "mage",
+      "fire-mage",
+      "longbow",
+      "greatsword"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "施法蓄力提速"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "obsession-plus",
+    "name": "執念的刻印+",
+    "krName": "집념+",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "施法與蓄力速度增加 25%，對敵人造成的傷害增加 10%。",
+    "effect": "無條件常駐施法與蓄力速度 +25%、傷害 +10%。",
+    "triggerNote": "法系（火焰/電擊/冰霜/魔導）與蓄力職業非常舒服的常駐手感核心。",
+    "recommendedClassIds": [
+      "fire-mage",
+      "lightning-mage",
+      "mage",
+      "ice-mage",
+      "longbow",
+      "dark-mage"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "施法蓄力+25%",
+      "常駐10%傷"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "breeze-armor",
+    "name": "微風的刻印",
+    "krName": "산들바람",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "戰鬥開始時或使用移動技能時，獲得 4 層持續 16 秒的加速效果。每層加速效果使連擊傷害增加 5.5%。每 4 秒失去 1 層加速效果疊加。",
+    "effect": "開戰或用移動技即獲得 4 層連擊傷害 +22%，隨時間遞減可靠位移技能續滿。",
+    "triggerNote": "舞者、弓手、雙刀客等位移技能頻繁的連擊職極為契合。",
+    "recommendedClassIds": [
+      "dancer",
+      "archer",
+      "dual-blade",
+      "rogue"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "連擊+22%",
+      "位移續層"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "slash-plus",
+    "name": "切割的刻印+",
+    "krName": "베기+",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊擁有持續傷害：創傷的敵人時，攻擊力在 5 秒內增加 20%。（冷卻時間：3 秒）",
+    "effect": "目標身上有「創傷」持續傷害時，5 秒內攻擊力 +20%（冷卻 3 秒）。",
+    "triggerNote": "劍術士（血風的刻印+）與自帶創傷的戰士、長弓、雙刀職近乎常駐 +20% 攻擊力。",
+    "recommendedClassIds": [
+      "swordmaster",
+      "warrior",
+      "dual-blade",
+      "longbow"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "創傷連動",
+      "攻擊力+20%"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "barren-plus",
+    "name": "荒蕪的刻印+",
+    "krName": "황무지+",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "持有資源低於 50% 時，對敵人造成的傷害增加 12%，追擊機率增加 7%。",
+    "effect": "低資源狀態下增傷 +12%、追擊機率 +7%。",
+    "triggerNote": "適合長期低魔力／低資源運作的職系作為備用拼圖。",
+    "recommendedClassIds": [
+      "fire-mage",
+      "lightning-mage"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "低資源增傷"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "fairy-swarm",
+    "name": "妖精群的刻印",
+    "krName": "요정 무리",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "積累：技能使用 7 次時，所有技能的冷卻時間減少 2.1 秒。（冷卻時間：3 秒）",
+    "effect": "每放 7 次技能減少全技能冷卻 2.1 秒（搭翡翠森林僅需 6 次）。",
+    "triggerNote": "輔助或依賴高頻施放技能的職業相當好用。",
+    "recommendedClassIds": [
+      "bard",
+      "musician",
+      "priest",
+      "lightning-mage"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "積累減CD"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "crystal-petal",
+    "name": "水晶花瓣的刻印",
+    "krName": "수정 꽃잎",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "積累：暴擊攻擊命中 6 次時，下次攻擊命中時造成 4.5 倍基準傷害的傷害，自身攻擊力在 10 秒期間內增加 12%。（冷卻時間：3 秒）",
+    "effect": "暴擊命中 6 次觸發 4.5 倍直傷＋10 秒攻擊力 +12%。",
+    "triggerNote": "高暴擊高段數職業（劍術士、弩手、雙刀）相當好觸發。",
+    "recommendedClassIds": [
+      "swordmaster",
+      "crossbow",
+      "dual-blade",
+      "archer"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "暴擊積累",
+      "+12%攻"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "wooden-deer",
+    "name": "木鹿的刻印",
+    "krName": "목록",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "積累：追加打擊攻擊命中 6 次時，下次攻擊命中時造成 5.6 倍基準傷害的傷害，並且自身攻擊力在 10 秒內增加 12%。（冷卻時間：4 秒）",
+    "effect": "追加打擊命中 6 次觸發 5.6 倍直傷＋10 秒攻擊力 +12%。",
+    "triggerNote": "搭配武器「結晶的刻印」（追加打擊+18%）或追擊配裝觸發非常順暢。",
+    "recommendedClassIds": [
+      "archer",
+      "crossbow",
+      "ice-mage",
+      "dark-mage"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "追擊積累",
+      "+12%攻"
+    ],
+    "source": "S1 8星傳說防具符文合成"
+  },
+  {
+    "id": "distant-light",
+    "name": "遙遠之光的刻印",
+    "krName": "아득한 빛",
+    "slot": "emblem",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊時有 50% 機率覺醒，持續 20 秒期間暴擊率增加 20%，暴擊傷害增加 50%。（冷卻時間：90 秒）常駐效果：暴擊率增加 5%，暴擊傷害增加 10%，對敵人造成的傷害增加 5%。",
+    "effect": "常駐暴率 +5%/暴傷 +10%/增傷 +5%；覺醒 20 秒暴率再 +20%、暴傷 +50%（S1 第一通用徽章）。",
+    "triggerNote": "除了暴擊極限溢出的劍術士之外，S1 幾乎全職業無腦首選；若搭防具「盲眼預言者」把 CD 縮到 52 秒更強。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星徽章",
+      "覺醒暴傷",
+      "全職首選"
+    ],
+    "source": "S1 深淵／8星傳說徽章合成／未知徽章符文"
+  },
+  {
+    "id": "merciless-predator",
+    "name": "無情掠食者的刻印",
+    "krName": "무자비한 포식자",
+    "slot": "emblem",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "無防備攻擊時覺醒，在 20 秒期間內對敵人造成的技能傷害增加 55%，並且所有技能的冷卻時間都會重置。（冷卻時間：90 秒）常駐效果：對敵人造成的傷害增加 21%。",
+    "effect": "常駐傷害大幅 +21%；打無防備狀態覺醒 20 秒技能傷害 +55% 並立即重置全技能冷卻。",
+    "triggerNote": "常駐 21% 增傷本身極強，且在深淵與團隊破防期能打兩輪全套技能，修道士、暗黑術士與爆發職超愛。",
+    "recommendedClassIds": [
+      "monk",
+      "dark-mage",
+      "warrior",
+      "longbow",
+      "greatsword",
+      "swordmaster"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星徽章",
+      "常駐21%傷",
+      "破防重置CD"
+    ],
+    "source": "S1 深淵／8星傳說徽章合成"
+  },
+  {
+    "id": "archmage-emblem",
+    "name": "大魔法師的刻印",
+    "krName": "대마법사",
+    "slot": "emblem",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊時有 50% 機率覺醒，在 20 秒內攻擊力提升 45%，技能使用速度、施法及蓄力速度提升 25%。（冷卻時間：90 秒）常駐效果：技能使用速度、施法及蓄力速度提升 14%，施法及蓄力技能的傷害量提升 14%。",
+    "effect": "常駐雙速 +14%／施法蓄力技傷 +14%；覺醒 20 秒攻擊力 +45%、雙速 +25%。",
+    "triggerNote": "電擊術士、火焰術士、魔法師與長弓兵等重施法蓄力的職系頂級徽章。",
+    "recommendedClassIds": [
+      "lightning-mage",
+      "fire-mage",
+      "mage",
+      "ice-mage",
+      "longbow",
+      "dark-mage"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星徽章",
+      "施法蓄力",
+      "覺醒+45%攻"
+    ],
+    "source": "S1 8星傳說徽章合成／未知徽章符文"
+  },
+  {
+    "id": "mountain-lord",
+    "name": "山脈君主的刻印",
+    "krName": "산맥 군주",
+    "slot": "emblem",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊時以 50% 機率覺醒，在 20 秒期間內重擊傷害增加 60%。此外在持續時間內攻擊命中時對目標及 3m 範圍內的敵人造成 15.5 倍基準傷害的額外傷害，此效果每 3 秒只能觸發一次。（冷卻時間：90 秒）常駐效果：重擊傷害增加 8%，技能使用速度增加 8%。",
+    "effect": "常駐重擊傷 +8%／技能速度 +8%；覺醒 20 秒重擊傷 +60% 並每 3 秒炸 15.5 倍直傷。",
+    "triggerNote": "大劍戰士、長弓兵、戰士與重擊特化職業極強。",
+    "recommendedClassIds": [
+      "greatsword",
+      "longbow",
+      "warrior",
+      "fighter",
+      "swordmaster"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星徽章",
+      "重擊特化",
+      "範圍直傷"
+    ],
+    "source": "S1 8星傳說徽章合成／未知徽章符文"
+  },
+  {
+    "id": "shattered-sky",
+    "name": "破碎天空的刻印",
+    "krName": "부서진 하늘",
+    "slot": "emblem",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊時以 50% 機率覺醒，在 20 秒期間內連擊傷害增加 60%。此外，持續時間內攻擊命中時造成 2.9 倍基準傷害的額外傷害，此效果每 0.5 秒只能觸發一次。（冷卻時間：90 秒）常時效果：連擊傷害增加 8%，冷卻時間恢復速度增加 8%。",
+    "effect": "常時連擊傷 +8%／冷卻恢復 +8%；覺醒 20 秒連擊傷 +60% 並每 0.5 秒附帶 2.9 倍額外直傷。",
+    "triggerNote": "雙刀客、劍術士、舞者與格鬥家等高頻連擊職（特別是暴擊率已高不需要遙遠之光的劍術士）畢業首選。",
+    "recommendedClassIds": [
+      "swordmaster",
+      "dual-blade",
+      "dancer",
+      "fighter",
+      "rogue"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星徽章",
+      "連擊特化",
+      "冷卻恢復+8%"
+    ],
+    "source": "S1 8星傳說徽章合成／未知徽章符文"
+  },
+  {
+    "id": "pure-power",
+    "name": "純粹之力的刻印",
+    "krName": "순수한 힘",
+    "slot": "emblem",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "使用絕招時，30 秒期間對敵人造成的傷害增加 30%。絕招量條獲得量增加 20%。",
+    "effect": "絕招條獲取 +20%，開絕招後 30 秒增傷 +30%（類似 S0「加護」的 8★ 上位，可手動控爆發軸）。",
+    "triggerNote": "不走「覺醒」體系、改配合天穹熔爐走純大招軸時的穩定選項。",
+    "recommendedClassIds": [
+      "dark-mage",
+      "longbow",
+      "greatsword"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星徽章",
+      "絕招增傷30%",
+      "可控爆發"
+    ],
+    "source": "S1 8星傳說徽章合成"
+  },
+  {
+    "id": "melting-earth",
+    "name": "熔化大地的刻印",
+    "krName": "대지를 녹이는",
+    "slot": "emblem",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊時 50% 機率覺醒，在 20 秒期間內常時效果的發動週期變為 1 秒，對範圍內的所有敵人造成傷害。（冷卻時間：90 秒）常時效果：戰鬥中，每 5 秒對 5m 範圍內最近的目標造成 11.8 倍基準傷害的傷害。",
+    "effect": "常時每 5 秒自動炸 11.8 倍傷；覺醒 20 秒內變每秒對範圍全體炸一次。",
+    "triggerNote": "近戰貼臉刷群怪時相當舒壓的直傷型覺醒徽章。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "monk",
+      "fighter"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星徽章",
+      "貼身直傷",
+      "覺醒群傷"
+    ],
+    "source": "S1 8星傳說徽章合成"
+  },
+  {
+    "id": "acc-warrior-roar-plus",
+    "name": "咆哮的刻印+",
+    "krName": "포효+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "戰士主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更戰士的戰場怒吼技能。鬥志達到最高峰時，賦予我方的傷害增加效果會強化，並引發極為強力的衝擊波擊倒周圍所有敵人。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "強化戰場怒吼：最高鬥志時強化全隊增傷並擊倒周圍敵人。",
+    "triggerNote": "戰士團本兼顧輔助增傷與控場的實用飾品。",
+    "recommendedClassIds": [
+      "warrior"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "戰士專屬",
+      "團隊增傷"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-warrior-assault-plus",
+    "name": "突擊的刻印+",
+    "krName": "돌격+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "戰士主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將戰士的突刺技能替換為貫穿。將全力集中於劍尖，對目標發動強力突進攻擊。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "將 4 技突刺替換為強力單點突進技能「貫穿」。",
+    "triggerNote": "大幅強化戰士單體手感與突進收割。",
+    "recommendedClassIds": [
+      "warrior"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "戰士專屬",
+      "技能替換"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-warrior-apex-plus",
+    "name": "極點的刻印+",
+    "krName": "정점+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "戰士主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更戰士的突刺技能。變更為單一目標技能，持有把握時機效果期間威力大幅增加。鬥志達到最高峰時，額外造成持續傷害：創傷，並減少其他技能的剩餘冷卻時間。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "單體突刺搭配最高鬥志可觸發創傷並縮短其他技能冷卻。",
+    "triggerNote": "打王輸出的進階流派核心選擇。",
+    "recommendedClassIds": [
+      "warrior"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "戰士專屬",
+      "單體減CD"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-warrior-collapse-plus",
+    "name": "崩壞的刻印+",
+    "krName": "붕괴+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "戰士主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更戰士的劍刃重擊技能。攻擊範圍縮小但威力大幅增加，對體力低於一定值的敵人使用時，獲得強化效果：壓制，短暫提升對敵人造成的最終傷害量。鬥志達到最高峰時傷害量增加，目標體力越低獲得的鬥志越多。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "縮小範圍換取極高單體斬殺威力，低血量觸發最終傷害提升。",
+    "triggerNote": "尾王斬殺期表現亮眼。",
+    "recommendedClassIds": [
+      "warrior"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "戰士專屬",
+      "斬殺增傷"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-warrior-charge-plus",
+    "name": "突進的刻印+",
+    "krName": "돌진+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "戰士主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更戰士的盾牌猛擊技能。短距離突進攻擊敵人，若敵人正在準備技能，則造成 2 倍傷害。被破防狀態下也可以使用。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "盾牌猛擊改帶短突進且可在被破防時施放解圍，對讀條怪 2 倍傷。",
+    "triggerNote": "高難副本斷招與容錯備選。",
+    "recommendedClassIds": [
+      "warrior"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "戰士專屬",
+      "斷招解控"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-gs-spin-plus",
+    "name": "旋轉的刻印+",
+    "krName": "회전+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "大劍戰士主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更大劍戰士的迴旋斬技能。增加旋轉次數，斬擊更多敵人。使用時間和冷卻時間大幅增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "大幅增加迴旋斬轉數與斬擊次數。",
+    "triggerNote": "大劍清怪與站樁長轉輸出常見選擇。",
+    "recommendedClassIds": [
+      "greatsword"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "大劍專屬",
+      "範圍清場"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-gs-counter-plus",
+    "name": "反擊的刻印+",
+    "krName": "반격+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "大劍戰士主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更大劍戰士的上升重擊技能。可以進行技能蓄力造成更大傷害。蓄力中若受到傷害，蓄力階段會立刻達到最大。若受到破防傷害，則以更強的破防傷害反擊。此外，獲得雙倍的強化效果：不屈。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "上升重擊改為可蓄力霸體反擊技，捱打秒滿蓄力並獲得雙倍不屈。",
+    "triggerNote": "大劍硬剛機制與反打核心！",
+    "recommendedClassIds": [
+      "greatsword"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "大劍專屬",
+      "霸體反打"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-gs-blockade-plus",
+    "name": "封鎖的刻印+",
+    "krName": "봉쇄+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "大劍戰士主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更大劍戰士的跺腳和肩撞技能。無論姿勢如何都能使用肩撞。施放肩撞時，提高戰鬥節奏；突進期間防禦力增加，不會倒地並產生護盾。此外，肩撞技能冷卻時間減少。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "不限姿態隨時肩撞突進，帶護盾、免倒地、提節奏且減冷卻。",
+    "triggerNote": "大幅優化大劍沉重感與生存力。",
+    "recommendedClassIds": [
+      "greatsword"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "大劍專屬",
+      "護盾機動"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-sm-falling-petal-plus",
+    "name": "落花的刻印+",
+    "krName": "낙화+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "劍術士主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更劍術士的秘劍技能。使用所有不同的秘劍技能後，可以使用傷害量高的秘劍：落花。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "集齊各類秘劍後解鎖高倍率終結技「秘劍：落花」。",
+    "triggerNote": "劍術士手操連段終極爆發必備！",
+    "recommendedClassIds": [
+      "swordmaster"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "劍術士專屬",
+      "核心爆發"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-sm-bloodwind-plus",
+    "name": "血風的刻印+",
+    "krName": "혈풍+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "劍術士主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更劍術士的疾風斬技能。使用技能時，額外造成持續傷害：創傷。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "讓主力技疾風斬附加「創傷」持續傷害。",
+    "triggerNote": "可觸發防具「切割的刻印+」（打創傷目標 +20% 攻擊力）。",
+    "recommendedClassIds": [
+      "swordmaster"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "劍術士專屬",
+      "創傷連動"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-sm-flash-plus",
+    "name": "一閃的刻印+",
+    "krName": "일섬+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "劍術士主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更劍術士的看破技能。使用看破時，不再受對手行動影響，立即攻擊對手。此外，進入集中狀態時，看破的冷卻時間立即重置。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "看破改為無條件瞬發並於進入集中時重置冷卻，大幅提升手操容錯與輸出頻率。",
+    "triggerNote": "極度改善 5 技施放門檻的實戰神飾品。",
+    "recommendedClassIds": [
+      "swordmaster"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "劍術士專屬",
+      "冷卻重置"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-sm-calm-plus",
+    "name": "平靜的刻印+",
+    "krName": "평정+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "劍術士主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更劍術士的秘劍技能。使用秘劍時，消耗集中，使自己造成的傷害在一定時間內增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "秘劍消耗集中換取限時全面增傷。",
+    "triggerNote": "可依手感與落花的刻印+擇一搭配。",
+    "recommendedClassIds": [
+      "swordmaster"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "劍術士專屬",
+      "增傷強化"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-kn-breakthrough-plus",
+    "name": "突破的刻印+",
+    "krName": "돌파+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "騎士主動技能：1",
+    "serverStatus": "kr_upcoming",
+    "season": "S1",
+    "officialEffect": "變更騎士的突刺技能。突刺技能的總傷害量與攻擊次數增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "全面拉高核心突刺技能段數與總傷害。",
+    "triggerNote": "未來視參考（以台服正式譯名與數值為準）。",
+    "recommendedClassIds": [
+      "knight"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "騎士專屬",
+      "韓服未來視"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-kn-resolve-plus",
+    "name": "決意的刻印+",
+    "krName": "결의+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "騎士主動技能：4",
+    "serverStatus": "kr_upcoming",
+    "season": "S1",
+    "officialEffect": "變更騎士的橫掃技能。使用強化的橫掃技能時，賦予持續傷害：創傷並將周圍敵人拉近。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "強化橫掃可聚怪並賦予創傷。",
+    "triggerNote": "聚怪兼創傷連動功能。",
+    "recommendedClassIds": [
+      "knight"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "騎士專屬",
+      "韓服未來視"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-kn-devotion-plus",
+    "name": "奉獻的刻印+",
+    "krName": "헌신+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "騎士主動技能：2",
+    "serverStatus": "kr_upcoming",
+    "season": "S1",
+    "officialEffect": "變更騎士的破碎技能。使用強化的破碎技能時，在地面設置紋章，持續治癒自己與隊友。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "強化破碎會在地面留下持續群補紋章。",
+    "triggerNote": "走偏輔助守護流派的選擇。",
+    "recommendedClassIds": [
+      "knight"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "騎士專屬",
+      "韓服未來視"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-kn-honor-plus",
+    "name": "榮譽的刻印+",
+    "krName": "명예+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "騎士主動技能：5",
+    "serverStatus": "kr_upcoming",
+    "season": "S1",
+    "officialEffect": "變更騎士的振奮士氣技能。使用振奮士氣技能時，重置下一個使用的非振奮士氣技能的冷卻時間。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "振奮士氣後立即重置下一個技能冷卻。",
+    "triggerNote": "核心爆發連打循環關鍵。",
+    "recommendedClassIds": [
+      "knight"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "騎士專屬",
+      "韓服未來視"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-ar-tracking-plus",
+    "name": "追蹤的刻印+",
+    "krName": "추적+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "弓手主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更弓手的鷹式射擊技能。受鷹式射擊影響的敵人死亡時，鷹式射擊的冷卻時間將重置。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "鷹式射擊擊殺目標立即重置冷卻。",
+    "triggerNote": "多怪副本與深淵連發清怪極快。",
+    "recommendedClassIds": [
+      "archer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "弓手專屬",
+      "擊殺重置"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-ar-lethal-plus",
+    "name": "致命性的刻印+",
+    "krName": "치명적+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "弓手主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更弓手的連珠箭技能。在疾馳之風狀態下運用時，可以使用致命射擊技能。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "疾馳之風下解放強化版「致命射擊」連發。",
+    "triggerNote": "弓手核心 1 技輸出循環。",
+    "recommendedClassIds": [
+      "archer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "弓手專屬",
+      "核心連招"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-ar-agile-plus",
+    "name": "矯捷的刻印+",
+    "krName": "날렵함+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "弓手主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更弓手的強力射擊技能。立即躍起，發射使目標周圍敵人昏厥的強力箭矢。強力射擊的最大疊層數增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "增加強力射擊最大充能疊層並附加範圍暈厥跳射。",
+    "triggerNote": "兼具安全位移與控場。",
+    "recommendedClassIds": [
+      "archer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "弓手專屬",
+      "疊層控場"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-ar-anchor-plus",
+    "name": "錨的刻印+",
+    "krName": "닻+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "弓手主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將弓手的脫離步技能替換為錨射擊技能。使用錨射擊時，不再造成傷害，但在一定時間內自己造成的傷害和射程增加。之後可使用回到原位並攻擊敵人的鋼絲射擊技能。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "脫離步改為增傷＋加射程的戰術錨射擊。",
+    "triggerNote": "偏好遠距拉打與高機動位移時可選。",
+    "recommendedClassIds": [
+      "archer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "弓手專屬",
+      "射程增傷"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-cb-reverse-plus",
+    "name": "反轉的刻印+",
+    "krName": "반전+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "弩手主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更弩手的滑步技能。向前滑行並一次裝填 2 個強化弩箭彈匣。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "滑步立即一次裝填 2 個強化彈匣，大幅提升連射覆蓋。",
+    "triggerNote": "弩手流暢循環最重要的一顆飾品！",
+    "recommendedClassIds": [
+      "crossbow"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "弩手專屬",
+      "彈匣循環"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-cb-chain-plus",
+    "name": "連鎖的刻印+",
+    "krName": "연쇄+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "弩手主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更弩手的狂風弩箭技能。狂風弩箭附加電氣屬性，暴擊命中時釋放連鎖閃電，對目標和鄰近敵人也造成傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "狂風弩箭帶電氣屬性，暴擊時釋放連鎖閃電追加群傷。",
+    "triggerNote": "完美吃高暴擊與群體傷害。",
+    "recommendedClassIds": [
+      "crossbow"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "弩手專屬",
+      "暴擊連鎖"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-cb-shock-plus",
+    "name": "觸電的刻印+",
+    "krName": "감전+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "弩手主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更弩手的震撼爆裂技能。使用注入電氣屬性的弩箭對敵人造成持續傷害：觸電，一定時間內暴擊機率增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "對敵人施加觸電並限時提高暴擊機率。",
+    "triggerNote": "同時幫狂風弩箭（連鎖的刻印+）提高暴擊率！",
+    "recommendedClassIds": [
+      "crossbow"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "弩手專屬",
+      "觸電增暴"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-cb-gunpowder-plus",
+    "name": "火藥的刻印+",
+    "krName": "화약+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "弩手主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更弩手的爆裂射擊技能。使用技能時，於一定時間內自身造成的火焰屬性傷害增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "爆裂射擊附加限時火屬增傷。",
+    "triggerNote": "若走火藥爆炸流派可納入搭配。",
+    "recommendedClassIds": [
+      "crossbow"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "弩手專屬",
+      "火傷增幅"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-lb-shatter-plus",
+    "name": "破碎的刻印+",
+    "krName": "파쇄+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "長弓兵主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更長弓兵的破殼者技能。破殼者命中目標時，在其周圍產生衝擊波造成範圍傷害。被範圍傷害命中的敵人，所受到傷害增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "破殼者命中引發範圍易傷衝擊波。",
+    "triggerNote": "兼顧破防、群傷與團隊增傷的必備 1 技。",
+    "recommendedClassIds": [
+      "longbow"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "長弓兵專屬",
+      "範圍易傷"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-lb-focus-plus",
+    "name": "集中的刻印+",
+    "krName": "집중+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "長弓兵主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更長弓兵的烈焰箭技能。可以進行技能蓄力，根據蓄力階段攻擊範圍向目標集中。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "烈焰箭支援蓄力聚焦，大幅提升單體狙擊命中與威力。",
+    "triggerNote": "長弓打王核心大砲技能強化。",
+    "recommendedClassIds": [
+      "longbow"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "長弓兵專屬",
+      "蓄力狙擊"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-lb-collapse-plus",
+    "name": "崩落的刻印+",
+    "krName": "붕괴+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "長弓兵主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更長弓兵的震盪射擊技能。技能傷害量增加，以迎擊命中時，使目標進入破防狀態。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "強化震盪射擊傷害且迎擊直接打進破防。",
+    "triggerNote": "破防戰與團隊壓制極強。",
+    "recommendedClassIds": [
+      "longbow"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "長弓兵專屬",
+      "迎擊破防"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-lb-sonic-plus",
+    "name": "超音波的刻印+",
+    "krName": "초음파+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "長弓兵主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更長弓兵的尋心者技能。每個蓄力階段向目標方向發射半月形衝擊波。半月形衝擊波造成傷害並向後擊退。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "尋心者隨蓄力發射半月形擊退衝擊波。",
+    "triggerNote": "刷圖保持安全距離與範圍清線用。",
+    "recommendedClassIds": [
+      "longbow"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "長弓兵專屬",
+      "擊退衝擊波"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-lb-cyclone-plus",
+    "name": "颶風的刻印+",
+    "krName": "돌풍+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "長弓兵主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將長弓兵的震盪射擊技能替換為龍捲射擊。發射製造旋風的特殊箭矢，將目標周圍的敵人吸向中心並造成傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "4 技改為聚怪旋風箭矢。",
+    "triggerNote": "深淵小怪房需要聚怪時非常好用（與崩落+共用 4 技擇一）。",
+    "recommendedClassIds": [
+      "longbow"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "長弓兵專屬",
+      "聚怪控場"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-mg-thunder-plus",
+    "name": "落雷的刻印+",
+    "krName": "낙뢰+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "魔法師主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更魔法師的雷電技能。對被連鎖雷擊命中的敵人頭頂降下落雷，對周圍敵人造成範圍傷害，並施加持續傷害：觸電。落雷可對同一敵人重複造成傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "連鎖雷擊頭頂再降落雷並施加觸電，同目標可重複吃傷。",
+    "triggerNote": "貼怪或聚怪時總倍率非常可觀。",
+    "recommendedClassIds": [
+      "mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "魔法師專屬",
+      "落雷連擊"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-mg-rock-plus",
+    "name": "岩石的刻印+",
+    "krName": "바위+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "魔法師主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更魔法師的念動力技能。生成的岩石環繞身體並向目標飛去造成範圍傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "念動力改為護身飛岩自動追蹤範圍轟擊。",
+    "triggerNote": "操作更流暢且兼顧輸出範圍。",
+    "recommendedClassIds": [
+      "mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "魔法師專屬",
+      "自動飛岩"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-mg-amp-plus",
+    "name": "增幅的刻印+",
+    "krName": "증폭+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "魔法師主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更魔法師的魔力風暴技能。元素和諧在一定時間內發動，元素持續傷害量增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "觸發元素和諧並提高元素持續傷害量。",
+    "triggerNote": "全面放大火/冰/雷持續傷總輸出。",
+    "recommendedClassIds": [
+      "mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "魔法師專屬",
+      "元素增傷"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-fm-blueflame-plus",
+    "name": "青焰的刻印+",
+    "krName": "푸른 불꽃+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "火焰術士主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更火焰術士的烈焰火炮技能。消耗所有熱氣，向目標發射爆炸的火球。火球會對目標周圍的敵人造成與消耗熱氣量成比例的傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "消耗所有熱氣發射依消耗量成比例放大傷害的爆炸火球。",
+    "triggerNote": "火法高熱氣單輪核爆關鍵！",
+    "recommendedClassIds": [
+      "fire-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "火法專屬",
+      "熱氣核爆"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-fm-pillar-plus",
+    "name": "火柱的刻印+",
+    "krName": "불기둥+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "火焰術士主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更火焰術士的火焰風暴技能。技能啟動時立即造成爆炸傷害，正在施放技能的敵人會被高高拋向空中。威力減少，但技能連續使用次數增加且冷卻時間減少。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "火焰風暴改為多次充能快放且具瞬發爆炸與斷招挑飛。",
+    "triggerNote": "大幅提升出招節奏與熱氣產出（與熱風+擇一）。",
+    "recommendedClassIds": [
+      "fire-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "火法專屬",
+      "連發斷招"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-fm-hotwind-plus",
+    "name": "熱風的刻印+",
+    "krName": "열풍+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "火焰術士主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更火焰術士的火焰風暴技能。火焰漩渦持續時間和傷害大幅增加，並依造成傷害的敵人數量生成熱氣。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "延長火焰漩渦持續時間並大幅提高傷害與群體熱氣回復。",
+    "triggerNote": "偏好站樁長燒＋群怪回熱氣的選擇。",
+    "recommendedClassIds": [
+      "fire-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "火法專屬",
+      "範圍持續"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-fm-spark-plus",
+    "name": "火種的刻印+",
+    "krName": "불씨+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "火焰術士主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更火焰術士的疾火連彈技能。同時發射多顆火球，對前方所有敵人造成傷害。冷卻時間增加，但攻擊範圍與熱氣生成量增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "一次齊發多顆大火球，範圍與熱氣產量齊升。",
+    "triggerNote": "極快累積熱氣餵給青焰火炮。",
+    "recommendedClassIds": [
+      "fire-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "火法專屬",
+      "熱氣生成"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-fm-ignite-plus",
+    "name": "點火的刻印+",
+    "krName": "점화+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "火焰術士主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更火焰術士的爆炸技能。使用技能時，將依引爆的敵人與火焰數量成正比生成熱氣一段時間。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "引爆瞬間依敵人與火焰數持續回復大量熱氣。",
+    "triggerNote": "強化火法整體資源不斷檔。",
+    "recommendedClassIds": [
+      "fire-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "火法專屬",
+      "熱氣回流"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-im-icesword-plus",
+    "name": "冰劍的刻印+",
+    "krName": "빙검+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "冰霜術士主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更冰霜術士的水晶之刃技能。每生成一定量的霜氣就獲得霜劍，霜劍累積到一定數量以上時強化為水晶之劍。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "產霜氣自動累積霜劍並強化 1 技成為「水晶之劍」。",
+    "triggerNote": "冰法長時間輸出主軸核心之一。",
+    "recommendedClassIds": [
+      "ice-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "冰法專屬",
+      "核心主軸"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-im-shard-plus",
+    "name": "碎片的刻印+",
+    "krName": "파편+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "冰霜術士主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更冰霜術士的冰棘技能。冰棘啟動狀態下，每次受到攻擊時，反擊傷害與效果結束時的爆炸傷害增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "冰棘開盾期間被打反傷與結束爆炸傷害提高。",
+    "triggerNote": "完美結合冰法貼身抗傷與補傷害。",
+    "recommendedClassIds": [
+      "ice-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "冰法專屬",
+      "護盾反傷"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-im-glacier-plus",
+    "name": "冰川的刻印+",
+    "krName": "빙하+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "冰霜術士主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更冰霜術士的冰封領域技能。對受冰封領域影響的目標，命中冰霜術士的技能達到一定次數，或施加持續傷害：冰凍時，造成追加傷害並使其冰凍。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "冰封領域內打滿技能或上冰凍即觸發額外追加傷害與凍結。",
+    "triggerNote": "高難深淵控制與補直傷核心（與冬+擇一）。",
+    "recommendedClassIds": [
+      "ice-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "冰法專屬",
+      "領域追加傷"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-im-winter-plus",
+    "name": "冬的刻印+",
+    "krName": "겨울+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "冰霜術士主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更冰霜術士的冰封領域技能。在一定時間內每秒傷害量增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "簡單直接拉高冰封領域每秒跳傷。",
+    "triggerNote": "開荒或自動掛機懶人首選。",
+    "recommendedClassIds": [
+      "ice-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "冰法專屬",
+      "領域秒傷"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-lm-thunderbolt-plus",
+    "name": "霹靂的刻印+",
+    "krName": "벽력+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "電擊術士主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更電擊術士的落雷技能。蓄力時間與魔力消耗量增加，攻擊集中於單一目標時的威力大幅增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "把 1 技落雷集中於單一王身上的爆發威力大幅拉高。",
+    "triggerNote": "打首領戰必備的核心輸出特化。",
+    "recommendedClassIds": [
+      "lightning-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "電法專屬",
+      "單體爆發"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-lm-field-plus",
+    "name": "力場的刻印+",
+    "krName": "역장+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "電擊術士主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更電擊術士的電磁風暴技能。發動魔力爆發攻擊時，電磁風暴消失之處會短暫生成一個造成傷害並吸引敵人的力場。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "電磁風暴結束生成聚怪持續傷害力場。",
+    "triggerNote": "極大提升清小怪聚怪效率。",
+    "recommendedClassIds": [
+      "lightning-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "電法專屬",
+      "聚怪力場"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-lm-conduit-plus",
+    "name": "導管的刻印+",
+    "krName": "도관+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "電擊術士主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將電擊術士的分岔閃電技能替換為閃電導管。對單一目標造成傷害並施加弱化效果：閃電導管。攻擊被施加閃電導管的敵人時，造成額外範圍傷害並少量恢復魔力。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "3 技轉為單體弱化導管，打中導管目標額外觸發範圍電傷兼回魔。",
+    "triggerNote": "打王兼具回魔續航與額外輸出的神飾品！",
+    "recommendedClassIds": [
+      "lightning-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "電法專屬",
+      "弱化回魔"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-lm-arouse-plus",
+    "name": "喚起的刻印+",
+    "krName": "환기+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "電擊術士主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更電擊術士的過載技能。引導過載期間，將獲得過載效果疊加，每次使用技能時將失去一層疊加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "過載改為疊層增益模式。",
+    "triggerNote": "視循環習慣搭配前 3 顆使用。",
+    "recommendedClassIds": [
+      "lightning-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "電法專屬",
+      "過載疊層"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-hl-pulse-plus",
+    "name": "悸動的刻印+",
+    "krName": "고동+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "治癒師主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更治癒師的生命脈動技能。冷卻時間減少，且即使對未處於破防狀態的敵人，也會始終造成增加後的傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "生命脈動減 CD 並移除破防限定增傷條件，平常就能穩定打高傷與抬血。",
+    "triggerNote": "治癒師 S1 單刷與團輔最實用飾品。",
+    "recommendedClassIds": [
+      "healer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "治癒師專屬",
+      "減CD穩定增傷"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-hl-shroud-plus",
+    "name": "包覆的刻印+",
+    "krName": "감싸기+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "治癒師主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更治癒師的防護技能。短暫時間內受到傷害額外減少。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "強化 4 技防護減傷倍率，高難全場 AoE 保隊友關鍵。",
+    "triggerNote": "搭配 S0 經典「壓抑的刻印+」／「光暈的刻印+」視場合調整。",
+    "recommendedClassIds": [
+      "healer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "治癒師專屬",
+      "團隊減傷"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-pr-link-plus",
+    "name": "連結的刻印+",
+    "krName": "연결+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "祭司主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更祭司的召喚連結者技能。連結者根據連結對象進行恢復和傷害時，部分恢復神聖力。使用召喚連結者以外的其他技能時，20% 機率重新發動連結者。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "召喚連結者幫忙回神聖力且放其他技能有 20% 機率再自動重放！",
+    "triggerNote": "祭司資源循環神卡。",
+    "recommendedClassIds": [
+      "priest"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "祭司專屬",
+      "神聖力回流"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-pr-wing-plus",
+    "name": "羽翼的刻印+",
+    "krName": "날개+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "祭司主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將祭司的神聖之翼技能替換為天堂之門。召喚週期性散發鳥形光團的魔法陣。根據對象給予恢復或傷害，消耗神聖力時恢復量增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "將神聖之翼改為召喚天堂之門法陣，持續對隊友群補與打擊敵人。",
+    "triggerNote": "站樁陣地戰團補神器。",
+    "recommendedClassIds": [
+      "priest"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "祭司專屬",
+      "群補法陣"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-pr-judgement-plus",
+    "name": "審判的刻印+",
+    "krName": "심판+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "祭司主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更祭司的凱爾特十字技能。以巨大符號痛擊敵人，對目標周圍狹小範圍的敵人造成傷害，並使隊友恢復。對被破防的敵人造成追加傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "凱爾特十字改為集中重擊兼幫隊友回血，對破防目標有額外追傷。",
+    "triggerNote": "破防窗口能同時補傷補血。",
+    "recommendedClassIds": [
+      "priest"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "祭司專屬",
+      "破防追傷"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-pr-beam-plus",
+    "name": "光束的刻印+",
+    "krName": "빛줄기+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "祭司主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將祭司的聖矛技能替換為穿刺之光。發射小型光之矛，貫穿直線路徑上的所有敵人。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "聖矛改為快速貫穿直線群怪的「穿刺之光」。",
+    "triggerNote": "單刷清群怪手感流暢。",
+    "recommendedClassIds": [
+      "priest"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "祭司專屬",
+      "直線貫穿"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-mk-tsunami-plus",
+    "name": "海嘯的刻印+",
+    "krName": "해일+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "修道士主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更修道士的奔襲技能。施加覺悟效果時，奔襲的威力大幅強化。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "覺悟狀態下大幅拉高 1 技奔襲輸出倍率。",
+    "triggerNote": "修道士主力輸出飾品。",
+    "recommendedClassIds": [
+      "monk"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "修道士專屬",
+      "主力增傷"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-mk-quake-plus",
+    "name": "雷震的刻印+",
+    "krName": "뇌진+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "修道士主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更修道士的霹靂擊技能。使用霹靂擊時，將立即發動覺悟效果。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "霹靂擊直接無條件觸發覺悟，省去暖機前置！",
+    "triggerNote": "搭配海嘯+直接起手打出滿威力連段。",
+    "recommendedClassIds": [
+      "monk"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "修道士專屬",
+      "立即覺悟"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-dm-madness-plus",
+    "name": "狂氣的刻印+",
+    "krName": "광기+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "暗黑術士主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更暗黑術士的混沌的祭禮技能。所有儀式技能各使用一次後，可使用一次儀式：黃昏時刻。立即進入附身狀態並使攻擊力增加，被侵蝕至極限後數值固定。在被破防或施放黑暗之前，黃昏時刻將無限持續。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "5 技強化出無限持續版「儀式：黃昏時刻」，一鍵進附身狀態並大幅拉高攻擊力直到破防或施放黑暗。",
+    "triggerNote": "暗黑術士絕對靈魂核心，第一優先鎖定！",
+    "recommendedClassIds": [
+      "dark-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "暗黑術士專屬",
+      "黃昏時刻無限",
+      "必備核心"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-dm-hell-plus",
+    "name": "地獄的刻印+",
+    "krName": "지옥+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "暗黑術士主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將暗黑術士的扭曲的聖域技能替換為扭曲的誓約。對敵人刻下不祥紋章，造成強力的持續傷害。施放時暗黑術士被侵蝕至極限，依此時生成的侵蝕值成正比增加威力。攻擊被刻上紋章的敵人時，持續傷害量會逐漸增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "4 技改為「扭曲的誓約」刻印不祥紋章，直接拉滿侵蝕並依打擊次數疊高強力持續傷害。",
+    "triggerNote": "極限單體打王爆發首選（與墮落的刻印+共用 4 技）。",
+    "recommendedClassIds": [
+      "dark-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "暗黑術士專屬",
+      "單體高傷",
+      "紋章持續傷"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-dm-fallen-plus",
+    "name": "墮落的刻印+",
+    "krName": "타락+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "暗黑術士主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更暗黑術士的扭曲的聖域技能。引導結束時，聖域將依引導時間成正比，額外維持一段時間。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "讓 4 技扭曲聖域依引導時間延長存續。",
+    "triggerNote": "偏向領域覆蓋與範圍清怪（與地獄+二選一）。",
+    "recommendedClassIds": [
+      "dark-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "暗黑術士專屬",
+      "聖域延長"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-dm-highpriest-plus",
+    "name": "祭司長的刻印+",
+    "krName": "사제장+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "暗黑術士主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更暗黑術士的混沌的祭禮技能。使用儀式技能時，短暫期間內攻擊力、技能使用速度、施法速度增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "每次施放儀式技能都短暫提升攻擊力與技能/詠唱雙速。",
+    "triggerNote": "手感與循環大幅加速（可與狂氣+配合或視槽位取捨）。",
+    "recommendedClassIds": [
+      "dark-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "暗黑術士專屬",
+      "儀式加速增攻"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-bd-variation-plus",
+    "name": "變奏的刻印+",
+    "krName": "변주+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "吟遊詩人主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更吟遊詩人的弦音射擊技能。若有啟動的樂想，傷害量將會增加，且弦音射擊將被視為演奏與打擊技能。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "帶樂想時 1 技增傷並同時視作「演奏＋打擊」雙判定。",
+    "triggerNote": "打通演奏連動與傷害（與急襲+共用 1 技）。",
+    "recommendedClassIds": [
+      "bard"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "吟遊詩人專屬",
+      "演奏雙判定"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-bd-raid-plus",
+    "name": "急襲的刻印+",
+    "krName": "급습+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "吟遊詩人主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更吟遊詩人的弦音射擊技能。使用弦音射擊時，短時間內技能施放速度增加；接續演奏技能使用時，弦音射擊的冷卻時間會依狂熱效果階段額外減少。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "提施放速度並靠接續演奏減 1 技冷卻。",
+    "triggerNote": "重技能循環速度時可選。",
+    "recommendedClassIds": [
+      "bard"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "吟遊詩人專屬",
+      "循環減CD"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-bd-mock-plus",
+    "name": "嘲弄的刻印+",
+    "krName": "조롱+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "吟遊詩人主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更吟遊詩人的旋律衝擊技能。使用旋律衝擊時，可以使用一次進行勝利演奏的凱旋表演技能。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "旋律衝擊後解鎖追加勝利演奏「凱旋表演」。",
+    "triggerNote": "詩人重要增傷／弱化連動。",
+    "recommendedClassIds": [
+      "bard"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "吟遊詩人專屬",
+      "勝利演奏"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-bd-wit-plus",
+    "name": "機智的刻印+",
+    "krName": "재치+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "吟遊詩人主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將吟遊詩人的裝死技能替換為假裝被打。向後退開並奇襲敵人，並想起樂想：反擊。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "將 5 技裝死改成實用性極高的閃避奇襲並穩定起手反擊樂想。",
+    "triggerNote": "詩人公認優先鎖定核心之一。",
+    "recommendedClassIds": [
+      "bard"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "吟遊詩人專屬",
+      "樂想反擊"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-bd-deceive-plus",
+    "name": "欺瞞的刻印+",
+    "krName": "기만+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "吟遊詩人主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將吟遊詩人的上升風車技能替換為驚喜射擊。倒地狀態時，立即起身並向周圍敵人發射特殊彈進行攻擊和弱化。此外，微調技能的傷害量與絕招量條獲得量增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "倒地瞬起反擊弱化並增加絕招充能。",
+    "triggerNote": "生存與絕招取向（與機智+共用 5 技）。",
+    "recommendedClassIds": [
+      "bard"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "吟遊詩人專屬",
+      "倒地反制"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-dn-butterfly-plus",
+    "name": "蝴蝶的刻印+",
+    "krName": "나비+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "舞者主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更舞者的右轉步技能。使用右轉步時，出現 3 隻追蹤敵人的蝴蝶飛出。此外，技能會始終以朝目標突進的形式使用。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "右轉步必定朝目標突進並飛出 3 隻追蹤蝴蝶補傷。",
+    "triggerNote": "近身黏怪手感極順（與轉換+二選一）。",
+    "recommendedClassIds": [
+      "dancer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "舞者專屬",
+      "追蹤蝴蝶"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-dn-passion-plus",
+    "name": "熱情的刻印+",
+    "krName": "열정+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "舞者主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更舞者的風車技能。使用風車時對敵人造成持續傷害，該效果可透過熱情類型的技能延長持續時間。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "風車附加可用熱情技續杯的持續傷害。",
+    "triggerNote": "長線持續輸出拼圖。",
+    "recommendedClassIds": [
+      "dancer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "舞者專屬",
+      "持續傷續時"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-dn-arrival-plus",
+    "name": "來臨的刻印+",
+    "krName": "도래+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "舞者主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更舞者的前進步技能。根據前進步移動的距離按比例減少冷卻時間。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "移動距離越長冷卻減越多。",
+    "triggerNote": "適合高機動跑位打法。",
+    "recommendedClassIds": [
+      "dancer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "舞者專屬",
+      "位移減CD"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-dn-refresh-plus",
+    "name": "清爽的刻印+",
+    "krName": "산뜻함+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "舞者主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更舞者的旋轉步技能。以旋轉步強化的遠程攻擊傷害量在一定次數內增加，持有該效果期間攻擊速度加快。此外，被強化的基本攻擊命中的敵人在一定時間內受到自身更大傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "強化旋轉步後遠程攻擊傷害、攻速與敵方易傷全包。",
+    "triggerNote": "舞者最全面輸出核心（與簡潔+二選一）。",
+    "recommendedClassIds": [
+      "dancer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "舞者專屬",
+      "攻速易傷"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-dn-applause-plus",
+    "name": "喝采的刻印+",
+    "krName": "갈채+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "舞者主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更舞者的即興演出技能。對一定範圍內的隊友賦予技能攻擊時的追加攻擊效果。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "5 技給範圍隊友附加技能追擊效果，團體貢獻高。",
+    "triggerNote": "團本兼顧輔助隊友的實用選。",
+    "recommendedClassIds": [
+      "dancer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "舞者專屬",
+      "全隊追擊"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-ms-resonance-plus",
+    "name": "共鳴的刻印+",
+    "krName": "공명+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "樂師主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更樂師的演奏：琶音技能。弱化效果：迷惑的持續傷害最多可疊加 8 次。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "大幅提高 1 技「迷惑」持續傷害疊層上限至 8 層。",
+    "triggerNote": "同時幫終章的刻印+疊高目標身上的弱化數量！",
+    "recommendedClassIds": [
+      "musician"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "樂師專屬",
+      "8層疊傷"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-ms-ominous-plus",
+    "name": "兇星的刻印+",
+    "krName": "흉성+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "樂師主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將樂師的演奏：星之奏鳴曲技能替換為演奏：混沌夜曲。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "3 技轉化為強化輸出型態「演奏：混沌夜曲」。",
+    "triggerNote": "樂師主力輸出技能變形核心。",
+    "recommendedClassIds": [
+      "musician"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "樂師專屬",
+      "技能變形"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-ms-duet-plus",
+    "name": "二重奏的刻印+",
+    "krName": "이중주+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "樂師主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更樂師的技巧：漸強技能。冷卻時間小幅增加，但最大疊層數增加 1。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "提升技巧：漸強最大疊層數。",
+    "triggerNote": "與其它飾品依技能循環調整取捨。",
+    "recommendedClassIds": [
+      "musician"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "樂師專屬",
+      "疊層上限"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-ms-finale-plus",
+    "name": "終章的刻印+",
+    "krName": "종장+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "樂師主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更樂師的技巧：高潮技能。變更為單一目標技能，目標身上的弱化效果越多傷害量越高。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "5 技改為單體爆發終結技，且目標身上弱化越多越痛！",
+    "triggerNote": "搭共鳴的刻印+打單王爆發極高。",
+    "recommendedClassIds": [
+      "musician"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "樂師專屬",
+      "單體弱化爆發"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-rg-toxic-plus",
+    "name": "毒性的刻印+",
+    "krName": "독성+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "盜賊主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更盜賊的投擲炸彈技能。爆炸屬性變更為毒屬性，並造成持續傷害：中毒。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "炸彈改毒屬性並穩定賦予「中毒」持續傷害（與投擲+二選一）。",
+    "triggerNote": "方便觸發中毒連動與混沌防具。",
+    "recommendedClassIds": [
+      "rogue"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "盜賊專屬",
+      "中毒觸發"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-rg-throw-plus",
+    "name": "投擲的刻印+",
+    "krName": "투척+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "盜賊主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更盜賊的投擲炸彈技能。盜賊技能造成暴擊時，投擲炸彈的冷卻時間減少。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "高暴擊配裝下炸彈冷卻極短（與毒性+二選一）。",
+    "triggerNote": "高暴率打法相當流暢。",
+    "recommendedClassIds": [
+      "rogue"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "盜賊專屬",
+      "暴擊減CD"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-rg-cunning-plus",
+    "name": "狡猾的刻印+",
+    "krName": "교활함+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "盜賊主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更盜賊的螺旋匕首技能。攻擊範圍增加，且過載階段上限提升至 3 階段。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "螺旋匕首範圍變大並解鎖 3 階過載上限。",
+    "triggerNote": "盜賊資源強化必備核心！",
+    "recommendedClassIds": [
+      "rogue"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "盜賊專屬",
+      "過載3階"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-rg-meticulous-plus",
+    "name": "縝密的刻印+",
+    "krName": "치밀함+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "盜賊主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更盜賊的奇襲技能。根據過載階段，奇襲技能的暴擊機率增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "依過載階段直接拉高奇襲暴擊率，與 3 階過載完美連動。",
+    "triggerNote": "搭狡猾+打出極高暴擊奇襲。",
+    "recommendedClassIds": [
+      "rogue"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "盜賊專屬",
+      "奇襲必暴"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-ft-advance-plus",
+    "name": "前進的刻印+",
+    "krName": "전진+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "格鬥家主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "對格鬥家的推進踢技能進行變化。變更為突進技能，最後的連段技能、連段技能傷害量增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "2 技改突進並拉高連段與終結連段傷害（與跳躍+二選一）。",
+    "triggerNote": "近戰貼臉輸出最穩選擇。",
+    "recommendedClassIds": [
+      "fighter"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "格鬥家專屬",
+      "突進連段"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-ft-leap-plus",
+    "name": "跳躍的刻印+",
+    "krName": "도약+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "格鬥家主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更格鬥家的重踏踢技能。著地時攻擊範圍變大，根據技能的移動距離，距離越遠對敵人造成越大傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "重踏踢依突進距離拉高範圍傷害。",
+    "triggerNote": "刷圖開怪機動好用。",
+    "recommendedClassIds": [
+      "fighter"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "格鬥家專屬",
+      "遠距突踏"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-ft-crush-plus",
+    "name": "擊破的刻印+",
+    "krName": "격파+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "格鬥家主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更格鬥家的爆裂拳技能。爆裂拳命中時，如果周圍沒有其他敵人，則對目標發動追加攻擊。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "單挑王時爆裂拳自動補出強力追加攻擊。",
+    "triggerNote": "格鬥家單體首領戰核心輸出！",
+    "recommendedClassIds": [
+      "fighter"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "格鬥家專屬",
+      "單體追擊"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-ft-powerhit-plus",
+    "name": "強擊的刻印+",
+    "krName": "강타+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "格鬥家主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更格鬥家的空翻踢技能。連續技動作取消，空翻踢以迎擊命中時，冷卻時間減少。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "可取消後搖並於迎擊命中時減 5 技冷卻。",
+    "triggerNote": "手操連招流暢度大提升。",
+    "recommendedClassIds": [
+      "fighter"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "格鬥家專屬",
+      "動作取消"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-db-thousand-needles-plus",
+    "name": "千針的刻印+",
+    "krName": "천바늘+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "雙刀客主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將雙刀客的分裂斬、分裂下劈技能替換為千針。快速連續攻擊前方敵人造成範圍傷害，施放期間，千針的傷害量逐漸增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "1 技替換成極高段數「千針」連刺，傷害越刺越高（與裂傷+二選一）。",
+    "triggerNote": "極速累積黃昏/指揮官/連擊層數的神技！",
+    "recommendedClassIds": [
+      "dual-blade"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "雙刀客專屬",
+      "極速連刺"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-db-lacerate-plus",
+    "name": "裂傷的刻印+",
+    "krName": "열상+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "雙刀客主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更雙刀客的分裂斬、分裂下劈技能。攻擊時釋放劍氣，對前方造成範圍傷害。冷卻時間減少。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "釋放前方劍氣範圍斬並減短冷卻。",
+    "triggerNote": "手短刷群怪想拉遠安全距離時可選。",
+    "recommendedClassIds": [
+      "dual-blade"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "雙刀客專屬",
+      "劍氣範圍"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-db-empower-plus",
+    "name": "強化的刻印+",
+    "krName": "강화+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "雙刀客主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更雙刀客的怒號疾風、狂嘯風暴技能。使用強化技能時，怒號疾風、狂嘯風暴技能傷害量增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "大幅提高雙刀主力 4 技在強化狀態下的爆發傷害。",
+    "triggerNote": "必備核心輸出拼圖。",
+    "recommendedClassIds": [
+      "dual-blade"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "雙刀客專屬",
+      "主力增傷"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "acc-db-gallop-plus",
+    "name": "疾馳的刻印+",
+    "krName": "질주+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "雙刀客主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更雙刀客的滑行狂怒、雷電狂怒技能。使用雷電狂怒時重置滑行狂怒的冷卻時間，34% 機率額外獲得 1 個疾風資源。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加 1.5%。",
+    "effect": "雷電狂怒直接重置滑行狂怒並有機率多拿疾風資源。",
+    "triggerNote": "維持雙刀無限連斬與能量不斷檔。",
+    "recommendedClassIds": [
+      "dual-blade"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "雙刀客專屬",
+      "冷卻重置"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+  },
+  {
+    "id": "thousand-swords",
+    "name": "千把劍的刻印",
+    "krName": "천 자루 검",
+    "icon": "/images/runes/thousand-swords.webp",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 6,
+    "baseStat": "攻擊力 +550（+15 約 +2953）",
+    "serverStatus": "tw_live",
+    "season": "S0",
+    "officialEffect": "使用劍類職業達成職業等級 40 時，攻擊力每次增加 4%，該效果最多可疊加 6 次。（所有職業皆可使用，根據角色達成的職業等級資訊適用效果）",
+    "effect": "S0 經典 ★6 全職通用武器符文：同角色每練滿 1 個劍職 Lv.40 加 4% 攻，滿 6 職常駐 +24% 攻擊力。",
+    "triggerNote": "須同一角色練滿「戰士、大劍戰士、劍術士、盜賊、雙刀客、冰霜術士」至 Lv.40；注意這是 S0 6★ 符文，S1 對應職業等級成長的 8★ 上位版為神話「萬道水流的刻印」。若已有滿層千把劍 +15，不要隨便拿弱 8★（如恐怖）蓋掉。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S0經典",
+      "6星武器",
+      "千劍6職",
+      "滿層+24%攻"
+    ],
+    "source": "S0 6★ 傳說武器符文選擇箱／S0 深淵商店"
+  },
+  {
+    "id": "s0-astonish-plus",
+    "name": "驚異的刻印+",
+    "krName": "경이+",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 6,
+    "baseStat": "攻擊力 +550",
+    "serverStatus": "tw_live",
+    "season": "S0",
+    "officialEffect": "基本攻擊命中時，所有技能的冷卻時間減少 8%。",
+    "effect": "S0 經典 ★6 武器符文：普攻命中減少全技能冷卻 8%（注意它是武器符文，不是飾品）。",
+    "triggerNote": "S0 期盜賊／修道士神卡；進入 S1 8★ 後請改換 8★ 傳說「遺忘的刻印+（攻擊+19%＋普攻減CD 9%）」或神話「無限的刻印」。",
+    "recommendedClassIds": [
+      "rogue",
+      "monk",
+      "healer",
+      "priest"
+    ],
+    "tags": [
+      "S0經典",
+      "6星武器",
+      "普攻減CD"
+    ],
+    "source": "S0 6★ 傳說武器符文選擇箱／合成"
+  },
+  {
+    "id": "s0-soul-reaper",
+    "name": "靈魂收割者的刻印",
     "krName": "영혼 수확자",
     "slot": "weapon",
     "rarity": "legendary",
+    "stars": 6,
+    "baseStat": "攻擊力 +550",
     "serverStatus": "tw_live",
-    "season": "S1",
-    "effect": "兼顧攻擊力與技能循環效益，深受治癒師、祭司與吟遊詩人在單刷白魅魔與高壓副本時青睞。",
-    "triggerNote": "攻擊力提升可直接轉化為治療量，讓輔助職單人通關更輕鬆。",
+    "season": "S0",
+    "officialEffect": "攻擊持有持續傷害：恐懼的敵人時，對目標賦予弱化效果：防具破壞，10 秒期間受到傷害增加 10%。此外，10 秒期間內攻擊力增加 10%，該效果最多可疊加 2 次。防具破壞效果不重複適用。",
+    "effect": "S0 經典 ★6 武器符文：打恐懼目標觸發防具破壞（易傷 10%）且最多疊加 +20% 攻擊力。",
+    "triggerNote": "S0 期間過渡與輔助單刷愛用；S1 8★ 對應破甲組合請看「夜晚的刻印+」配防具「幻影的刻印+」。",
     "recommendedClassIds": [
       "healer",
       "priest",
       "bard"
     ],
     "tags": [
-      "輔助推薦",
-      "單刷續航",
-      "治療增益"
+      "S0經典",
+      "6星武器",
+      "防具破壞",
+      "攻增20%"
     ],
-    "source": "深淵地下城／茉莉每週商店"
+    "source": "S0 6★ 深淵掉落／合成"
+  },
+  {
+    "id": "s0-duel-plus",
+    "name": "決鬥的刻印+",
+    "krName": "결투+",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 6,
+    "baseStat": "攻擊力 +550",
+    "serverStatus": "tw_live",
+    "season": "S0",
+    "officialEffect": "攻擊力增加 18%，多重打擊傷害減少 6%。",
+    "effect": "S0 經典 ★6 武器符文：無門檻攻擊力 +18%（多重打擊 -6%）。",
+    "triggerNote": "S0 前期新手活動箱常見過渡選擇（S1 對應高倍率版本為「角鬥士的刻印+」或「夜晚的刻印+」）。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S0經典",
+      "6星武器",
+      "前期過渡"
+    ],
+    "source": "S0 6★ 傳說武器符文選擇箱"
+  },
+  {
+    "id": "s0-tempering",
+    "name": "千錘百鍊的刻印",
+    "krName": "무수한 담금질",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 6,
+    "baseStat": "攻擊力 +550",
+    "serverStatus": "tw_live",
+    "season": "S0",
+    "officialEffect": "裝備強化至 +10 時，攻擊力增加 12%。強化至 +15 時額外增加 8%。",
+    "effect": "S0 經典 ★6 武器符文：武器 +15 無條件常駐攻擊力 +20%。",
+    "triggerNote": "S0 時期十分穩健的過渡武器，進入 S1 後可無痛升級成 8★ 傳說「夜晚+」或「終焉+」。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S0經典",
+      "6星武器",
+      "+15常駐20%攻"
+    ],
+    "source": "S0 6★ 深淵／合成"
+  },
+  {
+    "id": "s0-forgotten-era",
+    "name": "遺忘時代的刻印",
+    "krName": "잊혀진 시대",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 6,
+    "baseStat": "攻擊力 +550",
+    "serverStatus": "tw_live",
+    "season": "S0",
+    "officialEffect": "對敵人造成的傷害增加 25%，所有技能的冷卻時間增加 6%。",
+    "effect": "S0 經典 ★6 武器符文：造成傷害 +25%，代價為所有技能冷卻時間 +6%。",
+    "triggerNote": "S0 時期高面板過渡武器，普攻／重擊輸出吃重職業用起來較不傷。",
+    "recommendedClassIds": [
+      "greatsword",
+      "longbow",
+      "archer"
+    ],
+    "tags": [
+      "S0經典",
+      "6星武器",
+      "增傷25%"
+    ],
+    "source": "S0 6★ 深淵／合成"
+  },
+  {
+    "id": "s0-splendid",
+    "name": "絢爛的刻印",
+    "krName": "현란함",
+    "slot": "emblem",
+    "rarity": "legendary",
+    "stars": 6,
+    "baseStat": "追加體力 +508",
+    "serverStatus": "tw_live",
+    "season": "S0",
+    "officialEffect": "暴擊機率增加 10%，對敵人造成的暴擊傷害增加 30%。",
+    "effect": "S0 經典 ★6 徽章符文：無條件常駐暴擊率 +10%、暴擊傷害 +30%。",
+    "triggerNote": "在 S0 時期與 S1 未抽到「遙遠之光」或「破碎天空」前依然堪用的常駐暴傷徽章。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S0經典",
+      "6星徽章",
+      "常駐暴擊暴傷"
+    ],
+    "source": "S0 6★ 徽章符文合成"
+  },
+  {
+    "id": "s0-wisdom",
+    "name": "睿智的刻印",
+    "krName": "지혜로움",
+    "slot": "emblem",
+    "rarity": "legendary",
+    "stars": 6,
+    "baseStat": "追加體力 +508",
+    "serverStatus": "tw_live",
+    "season": "S0",
+    "officialEffect": "所有技能的冷卻時間減少 18%。",
+    "effect": "S0 經典 ★6 徽章符文：常駐全技能冷卻時間直接減少 18%。",
+    "triggerNote": "追求純極限減冷卻的輔助或部分循環職在 S0 期的愛用徽章。",
+    "recommendedClassIds": [
+      "healer",
+      "priest",
+      "bard",
+      "lightning-mage"
+    ],
+    "tags": [
+      "S0經典",
+      "6星徽章",
+      "全技能CD-18%"
+    ],
+    "source": "S0 6★ 徽章符文合成"
+  },
+  {
+    "id": "s0-acc-suppression-plus",
+    "name": "壓抑的刻印+（S0 6★）",
+    "krName": "억압+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 6,
+    "baseStat": "追加體力 +508",
+    "skillSlot": "治癒師主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S0",
+    "officialEffect": "變更治癒師的幻痛技能。凝聚生命力的魔力球體在敵人和隊友之間移動，引發多次爆炸。",
+    "effect": "S0 ★6 飾品：改變 2 技幻痛形態，在敵我之間彈跳多次治療兼補傷。",
+    "triggerNote": "純補與半輸出流差異關鍵（S1 版本亦可依手感視有無 8★ 飾品替換）。",
+    "recommendedClassIds": [
+      "healer"
+    ],
+    "tags": [
+      "S0經典",
+      "6星飾品",
+      "治癒師專屬"
+    ],
+    "source": "S0 6★ 飾品合成／自選箱"
+  },
+  {
+    "id": "s0-acc-aurora-plus",
+    "name": "極光的刻印+（S0 6★）",
+    "krName": "오로라+",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 6,
+    "baseStat": "追加體力 +508",
+    "skillSlot": "冰霜術士主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S0",
+    "officialEffect": "將冰霜術士的霜凍法球技能替換為霜凍天球。引爆霜凍球體造成範圍傷害，並製造冰幕保護隊友。",
+    "effect": "S0 ★6 飾品：移除詠唱時間，將 5 技替換為範圍傷害兼製造團隊護盾的「霜凍天球」。",
+    "triggerNote": "經典冰法手感和團體保護核心之一。",
+    "recommendedClassIds": [
+      "ice-mage"
+    ],
+    "tags": [
+      "S0經典",
+      "6星飾品",
+      "冰法專屬"
+    ],
+    "source": "S0 6★ 飾品合成／自選箱"
   },
   {
     "id": "rock-blade",
@@ -129,9 +4396,12 @@
     "krName": "바위 칼날",
     "slot": "weapon",
     "rarity": "mythic",
+    "stars": 10,
+    "baseStat": "韓服 S2 進階武器符文",
     "serverStatus": "kr_upcoming",
     "season": "S2",
-    "effect": "韓服 S2 進階武器符文，提供高額進階最終傷害與重擊穿透，為暗黑術士與近戰輸出後期升級目標。",
+    "officialEffect": "韓服 S2 進階武器符文，提供高額進階最終傷害與重擊穿透（台港澳服尚未實裝，具體數字待台服公告確認）。",
+    "effect": "韓服 S2 高階進階武器符文，近戰與暗黑術士後續賽季升級目標。",
     "triggerNote": "韓服 S2 賽季開放，實際數值與中文譯名以台服屆時公告為準。",
     "recommendedClassIds": [
       "dark-mage",
@@ -147,132 +4417,18 @@
     "source": "韓服 S2 高難深淵與團隊副本"
   },
   {
-    "id": "overwhelming-power",
-    "name": "壓倒性力量",
-    "krName": "압도적인 힘",
-    "slot": "armor",
-    "rarity": "legendary",
-    "serverStatus": "tw_live",
-    "season": "S1",
-    "effect": "「覺醒套裝」核心防具符文之一，直接拉高攻擊力與技能威力，幾乎適用於所有輸出與半輸出職業。",
-    "triggerNote": "常與「細膩手法」搭配組成 S1 開荒最穩定的覺醒防具組合。",
-    "recommendedClassIds": [
-      "dark-mage",
-      "warrior",
-      "greatsword",
-      "mage",
-      "fire-mage",
-      "ice-mage",
-      "crossbow",
-      "longbow",
-      "fighter",
-      "healer",
-      "monk"
-    ],
-    "tags": [
-      "覺醒套裝",
-      "攻擊力",
-      "泛用畢業"
-    ],
-    "source": "深淵掉落／傳說防具符文箱"
-  },
-  {
-    "id": "delicate-craft",
-    "name": "細膩手法",
-    "krName": "섬세한 손길",
-    "slot": "armor",
-    "rarity": "legendary",
-    "serverStatus": "tw_live",
-    "season": "S1",
-    "effect": "提升連擊觸發效率、暴擊穩定度與手感流暢度，與「壓倒性力量」並列 S1 覺醒防具組雙壁。",
-    "triggerNote": "極度適合高頻連擊職（劍術士、弓手、電法、雙刀客、吟遊詩人）。",
-    "recommendedClassIds": [
-      "dark-mage",
-      "swordmaster",
-      "greatsword",
-      "archer",
-      "fire-mage",
-      "lightning-mage",
-      "bard",
-      "dancer",
-      "musician",
-      "rogue",
-      "dual-blade",
-      "priest"
-    ],
-    "tags": [
-      "覺醒套裝",
-      "手感循環",
-      "連擊暴擊"
-    ],
-    "source": "深淵掉落／傳說防具符文箱"
-  },
-  {
-    "id": "eternal-vow",
-    "name": "永恆",
-    "krName": "영원",
-    "slot": "armor",
-    "rarity": "legendary",
-    "serverStatus": "tw_live",
-    "season": "S1",
-    "effect": "「缺陷套裝」核心防具符文，在持續戰鬥中穩定累積常駐增傷與續航優勢，長線團本表現優異。",
-    "triggerNote": "可與「無法者」搭配走缺陷套高上限路線，也深受法師與輔助愛用。",
-    "recommendedClassIds": [
-      "dark-mage",
-      "warrior",
-      "longbow",
-      "mage",
-      "ice-mage",
-      "healer",
-      "priest",
-      "monk",
-      "bard",
-      "musician"
-    ],
-    "tags": [
-      "缺陷套裝",
-      "長線團本",
-      "常駐增益"
-    ],
-    "source": "團隊副本／傳說防具符文合成"
-  },
-  {
-    "id": "outlaw-edge",
-    "name": "無法者",
-    "krName": "무법자",
-    "slot": "armor",
-    "rarity": "legendary",
-    "serverStatus": "tw_live",
-    "season": "S1",
-    "effect": "「缺陷套裝」高風險高回報輸出防具符文，放大爆發期的傷害上限，適合操作熟練的輸出玩家。",
-    "triggerNote": "搭配「永恆」組缺陷套裝，適合深淵競速與團本高輸出位。",
-    "recommendedClassIds": [
-      "dark-mage",
-      "archer",
-      "crossbow",
-      "lightning-mage",
-      "dancer",
-      "rogue",
-      "fighter",
-      "dual-blade"
-    ],
-    "tags": [
-      "缺陷套裝",
-      "高上限",
-      "競速輸出"
-    ],
-    "source": "團隊副本／高階防具符文合成"
-  },
-  {
     "id": "dragon-slayer",
     "name": "屠龍者（未來視）",
     "krName": "드래곤 슬레이어",
     "slot": "armor",
     "rarity": "mythic",
+    "stars": 10,
+    "baseStat": "韓服 S2 進階防具符文",
     "serverStatus": "kr_upcoming",
     "season": "S2",
-    "effect": "韓服 S2 頂級首領戰防具符文，針對團隊首領提供大幅最終傷害加成與生存抗性。",
-    "triggerNote": "韓服 S2 實裝內容，常與交錯的鎖鏈、蛋白石聖杯並列進階配裝。",
+    "officialEffect": "韓服 S2 頂級首領戰防具符文，針對團隊首領提供大幅最終傷害加成與龍系抗性（具體數值待台服實裝公告）。",
+    "effect": "韓服 S2 頂級團本防具符文，常與交錯的鎖鏈、蛋白石聖杯並列進階配裝。",
+    "triggerNote": "韓服 S2 實裝內容，可先了解定位免走彎路。",
     "recommendedClassIds": [
       "dark-mage",
       "knight",
@@ -287,296 +4443,18 @@
     "source": "韓服 S2 團隊副本掉落"
   },
   {
-    "id": "roar-onslaught",
-    "name": "咆哮・猛攻",
-    "krName": "포효 맹공",
-    "slot": "accessory",
-    "rarity": "epic",
-    "serverStatus": "tw_adjusted",
-    "serverNote": "台服 9/9 調整突擊即時最大蓄力觸發",
-    "season": "S1",
-    "effect": "戰士專屬飾品符文組合，強化戰吼增益與突擊最大蓄力斬擊，顯著改善近戰起手節奏。",
-    "triggerNote": "台服 9/9 改版後突擊可即時觸發最大蓄力效果，實戰流暢度大增。",
-    "recommendedClassIds": [
-      "warrior"
-    ],
-    "tags": [
-      "戰士專屬",
-      "Lv.35自選推薦",
-      "台服調整"
-    ],
-    "source": "Lv.35 職業獎勵箱／飾品符文合成"
-  },
-  {
-    "id": "whirlwind-cleave",
-    "name": "迴旋・反擊",
-    "krName": "회전 반격",
-    "slot": "accessory",
-    "rarity": "epic",
-    "serverStatus": "tw_live",
-    "season": "S1",
-    "effect": "大劍戰士核心飾品符文，提升迴旋斬範圍與反擊傷害倍率，清群怪與硬扛換血必備。",
-    "triggerNote": "自動掛機推迴旋，手操抓反擊可搭彈力／會心。",
-    "recommendedClassIds": [
-      "greatsword"
-    ],
-    "tags": [
-      "大劍專屬",
-      "Lv.35自選推薦",
-      "範圍爆發"
-    ],
-    "source": "Lv.35 職業獎勵箱／深層地下城"
-  },
-  {
-    "id": "fierce-pierce",
-    "name": "猛烈・貫穿",
-    "krName": "맹렬 관통",
-    "slot": "accessory",
-    "rarity": "epic",
-    "serverStatus": "tw_adjusted",
-    "season": "S1",
-    "effect": "劍術士核心飾品符文，強化貫穿連段與舞姬流派爆發，讓手操連擊傷害倍增。",
-    "triggerNote": "搭配 12/16 劍術士技能強化後表現更為出色。",
-    "recommendedClassIds": [
-      "swordmaster"
-    ],
-    "tags": [
-      "劍術士專屬",
-      "Lv.35自選推薦",
-      "連段爆發"
-    ],
-    "source": "Lv.35 職業獎勵箱／飾品符文合成"
-  },
-  {
-    "id": "falcon-agility",
-    "name": "脫逃・獵鷹",
-    "krName": "탈출 매의 눈",
-    "slot": "accessory",
-    "rarity": "epic",
-    "serverStatus": "tw_live",
-    "season": "S1",
-    "effect": "弓手核心飾品符文，提供脫逃反擊致命加成與獵鷹疊層增益，維持高速風箏輸出。",
-    "triggerNote": "第三顆飾品可依手感補「敏捷」或「輕盈」。",
-    "recommendedClassIds": [
-      "archer"
-    ],
-    "tags": [
-      "弓手專屬",
-      "Lv.35自選推薦",
-      "機動風箏"
-    ],
-    "source": "Lv.35 職業獎勵箱／深層地下城"
-  },
-  {
-    "id": "chain-shock",
-    "name": "妨礙・連鎖感電",
-    "krName": "방해 연쇄 감전",
-    "slot": "accessory",
-    "rarity": "epic",
-    "serverStatus": "tw_live",
-    "season": "S1",
-    "effect": "弩手核心飾品符文，觸發連鎖弩箭與感電追加傷害，大幅拉高單體與小範圍 DPS。",
-    "triggerNote": "搭配反轉刻印能最大化連射爆發期。",
-    "recommendedClassIds": [
-      "crossbow"
-    ],
-    "tags": [
-      "弩手專屬",
-      "Lv.35自選推薦",
-      "感電連鎖"
-    ],
-    "source": "Lv.35 職業獎勵箱／飾品符文合成"
-  },
-  {
-    "id": "sonic-shatter",
-    "name": "破碎・超音波",
-    "krName": "파쇄 초음파",
-    "slot": "accessory",
-    "rarity": "epic",
-    "serverStatus": "tw_live",
-    "season": "S1",
-    "effect": "長弓兵核心飾品符文，強化超音波箭破甲與內傷持續傷害，提升遠距狙擊斬殺線。",
-    "triggerNote": "可再搭配集中或堅韌維持蓄力穩定度。",
-    "recommendedClassIds": [
-      "longbow"
-    ],
-    "tags": [
-      "長弓兵專屬",
-      "Lv.35自選推薦",
-      "破防狙擊"
-    ],
-    "source": "Lv.35 職業獎勵箱／飾品符文合成"
-  },
-  {
-    "id": "meteor-avalanche",
-    "name": "山崩・隕石",
-    "krName": "산사태 메테오",
-    "slot": "accessory",
-    "rarity": "epic",
-    "serverStatus": "tw_live",
-    "season": "S1",
-    "effect": "魔法師核心飾品符文，增強隕石墜落範圍與冰刺聯動傷害，打本清怪效率極高。",
-    "triggerNote": "另一主流配法可選擇山崩＋增幅。",
-    "recommendedClassIds": [
-      "mage"
-    ],
-    "tags": [
-      "魔法師專屬",
-      "Lv.35自選推薦",
-      "範圍法術"
-    ],
-    "source": "Lv.35 職業獎勵箱／飾品符文合成"
-  },
-  {
-    "id": "ember-eruption",
-    "name": "火力・餘燼噴發",
-    "krName": "화력 잔불 분출",
-    "slot": "accessory",
-    "rarity": "epic",
-    "serverStatus": "tw_live",
-    "season": "S1",
-    "effect": "火焰術士核心飾品符文，縮短噴發與火柱冷卻並引爆餘燼，將持續灼燒轉為瞬間爆發。",
-    "triggerNote": "火柱流派必備核心，顯著改善法術循環。",
-    "recommendedClassIds": [
-      "fire-mage"
-    ],
-    "tags": [
-      "火法專屬",
-      "Lv.35自選推薦",
-      "灼燒引爆"
-    ],
-    "source": "Lv.35 職業獎勵箱／飾品符文合成"
-  },
-  {
-    "id": "winter-aurora",
-    "name": "寒冬・極光冰劍",
-    "krName": "혹한 오로라 빙검",
-    "slot": "accessory",
-    "rarity": "epic",
-    "serverStatus": "tw_live",
-    "season": "S1",
-    "effect": "冰霜術士核心飾品符文，同時強化極光範圍凍結、冰劍輸出與北風護盾覆蓋。",
-    "triggerNote": "S1 冰法最泛用的三件飾品核心方向，攻守兼備。",
-    "recommendedClassIds": [
-      "ice-mage"
-    ],
-    "tags": [
-      "冰法專屬",
-      "Lv.35自選推薦",
-      "護盾控場"
-    ],
-    "source": "Lv.35 職業獎勵箱／飾品符文合成"
-  },
-  {
-    "id": "thunder-conduit",
-    "name": "雷鳴・力場導管",
-    "krName": "뇌명 역장 도관",
-    "slot": "accessory",
-    "rarity": "epic",
-    "serverStatus": "tw_live",
-    "season": "S1",
-    "effect": "電擊術士核心飾品符文，強化落雷連鎖與雷電力場導管效應，極致縮短循環冷卻。",
-    "triggerNote": "9/9 電擊術士實裝後最主流的飾品三件套路線。",
-    "recommendedClassIds": [
-      "lightning-mage"
-    ],
-    "tags": [
-      "電法專屬",
-      "Lv.35自選推薦",
-      "技能循環"
-    ],
-    "source": "Lv.35 職業獎勵箱／飾品符文合成"
-  },
-  {
-    "id": "suppression-seal",
-    "name": "壓抑刻印",
-    "krName": "억압의 각인",
-    "slot": "accessory",
-    "rarity": "epic",
-    "serverStatus": "tw_live",
-    "season": "S1",
-    "effect": "改變治癒師「幻痛」技能形態與輔助效益，搭配靈魂收割者可同時兼顧治療量與補傷害。",
-    "triggerNote": "純補流與半輸出流差異關鍵，入手前請確認自己習慣的技能形態。",
-    "recommendedClassIds": [
-      "healer",
-      "priest"
-    ],
-    "tags": [
-      "治癒系專屬",
-      "技能改質",
-      "團本實用"
-    ],
-    "source": "Lv.35 職業獎勵箱／飾品符文合成"
-  },
-  {
-    "id": "astonish-cycle",
-    "name": "驚異",
-    "krName": "경이",
-    "slot": "accessory",
-    "rarity": "epic",
-    "serverStatus": "tw_live",
-    "season": "S1",
-    "effect": "盜賊質變級核心飾品符文，大幅縮短關鍵技能冷卻並重置循環，讓匕首連招不斷檔。",
-    "triggerNote": "主玩盜賊強烈建議第一優先鎖定此符文。",
-    "recommendedClassIds": [
-      "rogue"
-    ],
-    "tags": [
-      "盜賊必備",
-      "循環質變",
-      "Lv.35自選推薦"
-    ],
-    "source": "Lv.35 職業獎勵箱／飾品符文合成"
-  },
-  {
-    "id": "distant-light",
-    "name": "遙遠之光",
-    "krName": "아득한 빛",
-    "slot": "emblem",
-    "rarity": "legendary",
-    "serverStatus": "tw_live",
-    "season": "S1",
-    "effect": "S1 開荒全職業最穩健的萬金油徽章符文，提供穩定常駐攻擊與技能增益，過渡期與開荒首選。",
-    "triggerNote": "無論暗黑術士、冰法、戰士或輔助職，S1 第一顆徽章選遙遠之光絕不踩雷。",
-    "recommendedClassIds": [
-      "warrior",
-      "greatsword",
-      "swordmaster",
-      "archer",
-      "crossbow",
-      "longbow",
-      "mage",
-      "fire-mage",
-      "ice-mage",
-      "lightning-mage",
-      "healer",
-      "priest",
-      "monk",
-      "dark-mage",
-      "bard",
-      "dancer",
-      "musician",
-      "rogue",
-      "fighter",
-      "dual-blade"
-    ],
-    "tags": [
-      "S1必備徽章",
-      "全職通用",
-      "常駐增益"
-    ],
-    "source": "深淵每週獎勵／徽章符文合成"
-  },
-  {
     "id": "liberation-emblem",
     "name": "解放（未來視）",
     "krName": "해방",
     "slot": "emblem",
     "rarity": "mythic",
+    "stars": 10,
+    "baseStat": "韓服 S2 進階徽章符文",
     "serverStatus": "kr_upcoming",
     "season": "S2",
-    "effect": "韓服 S2 高階進階徽章符文（與永恆之夜、褪色之星並列），大幅解放終極大招與爆發期傷害上限。",
-    "triggerNote": "韓服 S2 實裝內容，建議等台服 S2 開啟前預留合成資源。",
+    "officialEffect": "韓服 S2 高階進階徽章符文（與永恆之夜、褪色之星並列），大幅解放終極大招與爆發期傷害上限（具體數值待台服實裝公告）。",
+    "effect": "韓服 S2 高階進階徽章，後期爆發配裝目標。",
+    "triggerNote": "韓服 S2 實裝內容，台服尚未開放。",
     "recommendedClassIds": [
       "dark-mage",
       "knight",

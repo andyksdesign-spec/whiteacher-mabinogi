@@ -21,17 +21,19 @@
       "極限爆發上限略低於純輸出近戰",
       "高難副本仍需手動抓閃招與開 4 技減傷"
     ],
-    "lv35BoxPick": "咆哮／猛攻（優先強化突擊與斬擊循環）",
+    "s1CoreDirection": "突擊的刻印+（貫穿突進）／極點的刻印+（單體突刺創傷）／霸氣的刻印+（戰場怒吼增傷）",
     "recommendedRuneIds": [
-      "thousand-swords",
-      "roar-onslaught",
+      "crystal-core",
       "overwhelming-power",
-      "eternal-vow",
+      "immortal-armor",
+      "acc-warrior-assault-plus",
+      "acc-warrior-apex-plus",
+      "acc-warrior-roar-plus",
       "distant-light"
     ],
     "playstyleTips": [
       "進入高難地下城或白魅魔前務必先吃滿體力料理，利用盾反與 4 技扛住關鍵大招。",
-      "副職推薦把其餘 5 個劍系職業（大劍、劍術士、盜賊、雙刀客、冰霜術士）練到 40 等吃滿千把劍 +24% 攻擊力。"
+      "若在 S0 過渡或想用職業等級流派，將其餘 5 個劍系職業練到 Lv.40 可吃滿 S0「千把劍的刻印」+24% 攻擊力；S1 進階則看神話「萬道水流的刻印」。"
     ],
     "relatedVideoIds": [
       "DsJBIDcIkiQ",
@@ -60,17 +62,19 @@
       "揮砍前後搖較長，打高機動首領需預判站位",
       "攻速與蓄力速度對後期手感影響很大"
     ],
-    "lv35BoxPick": "迴旋／反擊（依手操或掛機偏好擇一）",
+    "s1CoreDirection": "旋轉的刻印+（強化迴旋斬）／反擊的刻印+（蓄力上升重擊反擊）／封鎖的刻印+（肩撞護盾與節奏）",
     "recommendedRuneIds": [
-      "thousand-swords",
-      "whirlwind-cleave",
+      "gladiator-plus",
       "overwhelming-power",
-      "delicate-craft",
-      "distant-light"
+      "commander-armor",
+      "acc-gs-spin-plus",
+      "acc-gs-counter-plus",
+      "acc-gs-blockade-plus",
+      "mountain-lord"
     ],
     "playstyleTips": [
       "利用蓄力霸體硬吃小招換血輸出，把位移留給致命紅圈機制。",
-      "堆疊連擊與強擊詞條能大幅放大迴旋與重斬的爆發收益。"
+      "堆疊強擊與重擊傷害詞條（如山脈君主、壓倒性力量）能大幅放大蓄力重斬的爆發收益。"
     ],
     "relatedVideoIds": [
       "AdQ0MCiPczk",
@@ -99,17 +103,19 @@
       "相當吃手動走位與反擊時機，自動戰鬥效率落差大",
       "面對白魅魔等多動機制首領容錯要求較高"
     ],
-    "lv35BoxPick": "猛烈貫穿／舞姬",
+    "s1CoreDirection": "落花的刻印+（秘劍：落花高傷）／血風的刻印+（疾風斬創傷）／一閃的刻印+（看破即時發動＋集中重置）",
     "recommendedRuneIds": [
-      "thousand-swords",
-      "fierce-pierce",
-      "sword-dance-plus",
-      "delicate-craft",
-      "distant-light"
+      "flame-brand",
+      "commander-armor",
+      "slash-plus",
+      "acc-sm-falling-petal-plus",
+      "acc-sm-bloodwind-plus",
+      "acc-sm-flash-plus",
+      "shattered-sky"
     ],
     "playstyleTips": [
-      "不要盲目開全自動打高難團本，手操抓反擊窗口與貫穿連段才是劍術士的精髓。",
-      "飾品與武器優先確保循環順暢，再追求暴擊與連擊增傷。"
+      "不要盲目開全自動打高難團本，手操抓看破反擊窗口與秘劍落花連段才是劍術士的精髓。",
+      "劍術士暴擊溢傷時，徽章可改搭「破碎天空的刻印」或「山脈君主的刻印」拉高連擊與重擊輸出；若走創傷連動可搭防具「切割的刻印+」。"
     ],
     "relatedVideoIds": [
       "XSDEDSRffCs",
@@ -136,10 +142,14 @@
     "cons": [
       "台港澳服實裝時間未定，實際倍率可能依台服版本調整"
     ],
-    "lv35BoxPick": "待台港澳服正式實裝後補齊對應名稱",
+    "s1CoreDirection": "突破的刻印+（1技突刺強化）／決意的刻印+（4技橫掃拉怪創傷）／榮譽的刻印+（5技重置冷卻）或 奉獻的刻印+（2技地面治療紋章）",
     "recommendedRuneIds": [
       "rock-blade",
       "dragon-slayer",
+      "overwhelming-power",
+      "acc-kn-breakthrough-plus",
+      "acc-kn-resolve-plus",
+      "acc-kn-honor-plus",
       "liberation-emblem"
     ],
     "playstyleTips": [
@@ -171,17 +181,19 @@
       "輕甲身板較薄，吃滿首領大招容易秒躺",
       "需要維持射擊節奏避免疊層中斷"
     ],
-    "lv35BoxPick": "脫逃致命／獵鷹（可留意敏捷與輕盈）",
+    "s1CoreDirection": "追蹤的刻印+（鷹式射擊擊殺重置）／致命性的刻印+（連珠箭接致命射擊）／矯捷的刻印+（強力射擊暈厥與疊層）",
     "recommendedRuneIds": [
       "crystal-core",
-      "falcon-agility",
-      "delicate-craft",
+      "overwhelming-power",
       "outlaw-edge",
+      "acc-ar-tracking-plus",
+      "acc-ar-lethal-plus",
+      "acc-ar-agile-plus",
       "distant-light"
     ],
     "playstyleTips": [
-      "善用後跳與側移維持安全輸出距離，同時持續保持獵鷹／致命疊層。",
-      "組隊時優先處理遠程機制與轉火小怪，發揮短弓靈活優勢。"
+      "善用後跳與側移維持安全輸出距離，同時持續保持疾馳之風與連珠射擊節奏。",
+      "組隊時優先處理遠程機制與轉火小怪，搭配追蹤的刻印+清場極快。"
     ],
     "relatedVideoIds": [
       "oXcZ8hHlNYU"
@@ -208,16 +220,18 @@
       "裝填與連射站樁空檔需注意紅圈",
       "成型後對特定飾品符文相依度較高"
     ],
-    "lv35BoxPick": "妨礙連鎖／反轉／感電",
+    "s1CoreDirection": "反轉的刻印+（滑步直接補滿 2 個強化彈匣）／連鎖的刻印+（狂風弩箭暴擊連鎖閃電）／觸電的刻印+（電氣彈藥觸電增暴）",
     "recommendedRuneIds": [
-      "crystal-core",
-      "chain-shock",
+      "flame-brand",
       "overwhelming-power",
       "outlaw-edge",
+      "acc-cb-reverse-plus",
+      "acc-cb-chain-plus",
+      "acc-cb-shock-plus",
       "distant-light"
     ],
     "playstyleTips": [
-      "優先確保感電與連鎖符文觸發率，能顯著縮短單刷與團本通關時間。"
+      "優先確保「反轉的刻印+」與「連鎖的刻印+」串起彈匣裝填與暴擊連鎖閃電，能顯著縮短單刷與團本通關時間。"
     ],
     "relatedVideoIds": [
       "XSDEDSRffCs"
@@ -238,22 +252,24 @@
     "summary": "以最遠射程瞄準弱點打出破防與致命一擊的狙擊手，主力大招倍率極高，適合喜歡一發入魂與掌控全場視野的玩家。",
     "pros": [
       "射程全職業數一數二，站位安全舒適",
-      "單發蓄力箭與超音波破防倍率極高"
+      "單發蓄力箭與破殼者破防倍率極高"
     ],
     "cons": [
       "蓄力期間機動性較短弓低，需預先選好安全位置",
       "容易空招打歪高機動首領"
     ],
-    "lv35BoxPick": "破碎超音波／內傷",
+    "s1CoreDirection": "破碎的刻印+（破殼者範圍易傷）／集中的刻印+（烈焰箭蓄力集中）／崩落的刻印+（震盪射擊迎擊破防）或 超音波的刻印+",
     "recommendedRuneIds": [
-      "tyrant-fang",
-      "sonic-shatter",
+      "gladiator-plus",
+      "silent-mountain",
       "overwhelming-power",
-      "eternal-vow",
-      "distant-light"
+      "acc-lb-shatter-plus",
+      "acc-lb-focus-plus",
+      "acc-lb-collapse-plus",
+      "mountain-lord"
     ],
     "playstyleTips": [
-      "配合團隊破防與增傷窗口交出滿蓄力狙擊，能把傷害最大化。"
+      "配合團隊破防與站樁環境（「沉默之山的刻印」4秒未移動+22%攻）交出滿蓄力狙擊，能把單下傷害最大化。"
     ],
     "relatedVideoIds": [
       "zPWyWGZvXYw"
@@ -280,16 +296,18 @@
       "布甲防禦較低，需靠走位與護盾避傷",
       "特化上限略遜於專精冰／火／電分支"
     ],
-    "lv35BoxPick": "山崩隕石／冰刺／增幅",
+    "s1CoreDirection": "落雷的刻印+（雷電轉化雷霆觸電）／岩石的刻印+（念動力聚岩範圍轟擊）／增幅的刻印+（魔力風暴元素和諧與持續增傷）",
     "recommendedRuneIds": [
-      "thousand-swords",
-      "meteor-avalanche",
+      "crystal-core",
       "overwhelming-power",
-      "eternal-vow",
-      "distant-light"
+      "obsession-plus",
+      "acc-mg-thunder-plus",
+      "acc-mg-rock-plus",
+      "acc-mg-amp-plus",
+      "archmage-emblem"
     ],
     "playstyleTips": [
-      "善用隕石與冰刺交替施放，在技能真空期穿插普攻維持元素循環。"
+      "善用「大魔法師的刻印」與「執念的刻印+」加速施法與蓄力，在技能空檔穿插普攻維持元素循環。"
     ],
     "relatedVideoIds": [
       "oXcZ8hHlNYU"
@@ -310,22 +328,24 @@
     "summary": "專注於高溫爆燃與大面積火海持續傷害的法系砲台，在群怪關卡與木樁型首領戰中火力驚人。",
     "pros": [
       "範圍清場速度頂尖，地下城刷圖超快",
-      "疊滿灼燒與火力餘燼後持續傷害非常可觀"
+      "疊滿灼燒與火柱／火球循環後持續傷害非常可觀"
     ],
     "cons": [
       "詠唱時間較長，需抓準首領停頓時機施法",
       "缺乏冰法等級的自保冰盾"
     ],
-    "lv35BoxPick": "火力餘燼／噴發／火柱",
+    "s1CoreDirection": "青焰的刻印+（烈焰火炮耗熱氣大爆炸）／火柱的刻印+（或 熱風的刻印+）／火種的刻印+（多火球產熱氣）與 點火的刻印+",
     "recommendedRuneIds": [
-      "tyrant-fang",
-      "ember-eruption",
-      "overwhelming-power",
-      "delicate-craft",
-      "distant-light"
+      "flame-brand",
+      "chaos-armor",
+      "obsession-plus",
+      "acc-fm-blueflame-plus",
+      "acc-fm-pillar-plus",
+      "acc-fm-spark-plus",
+      "archmage-emblem"
     ],
     "playstyleTips": [
-      "優先補齊縮短冷卻與加速施法詞條，讓火柱與噴發無縫銜接。"
+      "優先補齊「大魔法師的刻印」與「執念的刻印+」拉高施法速度，讓火柱、疾火連彈與青焰爆炸無縫銜接。"
     ],
     "relatedVideoIds": [
       "-yi-27WsXkU"
@@ -346,24 +366,26 @@
     "summary": "兼顧範圍冰凍控場、強力冰盾自保與穩定輸出的全能法師，最反直覺的是其武器系統亦計入「千把劍」劍類加成，成型後攻守無懈可擊。",
     "pros": [
       "自帶冰盾與減速控場，高難深淵與團本生存力極強",
-      "計入「千把劍」6 職之一，中後期吃滿 +24% 攻擊力",
+      "計入「千把劍」6 職之一，若還在 S0 過渡時期可吃滿 +24% 攻擊力",
       "新手、微課到重課都極度推薦的萬金油"
     ],
     "cons": [
       "瞬間單下爆發略低於極限純輸出職",
       "熱門度極高，部分專屬符文拍賣行競爭激烈"
     ],
-    "lv35BoxPick": "寒冬極光／冰劍／北風",
+    "s1CoreDirection": "冰劍的刻印+（水晶之刃累積霜劍強化）／碎片的刻印+（冰棘反擊與爆炸增傷）／冰川的刻印+ 或 冬的刻印+（冰封領域強化）",
     "recommendedRuneIds": [
-      "thousand-swords",
-      "winter-aurora",
+      "crystal-core",
+      "snow-mountain",
       "overwhelming-power",
-      "eternal-vow",
+      "acc-im-icesword-plus",
+      "acc-im-shard-plus",
+      "acc-im-glacier-plus",
       "distant-light"
     ],
     "playstyleTips": [
-      "雖然拿的是法杖，但冰霜術士確實計入「千把劍」的劍類 6 職，主玩冰法務必把其他 5 個劍職補到 40 等！",
-      "深淵高層先開冰盾再吃傷害，能大幅減輕隊伍補師壓力。"
+      "雖然拿的是法杖，但冰霜術士確實計入「千把劍」的劍類 6 職；S1 版本則推薦直接換上 8★ 武器（如結晶／萬道水流）搭配雪山的刻印（冰凍敵人增追擊率）。",
+      "深淵高層先開冰棘護盾再吃傷害，能大幅減輕隊伍補師壓力。"
     ],
     "relatedVideoIds": [
       "zPWyWGZvXYw",
@@ -391,16 +413,18 @@
       "需要控制雷電充能與力場覆蓋率",
       "布甲脆皮，貪刀容易在高難本陣亡"
     ],
-    "lv35BoxPick": "雷鳴落雷／力場／導管",
+    "s1CoreDirection": "霹靂的刻印+（落雷單體大爆發）／力場的刻印+（電磁風暴聚怪力場）／導管的刻印+（閃電導管範圍回魔）或 喚起的刻印+",
     "recommendedRuneIds": [
       "crystal-core",
-      "thunder-conduit",
-      "delicate-craft",
+      "obsession-plus",
       "outlaw-edge",
-      "distant-light"
+      "acc-lm-thunderbolt-plus",
+      "acc-lm-field-plus",
+      "acc-lm-conduit-plus",
+      "archmage-emblem"
     ],
     "playstyleTips": [
-      "利用縮短冷卻與技能速度詞條拉高落雷頻率，力場常駐覆蓋首領腳下。"
+      "利用「大魔法師的刻印」與「執念的刻印+」拉高施法蓄力速度，讓力場與閃電導管全程覆蓋首領。"
     ],
     "relatedVideoIds": [
       "-yi-27WsXkU"
@@ -427,17 +451,18 @@
       "單人刷圖效率比純輸出職慢一些",
       "需盯緊隊友血線與首領全屏 AoE 時間軸"
     ],
-    "lv35BoxPick": "靈魂收割者／壓抑刻印（依純補或半輸出調整）",
+    "s1CoreDirection": "悸動的刻印+（生命脈動減CD且必打增傷）／包覆的刻印+（防護額外減傷）／可兼搭經典壓抑或光暈補充團輔",
     "recommendedRuneIds": [
-      "soul-reaper",
-      "suppression-seal",
-      "eternal-vow",
-      "overwhelming-power",
+      "forgotten-plus",
+      "holy-edict",
+      "golden-field",
+      "acc-hl-pulse-plus",
+      "acc-hl-shroud-plus",
       "distant-light"
     ],
     "playstyleTips": [
-      "因為攻擊力會直接影響治療量，中後期一樣推薦配出高攻擊力武器符文（如千把劍或靈魂收割者）。",
-      "深淵高層把大抬血與淨化留給首領點名與全場毒傷機制。"
+      "因為攻擊力會直接影響治療量，S1 武器優先選高攻擊力 8★ 符文（如遺忘的刻印+、白烏鴉的刻印）搭配防具「神聖敕令的刻印」（回血時+15%攻與+9%治療量）。",
+      "深淵高層把大抬血與防護留給首領點名與全場毒傷機制。"
     ],
     "relatedVideoIds": [
       "zPWyWGZvXYw",
@@ -465,16 +490,18 @@
       "技能功能多，需要熟悉各 Buff 施放時機",
       "部分光柱輸出技能有站樁判定"
     ],
-    "lv35BoxPick": "神聖光輝／庇護（強化瞬補與團隊增傷）",
+    "s1CoreDirection": "連結的刻印+（召喚連結者回神聖力＋20%重放）／羽翼的刻印+（天堂之門魔法陣）／審判的刻印+（破防追傷）或 光束的刻印+",
     "recommendedRuneIds": [
-      "soul-reaper",
-      "suppression-seal",
-      "eternal-vow",
-      "delicate-craft",
+      "forgotten-plus",
+      "holy-edict",
+      "morning-star",
+      "acc-pr-link-plus",
+      "acc-pr-wing-plus",
+      "acc-pr-judgement-plus",
       "distant-light"
     ],
     "playstyleTips": [
-      "團本開場與王破防期覆蓋團隊增傷與攻速 Buff，收益遠高於自己硬打普攻。"
+      "團本開場與王破防期靠「連結的刻印+」與「羽翼的刻印+」維持隊伍恢復與神聖力循環，並搭配「神聖敕令的刻印」放大治療與攻擊力。"
     ],
     "relatedVideoIds": [
       "XSDEDSRffCs"
@@ -501,15 +528,17 @@
       "近戰貼身輸出仍需躲避致命秒殺機制",
       "爆發輸出不如純 DPS 職業"
     ],
-    "lv35BoxPick": "金剛護體／破陣連擊",
+    "s1CoreDirection": "海嘯的刻印+（覺悟強化奔襲威力）／雷震的刻印+（霹靂擊立即發動覺悟）",
     "recommendedRuneIds": [
-      "thousand-swords",
+      "forgotten-plus",
+      "claw-plus",
       "overwhelming-power",
-      "eternal-vow",
-      "distant-light"
+      "acc-mk-tsunami-plus",
+      "acc-mk-quake-plus",
+      "merciless-predator"
     ],
     "playstyleTips": [
-      "緊貼首領持續累積破防條，替隊伍裡的法師與弓手創造安全輸出空間。"
+      "搭配 S1「遺忘的刻印+」（普攻減全部冷卻9%）或「無限的刻印」，再用海嘯+與雷震+快速串聯覺悟爆發與破防條。"
     ],
     "relatedVideoIds": [
       "AdQ0MCiPczk"
@@ -537,19 +566,20 @@
       "無法幫隊友補血，新手容易被分類誤導",
       "需控管黑暗侵蝕與亮燈節奏，過度侵蝕會有代價"
     ],
-    "lv35BoxPick": "混沌祭儀／扭曲聖域（優先拉高核心 5 技與 4 技）",
+    "s1CoreDirection": "狂氣的刻印+（5技無限黃昏時刻爆發）／地獄的刻印+ 或 墮落的刻印+（4技聖域誓約）／祭司長的刻印+（儀式加速增益）",
     "recommendedRuneIds": [
-      "sword-dance-plus",
       "crystal-core",
-      "tyrant-fang",
       "overwhelming-power",
       "outlaw-edge",
+      "acc-dm-madness-plus",
+      "acc-dm-hell-plus",
+      "acc-dm-highpriest-plus",
       "distant-light"
     ],
     "playstyleTips": [
       "技能強化優先序：混沌祭儀（5 技）＞扭曲聖域（4 技）＞2 技／3 技＞1 技。",
-      "務必等「附身」層數疊滿並觸發「黃昏時刻」最終傷害加成後再交大招，爆發差距極大。",
-      "S1 開荒武器推薦劍舞+、結晶或暴君；防具走覺醒套（壓倒性力量＋細膩手法）或缺陷套（永恆＋無法者）。"
+      "務必透過「狂氣的刻印+」觸發儀式：黃昏時刻進入附身狀態，再交出終極大招，爆發差距極大。",
+      "S1 武器可選結晶的刻印、烈焰的刻印或波動之刃的刻印（召喚物平砍連動觸發直傷）；防具可依生存與操作偏好搭壓倒性力量／無法者／永恆（神話）。"
     ],
     "relatedVideoIds": [
       "7nMQPHFSDdw"
@@ -576,15 +606,18 @@
     "cons": [
       "單人純輸出偏中庸，依賴團隊放大 Buff 價值"
     ],
-    "lv35BoxPick": "靈魂收割者／和諧樂章",
+    "s1CoreDirection": "變奏的刻印+（或 急襲的刻印+，強化弦音射擊）／嘲弄的刻印+（旋律衝擊接凱旋表演）／機智的刻印+（裝死改反擊樂想）",
     "recommendedRuneIds": [
-      "soul-reaper",
-      "delicate-craft",
-      "eternal-vow",
+      "crystal-core",
+      "morning-star",
+      "dusk-armor",
+      "acc-bd-variation-plus",
+      "acc-bd-mock-plus",
+      "acc-bd-wit-plus",
       "distant-light"
     ],
     "playstyleTips": [
-      "熟悉 2 技第二格破防與 5 技弱化範圍，能大幅加速全隊擊殺困難格里斯貝恩的速度。"
+      "熟悉「機智的刻印+」與「嘲弄的刻印+」串起樂想轉換與凱旋表演，能大幅加速全隊擊殺團本首領的速度。"
     ],
     "relatedVideoIds": [
       "XSDEDSRffCs"
@@ -610,15 +643,18 @@
     "cons": [
       "疊層中斷時輸出掉幅明顯，對首領轉階段較敏感"
     ],
-    "lv35BoxPick": "旋舞連韻／節奏疊層",
+    "s1CoreDirection": "蝴蝶的刻印+ 或 轉換的刻印+（右轉步突進／屬性持續傷）／清爽的刻印+（旋轉步攻速與增傷）／喝采的刻印+（團隊追傷）",
     "recommendedRuneIds": [
       "crystal-core",
-      "delicate-craft",
+      "breeze-armor",
       "outlaw-edge",
-      "distant-light"
+      "acc-dn-butterfly-plus",
+      "acc-dn-refresh-plus",
+      "acc-dn-applause-plus",
+      "shattered-sky"
     ],
     "playstyleTips": [
-      "把無敵／位移舞步留著躲避關鍵紅圈，避免疊層歸零。"
+      "善用「微風的刻印」搭配移動舞步疊滿加速與連擊傷害，把無敵舞步留給致命紅圈。"
     ],
     "relatedVideoIds": [
       "tHSpR8SZdGg"
@@ -644,15 +680,18 @@
     "cons": [
       "單發瞬間爆發不如專職法師與狙擊手"
     ],
-    "lv35BoxPick": "共鳴和弦／疾速節拍",
+    "s1CoreDirection": "共鳴的刻印+（演奏：琶音迷惑疊加 8 次）／兇星的刻印+（星之奏鳴曲改混沌夜曲）／終章的刻印+（弱化越多高潮傷害越高）",
     "recommendedRuneIds": [
-      "crystal-core",
-      "delicate-craft",
-      "eternal-vow",
+      "night-plus",
+      "morning-star",
+      "dusk-armor",
+      "acc-ms-resonance-plus",
+      "acc-ms-ominous-plus",
+      "acc-ms-finale-plus",
       "distant-light"
     ],
     "playstyleTips": [
-      "優先撐高技能循環速度，讓豎琴音波與減益效果全程覆蓋目標。"
+      "透過「共鳴的刻印+」疊高目標身上的弱化與迷惑層數，再交出「終章的刻印+」打出高額單體終結。"
     ],
     "relatedVideoIds": [
       "tHSpR8SZdGg"
@@ -672,22 +711,24 @@
     "countsForThousandSwords": true,
     "summary": "使用匕首、陷阱與隱身製造混亂的敏捷刺客，爆發窗口驚人，且同樣計入「千把劍」劍系職業等級，是副職與本尊雙修熱門。",
     "pros": [
-      "高機動與高爆發，裝備「驚異」符文後技能循環超順",
+      "高機動與高爆發，搭配普攻減冷卻武器符文後循環極順",
       "計入「千把劍」6 職名單，幾乎人人必練到 40 等"
     ],
     "cons": [
-      "身板脆、手操要求高，極度依賴關鍵符文啟動循環"
+      "身板脆、手操要求高，極度依賴冷卻縮短符文啟動循環"
     ],
-    "lv35BoxPick": "驚異（強烈推薦優先取得以打通循環）",
+    "s1CoreDirection": "毒性的刻印+ 或 投擲的刻印+（炸彈毒屬性／暴擊減CD）／狡猾的刻印+（螺旋匕首過載3階）／縝密的刻印+（奇襲暴率提升）",
     "recommendedRuneIds": [
-      "thousand-swords",
-      "astonish-cycle",
-      "delicate-craft",
+      "forgotten-plus",
+      "solver-plus",
       "outlaw-edge",
+      "acc-rg-toxic-plus",
+      "acc-rg-cunning-plus",
+      "acc-rg-meticulous-plus",
       "distant-light"
     ],
     "playstyleTips": [
-      "強烈建議優先取得「驚異」符文，技能循環手感和輸出會直接上升一個檔次。"
+      "武器推薦使用 S1「遺忘的刻印+」（或神話「無限的刻印」）取代舊版 S0「驚異的刻印+」，透過普攻減冷卻 9% 打通無限連招循環。"
     ],
     "relatedVideoIds": [
       "jsBOYl8uSno"
@@ -713,15 +754,18 @@
     "cons": [
       "攻擊距離極短，打大範圍地板技首領需勤勞走位"
     ],
-    "lv35BoxPick": "連環衝拳／氣勁爆發",
+    "s1CoreDirection": "前進的刻印+ 或 跳躍的刻印+（2技突進連段／距離增傷）／擊破的刻印+（爆裂拳單體追擊）／強擊的刻印+（空翻踢迎擊減CD）",
     "recommendedRuneIds": [
-      "tyrant-fang",
+      "gladiator-plus",
       "overwhelming-power",
-      "outlaw-edge",
-      "distant-light"
+      "dusk-armor",
+      "acc-ft-advance-plus",
+      "acc-ft-crush-plus",
+      "acc-ft-powerhit-plus",
+      "shattered-sky"
     ],
     "playstyleTips": [
-      "貼身維持連擊不斷，善用格鬥位移技繞背躲避正面重擊。"
+      "貼身維持連擊不斷，善用格鬥位移技與「擊破的刻印+」在單體首領戰打滿追加傷害。"
     ],
     "relatedVideoIds": [
       "DsJBIDcIkiQ"
@@ -747,16 +791,18 @@
     "cons": [
       "輕甲貼身輸出風險高，需精準掌握閃避無敵幀"
     ],
-    "lv35BoxPick": "雙刃旋風／疾風連斬",
+    "s1CoreDirection": "千針的刻印+ 或 裂傷的刻印+（1技分裂斬範圍／高頻千針）／強化的刻印+（4技狂嘯風暴增傷）／疾馳的刻印+（5技重置與額外疾風資源）",
     "recommendedRuneIds": [
-      "thousand-swords",
-      "sword-dance-plus",
-      "delicate-craft",
-      "outlaw-edge",
-      "distant-light"
+      "flame-brand",
+      "commander-armor",
+      "dusk-armor",
+      "acc-db-thousand-needles-plus",
+      "acc-db-empower-plus",
+      "acc-db-gallop-plus",
+      "shattered-sky"
     ],
     "playstyleTips": [
-      "優先堆疊連擊與攻擊速度，讓雙劍主力技能吃到最高段數增傷。"
+      "優先透過「疾馳的刻印+」與連擊類符文（黃昏、指揮官、破碎天空）拉滿攻速與疾風資源循環。"
     ],
     "relatedVideoIds": [
       "jsBOYl8uSno"
