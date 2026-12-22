@@ -184,7 +184,8 @@
       "追加打擊",
       "冰凍觸發"
     ],
-    "source": "S1 深淵／8星傳說武器符文合成／未知符文"
+    "source": "S1 深淵／8星傳說武器符文合成／未知符文",
+    "icon": "/images/runes/crystal-core.webp"
   },
   {
     "id": "flame-brand",
@@ -213,7 +214,8 @@
       "暴擊率",
       "灼燒觸發"
     ],
-    "source": "S1 深淵／8星傳說武器符文合成／未知符文"
+    "source": "S1 深淵／8星傳說武器符文合成／未知符文",
+    "icon": "/images/runes/flame-brand.webp"
   },
   {
     "id": "fear-weapon",
@@ -238,7 +240,8 @@
       "暴擊傷害",
       "絕望持續傷"
     ],
-    "source": "S1 深淵／8星傳說武器符文箱／未知符文"
+    "source": "S1 深淵／8星傳說武器符文箱／未知符文",
+    "icon": "/images/runes/fear-weapon.webp"
   },
   {
     "id": "night-plus",
@@ -267,7 +270,8 @@
       "常駐攻擊力",
       "恐懼觸發"
     ],
-    "source": "S1 深淵／8星傳說武器符文合成"
+    "source": "S1 深淵／8星傳說武器符文合成",
+    "icon": "/images/runes/night-plus.webp"
   },
   {
     "id": "final-end-plus",
@@ -296,7 +300,8 @@
       "常駐24%攻",
       "深淵清怪"
     ],
-    "source": "S1 深淵／8星傳說武器符文合成"
+    "source": "S1 深淵／8星傳說武器符文合成",
+    "icon": "/images/runes/final-end-plus.webp"
   },
   {
     "id": "gladiator-plus",
@@ -324,7 +329,8 @@
       "高增傷",
       "單體首領"
     ],
-    "source": "S1 傳說武器符文合成／未知符文"
+    "source": "S1 傳說武器符文合成／未知符文",
+    "icon": "/images/runes/gladiator-plus.webp"
   },
   {
     "id": "forgotten-plus",
@@ -352,7 +358,8 @@
       "普攻減CD",
       "循環核心"
     ],
-    "source": "S1 傳說武器符文合成／未知符文"
+    "source": "S1 傳說武器符文合成／未知符文",
+    "icon": "/images/runes/forgotten-plus.webp"
   },
   {
     "id": "wave-blade",
@@ -378,7 +385,8 @@
       "普攻直傷",
       "暗黑術士特化"
     ],
-    "source": "S1 深淵／8星傳說武器符文合成"
+    "source": "S1 深淵／8星傳說武器符文合成",
+    "icon": "/images/runes/wave-blade.webp"
   },
   {
     "id": "golden-crest",
@@ -403,7 +411,8 @@
       "8星武器",
       "常駐增傷"
     ],
-    "source": "S1 賽季活動／8星傳說武器符文"
+    "source": "S1 賽季活動／8星傳說武器符文",
+    "icon": "/images/runes/golden-crest.webp"
   },
   {
     "id": "ancient-mage",
@@ -429,7 +438,8 @@
       "冷卻恢復",
       "缺陷詞條"
     ],
-    "source": "S1 8星傳說武器符文合成"
+    "source": "S1 8星傳說武器符文合成",
+    "icon": "/images/runes/ancient-mage.webp"
   },
   {
     "id": "eternal-mythic",
@@ -726,7 +736,8 @@
       "覺醒連動",
       "全職泛用"
     ],
-    "source": "S1 深淵／8星傳說防具符文箱"
+    "source": "S1 深淵／8星傳說防具符文箱",
+    "icon": "/images/runes/overwhelming-power.webp"
   },
   {
     "id": "outlaw-edge",
@@ -755,7 +766,8 @@
       "缺陷套",
       "搭配永恆無副作用"
     ],
-    "source": "S1 8星傳說防具符文合成／未知符文"
+    "source": "S1 8星傳說防具符文合成／未知符文",
+    "icon": "/images/runes/outlaw-edge.webp"
   },
   {
     "id": "archon-armor",
@@ -782,7 +794,8 @@
       "高增傷23%",
       "缺陷詞條"
     ],
-    "source": "S1 8星傳說防具符文合成／未知符文"
+    "source": "S1 8星傳說防具符文合成／未知符文",
+    "icon": "/images/runes/archon-armor.webp"
   },
   {
     "id": "royal-guard-plus",
@@ -808,7 +821,8 @@
       "攻擊力+23%",
       "缺陷詞條"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/royal-guard-plus.webp"
   },
   {
     "id": "templar-armor",
@@ -834,7 +848,8 @@
       "連擊傷害",
       "缺陷詞條"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/templar-armor.webp"
   },
   {
     "id": "forged-light",
@@ -861,7 +876,8 @@
       "8星防具",
       "常駐24%傷"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/forged-light.webp"
   },
   {
     "id": "unstable-power",
@@ -890,7 +906,8 @@
       "無條件22%傷",
       "躲破防保持"
     ],
-    "source": "S1 深淵／8星傳說防具符文合成"
+    "source": "S1 深淵／8星傳說防具符文合成",
+    "icon": "/images/runes/unstable-power.webp"
   },
   {
     "id": "commander-armor",
@@ -933,7 +950,8 @@
       "常駐22.5%攻",
       "極易疊滿"
     ],
-    "source": "S1 深淵／8星傳說防具符文合成"
+    "source": "S1 深淵／8星傳說防具符文合成",
+    "icon": "/images/runes/commander-armor.webp"
   },
   {
     "id": "dusk-armor",
@@ -963,7 +981,8 @@
       "最高22.4%傷",
       "高段數適配"
     ],
-    "source": "S1 深淵／8星傳說防具符文合成"
+    "source": "S1 深淵／8星傳說防具符文合成",
+    "icon": "/images/runes/dusk-armor.webp"
   },
   {
     "id": "emerald-forest",
@@ -990,7 +1009,8 @@
       "積累加速",
       "常駐10%傷"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/emerald-forest.webp"
   },
   {
     "id": "sky-forge",
@@ -1017,7 +1037,8 @@
       "大招爆發",
       "最高28%傷"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/sky-forge.webp"
   },
   {
     "id": "setting-moon",
@@ -1045,7 +1066,8 @@
       "長線攻防",
       "最高26%"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/setting-moon.webp"
   },
   {
     "id": "morning-star",
@@ -1073,7 +1095,8 @@
       "冷卻恢復18%",
       "循環流"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/morning-star.webp"
   },
   {
     "id": "blind-prophet",
@@ -1101,7 +1124,8 @@
       "覺醒CD-38秒",
       "覺醒套核心"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/blind-prophet.webp"
   },
   {
     "id": "immortal-armor",
@@ -1144,7 +1168,8 @@
       "免死一次",
       "常駐18%傷"
     ],
-    "source": "S1 深淵／8星傳說防具符文合成"
+    "source": "S1 深淵／8星傳說防具符文合成",
+    "icon": "/images/runes/immortal-armor.webp"
   },
   {
     "id": "bark-armor",
@@ -1187,7 +1212,8 @@
       "常駐20%傷",
       "生存便利"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/bark-armor.webp"
   },
   {
     "id": "golden-field",
@@ -1215,7 +1241,8 @@
       "8星防具",
       "高血線+20%攻"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/golden-field.webp"
   },
   {
     "id": "silent-mountain",
@@ -1240,7 +1267,8 @@
       "8星防具",
       "站樁+22%攻"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/silent-mountain.webp"
   },
   {
     "id": "verdant-tree",
@@ -1268,7 +1296,8 @@
       "積累疊傷",
       "長線+22%技傷"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/verdant-tree.webp"
   },
   {
     "id": "holy-edict",
@@ -1294,7 +1323,8 @@
       "治療專屬",
       "攻補雙增"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/holy-edict.webp"
   },
   {
     "id": "phantom-plus",
@@ -1321,7 +1351,8 @@
       "攻擊力+18%",
       "防具破壞"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/phantom-plus.webp"
   },
   {
     "id": "solver-plus",
@@ -1348,7 +1379,8 @@
       "攻速+30%",
       "普攻追擊"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/solver-plus.webp"
   },
   {
     "id": "chaos-armor",
@@ -1375,7 +1407,8 @@
       "持續傷害引爆",
       "10.2倍直傷"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/chaos-armor.webp"
   },
   {
     "id": "snow-mountain",
@@ -1402,7 +1435,8 @@
       "冰凍連動",
       "追擊機率+16%"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/snow-mountain.webp"
   },
   {
     "id": "sandstorm-armor",
@@ -1429,7 +1463,8 @@
       "攻速技速",
       "無防備提速"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/sandstorm-armor.webp"
   },
   {
     "id": "shatter-plus",
@@ -1457,7 +1492,8 @@
       "無防備+28%傷",
       "深淵競速"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/shatter-plus.webp"
   },
   {
     "id": "claw-plus",
@@ -1484,7 +1520,8 @@
       "破防+24%",
       "無防備+24%"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/claw-plus.webp"
   },
   {
     "id": "torrent-plus",
@@ -1510,7 +1547,8 @@
       "8星防具",
       "施法蓄力提速"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/torrent-plus.webp"
   },
   {
     "id": "obsession-plus",
@@ -1539,7 +1577,8 @@
       "施法蓄力+25%",
       "常駐10%傷"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/obsession-plus.webp"
   },
   {
     "id": "breeze-armor",
@@ -1566,7 +1605,8 @@
       "連擊+22%",
       "位移續層"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/breeze-armor.webp"
   },
   {
     "id": "slash-plus",
@@ -1593,7 +1633,8 @@
       "創傷連動",
       "攻擊力+20%"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/slash-plus.webp"
   },
   {
     "id": "barren-plus",
@@ -1617,7 +1658,8 @@
       "8星防具",
       "低資源增傷"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/barren-plus.webp"
   },
   {
     "id": "fairy-swarm",
@@ -1643,7 +1685,8 @@
       "8星防具",
       "積累減CD"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/fairy-swarm.webp"
   },
   {
     "id": "crystal-petal",
@@ -1670,7 +1713,8 @@
       "暴擊積累",
       "+12%攻"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/crystal-petal.webp"
   },
   {
     "id": "wooden-deer",
@@ -1697,7 +1741,8 @@
       "追擊積累",
       "+12%攻"
     ],
-    "source": "S1 8星傳說防具符文合成"
+    "source": "S1 8星傳說防具符文合成",
+    "icon": "/images/runes/wooden-deer.webp"
   },
   {
     "id": "distant-light",
@@ -1740,7 +1785,8 @@
       "覺醒暴傷",
       "全職首選"
     ],
-    "source": "S1 深淵／8星傳說徽章合成／未知徽章符文"
+    "source": "S1 深淵／8星傳說徽章合成／未知徽章符文",
+    "icon": "/images/runes/distant-light.webp"
   },
   {
     "id": "merciless-predator",
@@ -1769,7 +1815,8 @@
       "常駐21%傷",
       "破防重置CD"
     ],
-    "source": "S1 深淵／8星傳說徽章合成"
+    "source": "S1 深淵／8星傳說徽章合成",
+    "icon": "/images/runes/merciless-predator.webp"
   },
   {
     "id": "archmage-emblem",
@@ -1798,7 +1845,8 @@
       "施法蓄力",
       "覺醒+45%攻"
     ],
-    "source": "S1 8星傳說徽章合成／未知徽章符文"
+    "source": "S1 8星傳說徽章合成／未知徽章符文",
+    "icon": "/images/runes/archmage-emblem.webp"
   },
   {
     "id": "mountain-lord",
@@ -1826,7 +1874,8 @@
       "重擊特化",
       "範圍直傷"
     ],
-    "source": "S1 8星傳說徽章合成／未知徽章符文"
+    "source": "S1 8星傳說徽章合成／未知徽章符文",
+    "icon": "/images/runes/mountain-lord.webp"
   },
   {
     "id": "shattered-sky",
@@ -1854,7 +1903,8 @@
       "連擊特化",
       "冷卻恢復+8%"
     ],
-    "source": "S1 8星傳說徽章合成／未知徽章符文"
+    "source": "S1 8星傳說徽章合成／未知徽章符文",
+    "icon": "/images/runes/shattered-sky.webp"
   },
   {
     "id": "pure-power",
@@ -1880,7 +1930,8 @@
       "絕招增傷30%",
       "可控爆發"
     ],
-    "source": "S1 8星傳說徽章合成"
+    "source": "S1 8星傳說徽章合成",
+    "icon": "/images/runes/pure-power.webp"
   },
   {
     "id": "melting-earth",
@@ -1907,7 +1958,8 @@
       "貼身直傷",
       "覺醒群傷"
     ],
-    "source": "S1 8星傳說徽章合成"
+    "source": "S1 8星傳說徽章合成",
+    "icon": "/images/runes/melting-earth.webp"
   },
   {
     "id": "acc-warrior-roar-plus",
@@ -1933,7 +1985,8 @@
       "戰士專屬",
       "團隊增傷"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-warrior-roar-plus.webp"
   },
   {
     "id": "acc-warrior-assault-plus",
@@ -1959,7 +2012,8 @@
       "戰士專屬",
       "技能替換"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-warrior-assault-plus.webp"
   },
   {
     "id": "acc-warrior-apex-plus",
@@ -1985,7 +2039,8 @@
       "戰士專屬",
       "單體減CD"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-warrior-apex-plus.webp"
   },
   {
     "id": "acc-warrior-collapse-plus",
@@ -2011,7 +2066,8 @@
       "戰士專屬",
       "斬殺增傷"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-warrior-collapse-plus.webp"
   },
   {
     "id": "acc-warrior-charge-plus",
@@ -2037,7 +2093,8 @@
       "戰士專屬",
       "斷招解控"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-warrior-charge-plus.webp"
   },
   {
     "id": "acc-gs-spin-plus",
@@ -2063,7 +2120,8 @@
       "大劍專屬",
       "範圍清場"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-gs-spin-plus.webp"
   },
   {
     "id": "acc-gs-counter-plus",
@@ -2089,7 +2147,8 @@
       "大劍專屬",
       "霸體反打"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-gs-counter-plus.webp"
   },
   {
     "id": "acc-gs-blockade-plus",
@@ -2115,7 +2174,8 @@
       "大劍專屬",
       "護盾機動"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-gs-blockade-plus.webp"
   },
   {
     "id": "acc-sm-falling-petal-plus",
@@ -2141,7 +2201,8 @@
       "劍術士專屬",
       "核心爆發"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-sm-falling-petal-plus.webp"
   },
   {
     "id": "acc-sm-bloodwind-plus",
@@ -2167,7 +2228,8 @@
       "劍術士專屬",
       "創傷連動"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-sm-bloodwind-plus.webp"
   },
   {
     "id": "acc-sm-flash-plus",
@@ -2193,7 +2255,8 @@
       "劍術士專屬",
       "冷卻重置"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-sm-flash-plus.webp"
   },
   {
     "id": "acc-sm-calm-plus",
@@ -2219,7 +2282,8 @@
       "劍術士專屬",
       "增傷強化"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-sm-calm-plus.webp"
   },
   {
     "id": "acc-kn-breakthrough-plus",
@@ -2349,7 +2413,8 @@
       "弓手專屬",
       "擊殺重置"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-ar-tracking-plus.webp"
   },
   {
     "id": "acc-ar-lethal-plus",
@@ -2375,7 +2440,8 @@
       "弓手專屬",
       "核心連招"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-ar-lethal-plus.webp"
   },
   {
     "id": "acc-ar-agile-plus",
@@ -2401,7 +2467,8 @@
       "弓手專屬",
       "疊層控場"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-ar-agile-plus.webp"
   },
   {
     "id": "acc-ar-anchor-plus",
@@ -2427,7 +2494,8 @@
       "弓手專屬",
       "射程增傷"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-ar-anchor-plus.webp"
   },
   {
     "id": "acc-cb-reverse-plus",
@@ -2453,7 +2521,8 @@
       "弩手專屬",
       "彈匣循環"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-cb-reverse-plus.webp"
   },
   {
     "id": "acc-cb-chain-plus",
@@ -2479,7 +2548,8 @@
       "弩手專屬",
       "暴擊連鎖"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-cb-chain-plus.webp"
   },
   {
     "id": "acc-cb-shock-plus",
@@ -2505,7 +2575,8 @@
       "弩手專屬",
       "觸電增暴"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-cb-shock-plus.webp"
   },
   {
     "id": "acc-cb-gunpowder-plus",
@@ -2531,7 +2602,8 @@
       "弩手專屬",
       "火傷增幅"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-cb-gunpowder-plus.webp"
   },
   {
     "id": "acc-lb-shatter-plus",
@@ -2557,7 +2629,8 @@
       "長弓兵專屬",
       "範圍易傷"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-lb-shatter-plus.webp"
   },
   {
     "id": "acc-lb-focus-plus",
@@ -2583,7 +2656,8 @@
       "長弓兵專屬",
       "蓄力狙擊"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-lb-focus-plus.webp"
   },
   {
     "id": "acc-lb-collapse-plus",
@@ -2609,7 +2683,8 @@
       "長弓兵專屬",
       "迎擊破防"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-lb-collapse-plus.webp"
   },
   {
     "id": "acc-lb-sonic-plus",
@@ -2635,7 +2710,8 @@
       "長弓兵專屬",
       "擊退衝擊波"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-lb-sonic-plus.webp"
   },
   {
     "id": "acc-lb-cyclone-plus",
@@ -2661,7 +2737,8 @@
       "長弓兵專屬",
       "聚怪控場"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-lb-cyclone-plus.webp"
   },
   {
     "id": "acc-mg-thunder-plus",
@@ -2687,7 +2764,8 @@
       "魔法師專屬",
       "落雷連擊"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-mg-thunder-plus.webp"
   },
   {
     "id": "acc-mg-rock-plus",
@@ -2713,7 +2791,8 @@
       "魔法師專屬",
       "自動飛岩"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-mg-rock-plus.webp"
   },
   {
     "id": "acc-mg-amp-plus",
@@ -2739,7 +2818,8 @@
       "魔法師專屬",
       "元素增傷"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-mg-amp-plus.webp"
   },
   {
     "id": "acc-fm-blueflame-plus",
@@ -2765,7 +2845,8 @@
       "火法專屬",
       "熱氣核爆"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-fm-blueflame-plus.webp"
   },
   {
     "id": "acc-fm-pillar-plus",
@@ -2791,7 +2872,8 @@
       "火法專屬",
       "連發斷招"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-fm-pillar-plus.webp"
   },
   {
     "id": "acc-fm-hotwind-plus",
@@ -2817,7 +2899,8 @@
       "火法專屬",
       "範圍持續"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-fm-hotwind-plus.webp"
   },
   {
     "id": "acc-fm-spark-plus",
@@ -2843,7 +2926,8 @@
       "火法專屬",
       "熱氣生成"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-fm-spark-plus.webp"
   },
   {
     "id": "acc-fm-ignite-plus",
@@ -2869,7 +2953,8 @@
       "火法專屬",
       "熱氣回流"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-fm-ignite-plus.webp"
   },
   {
     "id": "acc-im-icesword-plus",
@@ -2895,7 +2980,8 @@
       "冰法專屬",
       "核心主軸"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-im-icesword-plus.webp"
   },
   {
     "id": "acc-im-shard-plus",
@@ -2921,7 +3007,8 @@
       "冰法專屬",
       "護盾反傷"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-im-shard-plus.webp"
   },
   {
     "id": "acc-im-glacier-plus",
@@ -2947,7 +3034,8 @@
       "冰法專屬",
       "領域追加傷"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-im-glacier-plus.webp"
   },
   {
     "id": "acc-im-winter-plus",
@@ -2973,7 +3061,8 @@
       "冰法專屬",
       "領域秒傷"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-im-winter-plus.webp"
   },
   {
     "id": "acc-lm-thunderbolt-plus",
@@ -2999,7 +3088,8 @@
       "電法專屬",
       "單體爆發"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-lm-thunderbolt-plus.webp"
   },
   {
     "id": "acc-lm-field-plus",
@@ -3025,7 +3115,8 @@
       "電法專屬",
       "聚怪力場"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-lm-field-plus.webp"
   },
   {
     "id": "acc-lm-conduit-plus",
@@ -3051,7 +3142,8 @@
       "電法專屬",
       "弱化回魔"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-lm-conduit-plus.webp"
   },
   {
     "id": "acc-lm-arouse-plus",
@@ -3077,7 +3169,8 @@
       "電法專屬",
       "過載疊層"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-lm-arouse-plus.webp"
   },
   {
     "id": "acc-hl-pulse-plus",
@@ -3103,7 +3196,8 @@
       "治癒師專屬",
       "減CD穩定增傷"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-hl-pulse-plus.webp"
   },
   {
     "id": "acc-hl-shroud-plus",
@@ -3129,7 +3223,8 @@
       "治癒師專屬",
       "團隊減傷"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-hl-shroud-plus.webp"
   },
   {
     "id": "acc-pr-link-plus",
@@ -3155,7 +3250,8 @@
       "祭司專屬",
       "神聖力回流"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-pr-link-plus.webp"
   },
   {
     "id": "acc-pr-wing-plus",
@@ -3181,7 +3277,8 @@
       "祭司專屬",
       "群補法陣"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-pr-wing-plus.webp"
   },
   {
     "id": "acc-pr-judgement-plus",
@@ -3207,7 +3304,8 @@
       "祭司專屬",
       "破防追傷"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-pr-judgement-plus.webp"
   },
   {
     "id": "acc-pr-beam-plus",
@@ -3233,7 +3331,8 @@
       "祭司專屬",
       "直線貫穿"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-pr-beam-plus.webp"
   },
   {
     "id": "acc-mk-tsunami-plus",
@@ -3259,7 +3358,8 @@
       "修道士專屬",
       "主力增傷"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-mk-tsunami-plus.webp"
   },
   {
     "id": "acc-mk-quake-plus",
@@ -3285,7 +3385,8 @@
       "修道士專屬",
       "立即覺悟"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-mk-quake-plus.webp"
   },
   {
     "id": "acc-dm-madness-plus",
@@ -3312,7 +3413,8 @@
       "黃昏時刻無限",
       "必備核心"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-dm-madness-plus.webp"
   },
   {
     "id": "acc-dm-hell-plus",
@@ -3339,7 +3441,8 @@
       "單體高傷",
       "紋章持續傷"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-dm-hell-plus.webp"
   },
   {
     "id": "acc-dm-fallen-plus",
@@ -3365,7 +3468,8 @@
       "暗黑術士專屬",
       "聖域延長"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-dm-fallen-plus.webp"
   },
   {
     "id": "acc-dm-highpriest-plus",
@@ -3391,7 +3495,8 @@
       "暗黑術士專屬",
       "儀式加速增攻"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-dm-highpriest-plus.webp"
   },
   {
     "id": "acc-bd-variation-plus",
@@ -3417,7 +3522,8 @@
       "吟遊詩人專屬",
       "演奏雙判定"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-bd-variation-plus.webp"
   },
   {
     "id": "acc-bd-raid-plus",
@@ -3443,7 +3549,8 @@
       "吟遊詩人專屬",
       "循環減CD"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-bd-raid-plus.webp"
   },
   {
     "id": "acc-bd-mock-plus",
@@ -3469,7 +3576,8 @@
       "吟遊詩人專屬",
       "勝利演奏"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-bd-mock-plus.webp"
   },
   {
     "id": "acc-bd-wit-plus",
@@ -3495,7 +3603,8 @@
       "吟遊詩人專屬",
       "樂想反擊"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-bd-wit-plus.webp"
   },
   {
     "id": "acc-bd-deceive-plus",
@@ -3521,7 +3630,8 @@
       "吟遊詩人專屬",
       "倒地反制"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-bd-deceive-plus.webp"
   },
   {
     "id": "acc-dn-butterfly-plus",
@@ -3547,7 +3657,8 @@
       "舞者專屬",
       "追蹤蝴蝶"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-dn-butterfly-plus.webp"
   },
   {
     "id": "acc-dn-passion-plus",
@@ -3573,7 +3684,8 @@
       "舞者專屬",
       "持續傷續時"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-dn-passion-plus.webp"
   },
   {
     "id": "acc-dn-arrival-plus",
@@ -3599,7 +3711,8 @@
       "舞者專屬",
       "位移減CD"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-dn-arrival-plus.webp"
   },
   {
     "id": "acc-dn-refresh-plus",
@@ -3625,7 +3738,8 @@
       "舞者專屬",
       "攻速易傷"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-dn-refresh-plus.webp"
   },
   {
     "id": "acc-dn-applause-plus",
@@ -3651,7 +3765,8 @@
       "舞者專屬",
       "全隊追擊"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-dn-applause-plus.webp"
   },
   {
     "id": "acc-ms-resonance-plus",
@@ -3677,7 +3792,8 @@
       "樂師專屬",
       "8層疊傷"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-ms-resonance-plus.webp"
   },
   {
     "id": "acc-ms-ominous-plus",
@@ -3703,7 +3819,8 @@
       "樂師專屬",
       "技能變形"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-ms-ominous-plus.webp"
   },
   {
     "id": "acc-ms-duet-plus",
@@ -3729,7 +3846,8 @@
       "樂師專屬",
       "疊層上限"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-ms-duet-plus.webp"
   },
   {
     "id": "acc-ms-finale-plus",
@@ -3755,7 +3873,8 @@
       "樂師專屬",
       "單體弱化爆發"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-ms-finale-plus.webp"
   },
   {
     "id": "acc-rg-toxic-plus",
@@ -3781,7 +3900,8 @@
       "盜賊專屬",
       "中毒觸發"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-rg-toxic-plus.webp"
   },
   {
     "id": "acc-rg-throw-plus",
@@ -3807,7 +3927,8 @@
       "盜賊專屬",
       "暴擊減CD"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-rg-throw-plus.webp"
   },
   {
     "id": "acc-rg-cunning-plus",
@@ -3833,7 +3954,8 @@
       "盜賊專屬",
       "過載3階"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-rg-cunning-plus.webp"
   },
   {
     "id": "acc-rg-meticulous-plus",
@@ -3859,7 +3981,8 @@
       "盜賊專屬",
       "奇襲必暴"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-rg-meticulous-plus.webp"
   },
   {
     "id": "acc-ft-advance-plus",
@@ -3885,7 +4008,8 @@
       "格鬥家專屬",
       "突進連段"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-ft-advance-plus.webp"
   },
   {
     "id": "acc-ft-leap-plus",
@@ -3911,7 +4035,8 @@
       "格鬥家專屬",
       "遠距突踏"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-ft-leap-plus.webp"
   },
   {
     "id": "acc-ft-crush-plus",
@@ -3937,7 +4062,8 @@
       "格鬥家專屬",
       "單體追擊"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-ft-crush-plus.webp"
   },
   {
     "id": "acc-ft-powerhit-plus",
@@ -3963,7 +4089,8 @@
       "格鬥家專屬",
       "動作取消"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-ft-powerhit-plus.webp"
   },
   {
     "id": "acc-db-thousand-needles-plus",
@@ -3989,7 +4116,8 @@
       "雙刀客專屬",
       "極速連刺"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-db-thousand-needles-plus.webp"
   },
   {
     "id": "acc-db-lacerate-plus",
@@ -4015,7 +4143,8 @@
       "雙刀客專屬",
       "劍氣範圍"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-db-lacerate-plus.webp"
   },
   {
     "id": "acc-db-empower-plus",
@@ -4041,7 +4170,8 @@
       "雙刀客專屬",
       "主力增傷"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-db-empower-plus.webp"
   },
   {
     "id": "acc-db-gallop-plus",
@@ -4067,7 +4197,8 @@
       "雙刀客專屬",
       "冷卻重置"
     ],
-    "source": "S1 深淵／飾品傳說符文合成／神秘符文"
+    "source": "S1 深淵／飾品傳說符文合成／神秘符文",
+    "icon": "/images/runes/acc-db-gallop-plus.webp"
   },
   {
     "id": "thousand-swords",
@@ -4468,5 +4599,4089 @@
       "爆發徽章"
     ],
     "source": "韓服 S2 高階深淵與團本"
+  },
+  {
+    "id": "thunder-resound",
+    "name": "雷響的刻印",
+    "krName": "",
+    "icon": "/images/runes/thunder-resound.webp",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "強擊傷害增加20%。攻擊命中時，造成80260的持續傷害：觸電。（冷卻時間：10秒）",
+    "effect": "強擊傷害增加20%。攻擊命中時，造成80260的持續傷害：觸電。（冷卻時間：10秒）",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成／記憶中的符文"
+  },
+  {
+    "id": "viper-plus",
+    "name": "毒蛇的刻印+",
+    "krName": "",
+    "icon": "/images/runes/viper-plus.webp",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "連擊傷害增加20%。攻擊命中時，造成80260的持續傷害：中毒。（冷卻時間：10秒）",
+    "effect": "連擊傷害增加20%。攻擊命中時，造成80260的持續傷害：中毒。（冷卻時間：10秒）",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成／記憶中的符文"
+  },
+  {
+    "id": "executioner",
+    "name": "執行者的刻印",
+    "krName": "",
+    "icon": "/images/runes/executioner.webp",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "治癒量增加20%，對敵人造成的傷害增加10%。攻擊命中時，造成120164的持續傷害：審判。（冷卻時間：10秒）",
+    "effect": "治癒量增加20%，對敵人造成的傷害增加10%。攻擊命中時，造成120164的持續傷害：審判。（冷卻時間：10秒）",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成／記憶中的符文"
+  },
+  {
+    "id": "beast-plus",
+    "name": "野獸的刻印+",
+    "krName": "",
+    "icon": "/images/runes/beast-plus.webp",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "對敵人造成的傷害增加20%。攻擊命中時，造成80260的持續傷害：創傷。（冷卻時間：10秒）",
+    "effect": "對敵人造成的傷害增加20%。攻擊命中時，造成80260的持續傷害：創傷。（冷卻時間：10秒）",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成／記憶中的符文"
+  },
+  {
+    "id": "hermit-plus",
+    "name": "隱士的刻印+",
+    "krName": "",
+    "icon": "/images/runes/hermit-plus.webp",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "技能傷害增加30%。缺陷：冷卻時間恢復速度減少9%。",
+    "effect": "技能傷害增加30%。缺陷：冷卻時間恢復速度減少9%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成／記憶中的符文"
+  },
+  {
+    "id": "frost-wind-plus",
+    "name": "霜風的刻印+",
+    "krName": "",
+    "icon": "/images/runes/frost-wind-plus.webp",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加20%，施法與蓄力速度增加25%。",
+    "effect": "攻擊力增加20%，施法與蓄力速度增加25%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成／記憶中的符文"
+  },
+  {
+    "id": "destroyer-plus",
+    "name": "破壞者的刻印+",
+    "krName": "",
+    "icon": "/images/runes/destroyer-plus.webp",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加18%，無防備傷害增加48%。",
+    "effect": "攻擊力增加18%，無防備傷害增加48%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成／記憶中的符文"
+  },
+  {
+    "id": "sword-dance-plus",
+    "name": "劍舞的刻印+",
+    "krName": "",
+    "icon": "/images/runes/sword-dance-plus.webp",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "疊層：每次攻擊命中時，在10秒內攻擊力增加2%，暴擊機率增加1%。該效果最多可疊加10次，持續時間各層獨立計算。",
+    "effect": "疊層：每次攻擊命中時，在10秒內攻擊力增加2%，暴擊機率增加1%。該效果最多可疊加10次，持續時間各層獨立計算。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成／記憶中的符文"
+  },
+  {
+    "id": "countless-traces",
+    "name": "無數軌跡的刻印",
+    "krName": "",
+    "icon": "/images/runes/countless-traces.webp",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加17%，攻擊速度增加30%，基本攻擊的追擊機率增加30%。",
+    "effect": "攻擊力增加17%，攻擊速度增加30%，基本攻擊的追擊機率增加30%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成／記憶中的符文"
+  },
+  {
+    "id": "endless-cycle",
+    "name": "無盡循環的刻印",
+    "krName": "",
+    "icon": "/images/runes/endless-cycle.webp",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "計數：在恢復我方20次後，下次攻擊命中時在目標位置展開魔法陣，每0.5秒對9m範圍內的敵人造成4734的黑暗傷害，持續4.5秒。計數：在攻擊敵人20次後，下次恢復我方時在目標位置展開魔法陣，每0.5秒恢復9m範圍內我方109體力，持續4.5秒。計數效果每0.5秒只能獲得一次。",
+    "effect": "計數：在恢復我方20次後，下次攻擊命中時在目標位置展開魔法陣，每0.5秒對9m範圍內的敵人造成4734的黑暗傷害，持續4.5秒。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成／記憶中的符文"
+  },
+  {
+    "id": "hero-weapon",
+    "name": "英雄的刻印",
+    "krName": "",
+    "icon": "/images/runes/hero-weapon.webp",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力提升4.3%，連擊傷害、強擊傷害、連段傷害、技能傷害、暴擊傷害、多重打擊傷害各自增加4.3%。",
+    "effect": "攻擊力提升4.3%，連擊傷害、強擊傷害、連段傷害、技能傷害、暴擊傷害、多重打擊傷害各自增加4.3%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成／記憶中的符文"
+  },
+  {
+    "id": "tyrant-weapon",
+    "name": "暴君的刻印",
+    "krName": "",
+    "icon": "/images/runes/tyrant-weapon.webp",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "戰鬥中，每秒暴擊傷害增加3.5%。此效果最多可疊加10次。缺陷：暴擊命中時，失去1層效果疊加。戰鬥開始時，立即獲得10層疊加。",
+    "effect": "戰鬥中，每秒暴擊傷害增加3.5%。此效果最多可疊加10次。缺陷：暴擊命中時，失去1層效果疊加。戰鬥開始時，立即獲得10層疊加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成／記憶中的符文"
+  },
+  {
+    "id": "celestial-alignment",
+    "name": "天體排列的刻印",
+    "krName": "",
+    "icon": "/images/runes/celestial-alignment.webp",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "疊層：戰鬥時，獲得天體排列效果，每10秒攻擊力和對敵人造成的傷害增加3%。此效果最多可疊加6次。達到最大疊加時，每次攻擊時額外產生造成前一次攻擊20%傷害的追加攻擊，並在20秒後失去所有疊加。戰鬥開始時，立即獲得2疊加。",
+    "effect": "疊層：戰鬥時，獲得天體排列效果，每10秒攻擊力和對敵人造成的傷害增加3%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成／記憶中的符文"
+  },
+  {
+    "id": "last-mercy",
+    "name": "最後慈悲的刻印",
+    "krName": "",
+    "icon": "/images/runes/last-mercy.webp",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "攻擊力 +723",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加20%。攻擊剩餘體力在50%以下的敵人時，10秒期間攻擊力額外增加20%。",
+    "effect": "攻擊力增加20%。攻擊剩餘體力在50%以下的敵人時，10秒期間攻擊力額外增加20%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星武器",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說武器符文合成／記憶中的符文"
+  },
+  {
+    "id": "dawn-plus",
+    "name": "黎明的刻印+",
+    "krName": "",
+    "icon": "/images/runes/dawn-plus.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "疊層：每次使用技能時，攻擊力在10秒內增加3.5%。該效果最多可疊加6次，持續時間各層獨立計算。",
+    "effect": "疊層：每次使用技能時，攻擊力在10秒內增加3.5%。該效果最多可疊加6次，持續時間各層獨立計算。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "rock-watcher",
+    "name": "岩石監視者的刻印",
+    "krName": "",
+    "icon": "/images/runes/rock-watcher.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "計數：強擊7次命中時，6秒期間內攻擊力增加22%。",
+    "effect": "計數：強擊7次命中時，6秒期間內攻擊力增加22%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "martial-artist-plus",
+    "name": "武術家的刻印+",
+    "krName": "",
+    "icon": "/images/runes/martial-artist-plus.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加15%，絕招量條獲得量增加20%。",
+    "effect": "攻擊力增加15%，絕招量條獲得量增加20%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "wildfire-armor",
+    "name": "野火的刻印",
+    "krName": "",
+    "icon": "/images/runes/wildfire-armor.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊擁有持續傷害：灼傷的敵人時，暴擊機率在5秒內增加14%。（冷卻時間：3秒）",
+    "effect": "攻擊擁有持續傷害：灼傷的敵人時，暴擊機率在5秒內增加14%。（冷卻時間：3秒）",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "well-prepared",
+    "name": "準備萬全者的刻印",
+    "krName": "",
+    "icon": "/images/runes/well-prepared.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "使用快捷欄道具時，15秒期間對敵人造成的傷害增加20%。快捷欄的恢復藥水數量增加2個，繃帶數量增加2個。",
+    "effect": "使用快捷欄道具時，15秒期間對敵人造成的傷害增加20%。快捷欄的恢復藥水數量增加2個，繃帶數量增加2個。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "earth-rumble",
+    "name": "地鳴的刻印",
+    "krName": "",
+    "icon": "/images/runes/earth-rumble.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加8%。戰鬥開始時，攻擊力增加30%。增加的攻擊力每3秒減少2%。",
+    "effect": "攻擊力增加8%。戰鬥開始時，攻擊力增加30%。增加的攻擊力每3秒減少2%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "desperate-plus",
+    "name": "拚死的刻印+",
+    "krName": "",
+    "icon": "/images/runes/desperate-plus.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加10%。當體力減少至50%以下時，在20秒期間內攻擊力額外增加20%。（冷卻時間：15秒）",
+    "effect": "攻擊力增加10%。當體力減少至50%以下時，在20秒期間內攻擊力額外增加20%。（冷卻時間：15秒）",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "ruin-plus",
+    "name": "毀滅的刻印+",
+    "krName": "",
+    "icon": "/images/runes/ruin-plus.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "使用絕招時，20秒期間攻擊力增加25%。",
+    "effect": "使用絕招時，20秒期間攻擊力增加25%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "delicate-touch",
+    "name": "細膩手法的刻印",
+    "krName": "",
+    "icon": "/images/runes/delicate-touch.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "連擊傷害增加6%，攻擊力增加6%，追擊機率增加4%。徽章的覺醒效果啟用時，20秒內此符文增加的能力值變為兩倍。",
+    "effect": "連擊傷害增加6%，攻擊力增加6%，追擊機率增加4%。徽章的覺醒效果啟用時，20秒內此符文增加的能力值變為兩倍。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "sanctuary-plus",
+    "name": "聖域的刻印+",
+    "krName": "",
+    "icon": "/images/runes/sanctuary-plus.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "護盾類效果持續期間內攻擊力增加17%。使用恢復藥水或每經過30秒，會生成吸收3474傷害的護盾。",
+    "effect": "護盾類效果持續期間內攻擊力增加17%。使用恢復藥水或每經過30秒，會生成吸收3474傷害的護盾。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "ancient-guardian",
+    "name": "古代守護者的刻印",
+    "krName": "",
+    "icon": "/images/runes/ancient-guardian.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加23%。缺陷：移動速度減少8%。",
+    "effect": "攻擊力增加23%。缺陷：移動速度減少8%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "sun-armor",
+    "name": "太陽的刻印",
+    "krName": "",
+    "icon": "/images/runes/sun-armor.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "每3.5秒對自身周圍3m範圍內的敵人造成20065的傷害。",
+    "effect": "每3.5秒對自身周圍3m範圍內的敵人造成20065的傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "sweeping-wind",
+    "name": "橫掃之風的刻印",
+    "krName": "",
+    "icon": "/images/runes/sweeping-wind.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊命中時，在目標位置召喚龍捲風。召喚的龍捲風會將周圍5m範圍內的敵人向中央拉拽3秒，每0.5秒造成8567的傷害。（冷卻時間：10秒）",
+    "effect": "攻擊命中時，在目標位置召喚龍捲風。召喚的龍捲風會將周圍5m範圍內的敵人向中央拉拽3秒，每0.5秒造成8567的傷害。（冷卻時間：10秒）",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "collapsing-star",
+    "name": "坍縮之星的刻印",
+    "krName": "",
+    "icon": "/images/runes/collapsing-star.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "每當自身攻擊命中敵人時累積層數。累積3層時，消耗所有層數造成11497的傷害，並使自身攻擊力在10秒期間增加10%。此效果對每個目標每3秒只會發動一次。",
+    "effect": "每當自身攻擊命中敵人時累積層數。累積3層時，消耗所有層數造成11497的傷害，並使自身攻擊力在10秒期間增加10%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "assault-captain-plus",
+    "name": "突擊隊長的刻印+",
+    "krName": "",
+    "icon": "/images/runes/assault-captain-plus.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "挑釁敵人時，賦予弱化效果：防具破壞，在10秒期間內使受到的傷害增加10%，並在15秒期間內使自身攻擊力增加20%。防具破壞不會重複適用。",
+    "effect": "挑釁敵人時，賦予弱化效果：防具破壞，在10秒期間內使受到的傷害增加10%，並在15秒期間內使自身攻擊力增加20%。防具破壞不會重複適用。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "retribution-plus",
+    "name": "懲戒的刻印+",
+    "krName": "",
+    "icon": "/images/runes/retribution-plus.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加12%。與自己戰鬥中的敵人被擊殺時，恢復自身6123的體力。",
+    "effect": "攻擊力增加12%。與自己戰鬥中的敵人被擊殺時，恢復自身6123的體力。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "gemini-armor",
+    "name": "雙子星的刻印",
+    "krName": "",
+    "icon": "/images/runes/gemini-armor.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "發生疊層效果時，會額外再發生一次。施法與蓄力速度、技能使用速度增加7%。",
+    "effect": "發生疊層效果時，會額外再發生一次。施法與蓄力速度、技能使用速度增加7%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "dark-omen",
+    "name": "黑暗預兆的刻印",
+    "krName": "",
+    "icon": "/images/runes/dark-omen.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "疊層：使用絕招時，直到戰鬥結束攻擊力增加0.6%，暴擊機率增加0.6%，對敵人造成的傷害增加0.6%。此效果最多可疊加30次。",
+    "effect": "疊層：使用絕招時，直到戰鬥結束攻擊力增加0.6%，暴擊機率增加0.6%，對敵人造成的傷害增加0.6%。此效果最多可疊加30次。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "brawler-armor",
+    "name": "鬥士的刻印",
+    "krName": "",
+    "icon": "/images/runes/brawler-armor.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "自身周圍6m範圍內敵人數量越多，對敵人造成的傷害最少增加12%、最多增加16%。受到敵人的傷害最少減少8%、最多減少12%。敵人為3名時效果達到最大。",
+    "effect": "自身周圍6m範圍內敵人數量越多，對敵人造成的傷害最少增加12%、最多增加16%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "plunderer-armor",
+    "name": "掠奪者的刻印",
+    "krName": "",
+    "icon": "/images/runes/plunderer-armor.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "追擊命中時，體力恢復607。（冷卻時間：1秒）追擊機率增加10%。",
+    "effect": "追擊命中時，體力恢復607。（冷卻時間：1秒）追擊機率增加10%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "elemental-harmony",
+    "name": "元素調和的刻印",
+    "krName": "",
+    "icon": "/images/runes/elemental-harmony.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊命中時，向前方10m範圍內的敵人發射3種屬性的投射物，分別造成9468的火焰、寒氣、電氣屬性傷害。（冷卻時間：5秒）",
+    "effect": "攻擊命中時，向前方10m範圍內的敵人發射3種屬性的投射物，分別造成9468的火焰、寒氣、電氣屬性傷害。（冷卻時間：5秒）",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "approaching-death",
+    "name": "迫近死亡的刻印",
+    "krName": "",
+    "icon": "/images/runes/approaching-death.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "向敵人發射緩慢飛行的黑暗球體。黑暗球體飛行距離越遠，造成的傷害越高，最少造成32525傷害，在最大18m距離時造成70254傷害。（冷卻時間：10秒）",
+    "effect": "向敵人發射緩慢飛行的黑暗球體。黑暗球體飛行距離越遠，造成的傷害越高，最少造成32525傷害，在最大18m距離時造成70254傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "forgotten-sanctum",
+    "name": "被遺忘的聖所的刻印",
+    "krName": "",
+    "icon": "/images/runes/forgotten-sanctum.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "計數：技能或基本攻擊使用60次時，以火焰、閃電或冰霜之力包圍自身，在5秒期間內，每0.1秒向周圍2.5m範圍內亂射元素箭矢，對1.5m範圍造成3381的傷害。",
+    "effect": "計數：技能或基本攻擊使用60次時，以火焰、閃電或冰霜之力包圍自身，在5秒期間內，每0.1秒向周圍2.5m範圍內亂射元素箭矢，對1.5m範圍造成3381的傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "wind-arrow",
+    "name": "風之箭的刻印",
+    "krName": "",
+    "icon": "/images/runes/wind-arrow.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "移動10m後，下次攻擊時向目標發射風之箭，造成28632的傷害，並在10秒期間使移動速度增加20%。此效果每10秒最多發動2次。",
+    "effect": "移動10m後，下次攻擊時向目標發射風之箭，造成28632的傷害，並在10秒期間使移動速度增加20%。此效果每10秒最多發動2次。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "hunter-armor",
+    "name": "獵人的刻印",
+    "krName": "",
+    "icon": "/images/runes/hunter-armor.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "對敵人造成的傷害增加10%。攻擊時，若目標體力在80%以上或30%以下，10秒期間對敵人造成的傷害增加15%。",
+    "effect": "對敵人造成的傷害增加10%。攻擊時，若目標體力在80%以上或30%以下，10秒期間對敵人造成的傷害增加15%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "wedge-armor",
+    "name": "楔子的刻印",
+    "krName": "",
+    "icon": "/images/runes/wedge-armor.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊時，對目標造成57264的傷害。此外，當目標處於無防備狀態時，對目標施加弱化效果：防具破壞，在10秒期間內使其受到的傷害增加10%。（冷卻時間：10秒）防具破壞不會重複適用。",
+    "effect": "攻擊時，對目標造成57264的傷害。此外，當目標處於無防備狀態時，對目標施加弱化效果：防具破壞，在10秒期間內使其受到的傷害增加10%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "pouring-flame",
+    "name": "傾瀉烈焰的刻印",
+    "krName": "",
+    "icon": "/images/runes/pouring-flame.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "強擊傷害增加5%。攻擊命中時，在目標位置召喚火焰。召喚出的火焰會在8秒內每1秒對周圍3m範圍內的敵人造成4283的傷害。（冷卻時間：8秒）",
+    "effect": "強擊傷害增加5%。攻擊命中時，在目標位置召喚火焰。召喚出的火焰會在8秒內每1秒對周圍3m範圍內的敵人造成4283的傷害。（冷卻時間：8秒）",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄；畫面中固定數值為錄製當下角色面板顯示。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "spell-knot",
+    "name": "咒文繩結的刻印",
+    "krName": "",
+    "icon": "/images/runes/spell-knot.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加24%。絕招量條獲得量減少15%。",
+    "effect": "攻擊力增加24%。絕招量條獲得量減少15%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "basic-technique",
+    "name": "基本技的刻印",
+    "krName": "",
+    "icon": "/images/runes/basic-technique.webp",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "防禦力 +310",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊力增加15%。",
+    "effect": "攻擊力增加15%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星防具",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說防具符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-sm-fierce-plus",
+    "name": "猛烈的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-sm-fierce-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "劍術士主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更劍術士的看破技能。看破成功時，一定時間內劍術士對敵人造成追加傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更劍術士的看破技能。看破成功時，一定時間內劍術士對敵人造成追加傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（劍術士主動技能：5）。",
+    "recommendedClassIds": [
+      "swordmaster"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "劍術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-sm-pierce-plus",
+    "name": "貫通的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-sm-pierce-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "劍術士主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更劍術士的鋼楔技能。使用鋼楔或秘劍：鋼楔1次後，可以使用造成範圍傷害的快劍。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更劍術士的鋼楔技能。使用鋼楔或秘劍：鋼楔1次後，可以使用造成範圍傷害的快劍。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（劍術士主動技能：1）。",
+    "recommendedClassIds": [
+      "swordmaster"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "劍術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-sm-oppress-plus",
+    "name": "壓迫的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-sm-oppress-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "劍術士主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更劍術士的鞘擊技能。鞘擊或秘劍：鞘擊技能的攻擊強化為影響敵人周圍的範圍傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更劍術士的鞘擊技能。鞘擊或秘劍：鞘擊技能的攻擊強化為影響敵人周圍的範圍傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（劍術士主動技能：2）。",
+    "recommendedClassIds": [
+      "swordmaster"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "劍術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-sm-dancer-plus",
+    "name": "舞者的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-sm-dancer-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "劍術士主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更劍術士的疾風斬技能。每次使用疾風斬與秘劍：疾風斬時，根據是否處於集中狀態，技能使用速度會更快。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更劍術士的疾風斬技能。每次使用疾風斬與秘劍：疾風斬時，根據是否處於集中狀態，技能使用速度會更快。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（劍術士主動技能：3）。",
+    "recommendedClassIds": [
+      "swordmaster"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "劍術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-wr-dominance-plus",
+    "name": "霸氣的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-wr-dominance-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "戰士主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更戰士的戰場怒吼技能。怒吼傷害大幅增加，下一次使用的技能傷害量僅限1次大幅增強。使用技能時，鬥志提升效果會消失。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更戰士的戰場怒吼技能。怒吼傷害大幅增加，下一次使用的技能傷害量僅限1次大幅增強。使用技能時，鬥志提升效果會消失。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（戰士主動技能：5）。",
+    "recommendedClassIds": [
+      "warrior"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "戰士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-wr-slash-strike-plus",
+    "name": "斬擊的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-wr-slash-strike-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "戰士主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更戰士的劍刃重擊技能。總是快速攻擊周圍圓形範圍內的敵人，並額外使其陷入持續傷害：灼傷狀態。依命中的敵人數量，傷害量會增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更戰士的劍刃重擊技能。總是快速攻擊周圍圓形範圍內的敵人，並額外使其陷入持續傷害：灼傷狀態。依命中的敵人數量，傷害量會增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（戰士主動技能：2）。",
+    "recommendedClassIds": [
+      "warrior"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "戰士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-wr-onslaught-plus",
+    "name": "猛攻的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-wr-onslaught-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "戰士主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更戰士的連續斬技能。在格擋狀態下，技能將轉化為制壓，對敵人發動猛烈的連續攻擊，並短暫增加攻擊力。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更戰士的連續斬技能。在格擋狀態下，技能將轉化為制壓，對敵人發動猛烈的連續攻擊，並短暫增加攻擊力。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（戰士主動技能：1）。",
+    "recommendedClassIds": [
+      "warrior"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "戰士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-gs-wrath-plus",
+    "name": "憤怒的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-gs-wrath-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "大劍戰士主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更大劍戰士的跺腳和肩撞技能。使用肩撞時，戰鬥節奏上升。跺腳的話會追加破防傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更大劍戰士的跺腳和肩撞技能。使用肩撞時，戰鬥節奏上升。跺腳的話會追加破防傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（大劍戰士主動技能：3）。",
+    "recommendedClassIds": [
+      "greatsword"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "大劍戰士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-gs-critical-plus",
+    "name": "會心的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-gs-critical-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "大劍戰士主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更大劍戰士的大劍術技能。使用大劍術時，根據蓄力階段獲得增加的暴擊機率，敵人體力低於一定比例時，暴擊機率加倍。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更大劍戰士的大劍術技能。使用大劍術時，根據蓄力階段獲得增加的暴擊機率，敵人體力低於一定比例時，暴擊機率加倍。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（大劍戰士主動技能：5）。",
+    "recommendedClassIds": [
+      "greatsword"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "大劍戰士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-gs-berserker-plus",
+    "name": "狂戰士的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-gs-berserker-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "大劍戰士主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更大劍戰士的大劍術技能。當戰鬥節奏為0時，可使用生機爆發，獲得多項能力值加成、恢復戰鬥節奏，並獲得強化效果：猛攻。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更大劍戰士的大劍術技能。當戰鬥節奏為0時，可使用生機爆發，獲得多項能力值加成、恢復戰鬥節奏，並獲得強化效果：猛攻。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（大劍戰士主動技能：5）。",
+    "recommendedClassIds": [
+      "greatsword"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "大劍戰士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-gs-elastic-plus",
+    "name": "彈力的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-gs-elastic-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "大劍戰士主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更大劍戰士的劈斬技能。可以進行技能蓄力造成更大傷害。使用劈斬時，根據蓄力階段獲得彈力效果。使用劈斬以外的蓄力技能時，消耗彈力效果來增加蓄力階段。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更大劍戰士的劈斬技能。可以進行技能蓄力造成更大傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（大劍戰士主動技能：4）。",
+    "recommendedClassIds": [
+      "greatsword"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "大劍戰士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-gs-sever-plus",
+    "name": "截斷的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-gs-sever-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "大劍戰士主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更大劍戰士的迴旋斬技能。技能的冷卻時間與傷害量增加，且最大疊層數增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更大劍戰士的迴旋斬技能。技能的冷卻時間與傷害量增加，且最大疊層數增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（大劍戰士主動技能：1）。",
+    "recommendedClassIds": [
+      "greatsword"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "大劍戰士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-ar-escape-plus",
+    "name": "脫身的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-ar-escape-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "弓手主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更弓手的脫離步技能。即使在破防狀態下也能使用脫離步，並解除自身的破防狀態。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更弓手的脫離步技能。即使在破防狀態下也能使用脫離步，並解除自身的破防狀態。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（弓手主動技能：5）。",
+    "recommendedClassIds": [
+      "archer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "弓手專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-ar-falcon-plus",
+    "name": "隼的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-ar-falcon-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "弓手主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更弓手的鷹式射擊技能。若對帶有鷹式射擊弱化效果的目標觸發風勢的跳彈效果，但附近沒有其他敵人，跳彈的箭矢將折返並再次攻擊該目標。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更弓手的鷹式射擊技能。若對帶有鷹式射擊弱化效果的目標觸發風勢的跳彈效果，但附近沒有其他敵人，跳彈的箭矢將折返並再次攻擊該目標。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（弓手主動技能：4）。",
+    "recommendedClassIds": [
+      "archer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "弓手專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-ar-sweep-plus",
+    "name": "席捲的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-ar-sweep-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "弓手主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更弓手的強力射擊技能。將風生成至最大值，並在短時間內增加對敵人造成的傷害。冷卻時間增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更弓手的強力射擊技能。將風生成至最大值，並在短時間內增加對敵人造成的傷害。冷卻時間增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（弓手主動技能：2）。",
+    "recommendedClassIds": [
+      "archer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "弓手專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-ar-nimble-plus",
+    "name": "靈巧的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-ar-nimble-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "弓手主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更弓手的側步技能。使用側步技能時，獲得要害迴避和移動速度增加效果。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更弓手的側步技能。使用側步技能時，獲得要害迴避和移動速度增加效果。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（弓手主動技能：3）。",
+    "recommendedClassIds": [
+      "archer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "弓手專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-lb-swallow-plus",
+    "name": "飛燕的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-lb-swallow-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "長弓兵主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更長弓兵的尋心者技能。蓄力動作消失使技能快速使用，命中時造成持續傷害：創傷。使用技能時發動狙擊術。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更長弓兵的尋心者技能。蓄力動作消失使技能快速使用，命中時造成持續傷害：創傷。使用技能時發動狙擊術。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（長弓兵主動技能：3）。",
+    "recommendedClassIds": [
+      "longbow"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "長弓兵專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-lb-internal-injury-plus",
+    "name": "內傷的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-lb-internal-injury-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "長弓兵主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更長弓兵的破殼者技能。技能攻擊時追加造成持續傷害：創傷的弱化效果：內傷效果。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更長弓兵的破殼者技能。技能攻擊時追加造成持續傷害：創傷的弱化效果：內傷效果。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（長弓兵主動技能：1）。",
+    "recommendedClassIds": [
+      "longbow"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "長弓兵專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-lb-tenacious-plus",
+    "name": "頑強的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-lb-tenacious-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "長弓兵主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更長弓兵的翼之刺技能。投槍支援攻擊以目標為中心落下3次，總傷害量小幅增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更長弓兵的翼之刺技能。投槍支援攻擊以目標為中心落下3次，總傷害量小幅增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（長弓兵主動技能：2）。",
+    "recommendedClassIds": [
+      "longbow"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "長弓兵專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-cb-rift-plus",
+    "name": "裂隙的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-cb-rift-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "弩手主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將弩手的震撼爆裂技能替換為空尖射擊。發動額外行動時，額外發射更強力的爆炸型弩箭。不再裝填強化弩箭彈匣。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "將弩手的震撼爆裂技能替換為空尖射擊。發動額外行動時，額外發射更強力的爆炸型弩箭。不再裝填強化弩箭彈匣。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（弩手主動技能：2）。",
+    "recommendedClassIds": [
+      "crossbow"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "弩手專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-cb-disrupt-plus",
+    "name": "干擾的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-cb-disrupt-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "弩手主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更弩手的滑步技能。向前方廣範圍發射擴散弩箭，對多數敵人造成更大傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更弩手的滑步技能。向前方廣範圍發射擴散弩箭，對多數敵人造成更大傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（弩手主動技能：3）。",
+    "recommendedClassIds": [
+      "crossbow"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "弩手專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-cb-scatter-plus",
+    "name": "散彈的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-cb-scatter-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "弩手主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更弩手的擴散弩箭技能。獲得大量絕招量條並造成強力傷害，但技能會進入冷卻。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更弩手的擴散弩箭技能。獲得大量絕招量條並造成強力傷害，但技能會進入冷卻。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（弩手主動技能：5）。",
+    "recommendedClassIds": [
+      "crossbow"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "弩手專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-cb-current-plus",
+    "name": "電流的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-cb-current-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "弩手主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更弩手的擴散弩箭技能。有34%機率過載，可在不消耗強化弩箭彈匣的情況下，使用對周圍敵人造成持續傷害：觸電的雷霆擴散弩箭。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更弩手的擴散弩箭技能。有34%機率過載，可在不消耗強化弩箭彈匣的情況下，使用對周圍敵人造成持續傷害：觸電的雷霆擴散弩箭。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（弩手主動技能：5）。",
+    "recommendedClassIds": [
+      "crossbow"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "弩手專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-mg-frost-spike-plus",
+    "name": "霜刺的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-mg-frost-spike-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "魔法師主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更魔法師的冰晶匕首技能。召喚的冰之碎片數量增加到十二個，召喚後立即向目標連續發射冰之碎片。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更魔法師的冰晶匕首技能。召喚的冰之碎片數量增加到十二個，召喚後立即向目標連續發射冰之碎片。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（魔法師主動技能：3）。",
+    "recommendedClassIds": [
+      "mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "魔法師專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-mg-thunder-clap-plus",
+    "name": "雷鳴的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-mg-thunder-clap-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "魔法師主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將魔法師的雷電技能替換為雷霆。召喚雷雲，在一定時間內持續對範圍內的敵人降下雷擊。變更為過載技能，傷害量和攻擊次數增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "將魔法師的雷電技能替換為雷霆。召喚雷雲，在一定時間內持續對範圍內的敵人降下雷擊。變更為過載技能，傷害量和攻擊次數增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（魔法師主動技能：1）。",
+    "recommendedClassIds": [
+      "mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "魔法師專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-mg-blink-plus",
+    "name": "閃爍的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-mg-blink-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "魔法師主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更魔法師的魔力風暴技能。瞬間移動到目標位置，以猛烈的魔力風暴對周圍敵人造成範圍傷害，同時立即恢復一定量的魔力並獲得魔力護甲。再次施放技能時，引發魔力護甲爆炸，對周圍敵人造成範圍傷害，並立即向後方移動。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更魔法師的魔力風暴技能。瞬間移動到目標位置，以猛烈的魔力風暴對周圍敵人造成範圍傷害，同時立即恢復一定量的魔力並獲得魔力護甲。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（魔法師主動技能：5）。",
+    "recommendedClassIds": [
+      "mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "魔法師專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-mg-meteor-plus",
+    "name": "隕石的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-mg-meteor-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "魔法師主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將魔法師的火焰球技能替換為流星打擊。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "將魔法師的火焰球技能替換為流星打擊。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（魔法師主動技能：2）。",
+    "recommendedClassIds": [
+      "mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "魔法師專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-mg-landslide-plus",
+    "name": "山崩的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-mg-landslide-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "魔法師主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更魔法師的念動力技能。將大量岩石碎片連續射向目標造成傷害，並在一定時間內提高對敵人造成的元素傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更魔法師的念動力技能。將大量岩石碎片連續射向目標造成傷害，並在一定時間內提高對敵人造成的元素傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（魔法師主動技能：4）。",
+    "recommendedClassIds": [
+      "mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "魔法師專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-im-crystal-plus",
+    "name": "水晶的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-im-crystal-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "冰霜術士主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更冰霜術士的水晶之刃技能。使用水晶之刃時，命中受持續傷害：冰凍影響的對象時暴擊機率增加，暴擊命中時對其套用持續傷害：冰凍。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更冰霜術士的水晶之刃技能。使用水晶之刃時，命中受持續傷害：冰凍影響的對象時暴擊機率增加，暴擊命中時對其套用持續傷害：冰凍。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（冰霜術士主動技能：1）。",
+    "recommendedClassIds": [
+      "ice-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "冰霜術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-im-aurora-plus",
+    "name": "極光的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-im-aurora-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "冰霜術士主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將冰霜術士的霜凍法球技能替換為霜凍天球。引爆霜凍球體造成範圍傷害，並製造冰幕保護隊友。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "將冰霜術士的霜凍法球技能替換為霜凍天球。引爆霜凍球體造成範圍傷害，並製造冰幕保護隊友。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（冰霜術士主動技能：5）。",
+    "recommendedClassIds": [
+      "ice-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "冰霜術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-im-icicle-plus",
+    "name": "冰柱的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-im-icicle-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "冰霜術士主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更冰霜術士的冰棘技能。體力降至一定以下時，自動發動冰棘且不消耗資源和冷卻時間。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更冰霜術士的冰棘技能。體力降至一定以下時，自動發動冰棘且不消耗資源和冷卻時間。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（冰霜術士主動技能：3）。",
+    "recommendedClassIds": [
+      "ice-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "冰霜術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-im-north-wind-plus",
+    "name": "北風的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-im-north-wind-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "冰霜術士主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更冰霜術士的冰川裂刃技能。冰川裂刃的技能使用速度和可使用次數增加，冷卻時間減少。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更冰霜術士的冰川裂刃技能。冰川裂刃的技能使用速度和可使用次數增加，冷卻時間減少。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（冰霜術士主動技能：2）。",
+    "recommendedClassIds": [
+      "ice-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "冰霜術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-fm-firepower-plus",
+    "name": "火力的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-fm-firepower-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "火焰術士主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更火焰術士的烈焰火炮技能。熱氣在50以上時，消耗5點熱氣，以強化形態施放。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更火焰術士的烈焰火炮技能。熱氣在50以上時，消耗5點熱氣，以強化形態施放。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（火焰術士主動技能：3）。",
+    "recommendedClassIds": [
+      "fire-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "火焰術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-fm-eruption-plus",
+    "name": "噴發的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-fm-eruption-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "火焰術士主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更火焰術士的閃燃技能。技能啟動期間，每消耗30點熱氣，技能持續時間增加1秒。持續時間增加時會額外釋放火焰波動，且追加火焰波動不受持續時間增加量影響，只會發生1次。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更火焰術士的閃燃技能。技能啟動期間，每消耗30點熱氣，技能持續時間增加1秒。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（火焰術士主動技能：4）。",
+    "recommendedClassIds": [
+      "fire-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "火焰術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-fm-ash-plus",
+    "name": "灰燼的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-fm-ash-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "火焰術士主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將火焰術士的爆炸技能替換為交叉火力。不立即引爆周圍的火焰，而是將其凝聚成火球形態向目標發射。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "將火焰術士的爆炸技能替換為交叉火力。不立即引爆周圍的火焰，而是將其凝聚成火球形態向目標發射。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（火焰術士主動技能：5）。",
+    "recommendedClassIds": [
+      "fire-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "火焰術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-lm-thunderbolt-alt-plus",
+    "name": "雷霆的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-lm-thunderbolt-alt-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "電擊術士主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更電擊術士的落雷技能。蓄力階段減少，雷電的數量增加。此外，雷電集中於單一目標時的威力小幅減少。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更電擊術士的落雷技能。蓄力階段減少，雷電的數量增加。此外，雷電集中於單一目標時的威力小幅減少。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（電擊術士主動技能：1）。",
+    "recommendedClassIds": [
+      "lightning-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "電擊術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-lm-flash-light-plus",
+    "name": "閃光的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-lm-flash-light-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "電擊術士主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更電擊術士的電磁風暴技能。超越狀態的電磁風暴於平時也可使用，但需要少量的精神集中。電磁風暴的最大疊層數增加1。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更電擊術士的電磁風暴技能。超越狀態的電磁風暴於平時也可使用，但需要少量的精神集中。電磁風暴的最大疊層數增加1。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（電擊術士主動技能：2）。",
+    "recommendedClassIds": [
+      "lightning-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "電擊術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-lm-discharge-plus",
+    "name": "放電的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-lm-discharge-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "電擊術士主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "使電擊術士的過載技能產生變化。過載持續期間，會向周圍敵人放出閃電束造成週期性傷害。依過載效果的疊加數，閃電束的數量與威力會增加，但作為交換，增加其他技能傷害量的效果將會消失。此外，將破壞的閃光技能替換為可對周圍造成範圍傷害的閃電風暴。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%",
+    "effect": "使電擊術士的過載技能產生變化。過載持續期間，會向周圍敵人放出閃電束造成週期性傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（電擊術士主動技能：5）。",
+    "recommendedClassIds": [
+      "lightning-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "電擊術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-lm-veil-plus",
+    "name": "帷幕的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-lm-veil-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "電擊術士主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更電擊術士的電漿披風技能。效果持續期間，技能追擊機率與要害迴避機率增加，要害迴避時會釋放閃電波，對周圍敵人造成傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更電擊術士的電漿披風技能。效果持續期間，技能追擊機率與要害迴避機率增加，要害迴避時會釋放閃電波，對周圍敵人造成傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（電擊術士主動技能：4）。",
+    "recommendedClassIds": [
+      "lightning-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "電擊術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-hl-vow-plus",
+    "name": "誓約的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-hl-vow-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "治癒師主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更治癒師的生命連結技能。根據連結對象是敵人還是隊友，給予持續恢復效果並增加移動速度，或造成持續傷害並減少移動速度。此外，與隊友連結時產生的光之波動威力增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量母階段增加1.5%。",
+    "effect": "變更治癒師的生命連結技能。根據連結對象是敵人還是隊友，給予持續恢復效果並增加移動速度，或造成持續傷害並減少移動速度。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（治癒師主動技能：1）。",
+    "recommendedClassIds": [
+      "healer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "治癒師專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-hl-bloom-plus",
+    "name": "開花的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-hl-bloom-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "治癒師主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更治癒師的召喚光靈技能。使用技能時，將依指定機率重置生命脈動技能的冷卻時間，並使生命脈動與防護的威力短暫增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更治癒師的召喚光靈技能。使用技能時，將依指定機率重置生命脈動技能的冷卻時間，並使生命脈動與防護的威力短暫增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（治癒師主動技能：1）。",
+    "recommendedClassIds": [
+      "healer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "治癒師專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-hl-wave-plus",
+    "name": "波浪的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-hl-wave-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "治癒師主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更治癒師的生命脈動技能。最大疊層數增加，對更多隊友和敵人目標分別給予治療或傷害。此外，透過生命脈動傳遞生命連結效果時，賦予周圍隊友的強化效果威力提升。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更治癒師的生命脈動技能。最大疊層數增加，對更多隊友和敵人目標分別給予治療或傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（治癒師主動技能：3）。",
+    "recommendedClassIds": [
+      "healer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "治癒師專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-hl-suppression-plus",
+    "name": "壓抑的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-hl-suppression-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "治癒師主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更治癒師的幻痛技能。凝聚生命力的魔力球體在敵人和隊友之間移動，引發多次爆炸。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更治癒師的幻痛技能。凝聚生命力的魔力球體在敵人和隊友之間移動，引發多次爆炸。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（治癒師主動技能：2）。",
+    "recommendedClassIds": [
+      "healer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "治癒師專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-hl-halo-ring-plus",
+    "name": "光輪的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-hl-halo-ring-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "治癒師主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更治癒師的防護技能。使用技能時，將擴散圓形波動，對周圍廣大範圍的對象造成傷害或進行恢復，並賦予護盾與弱化效果：衰弱。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更治癒師的防護技能。使用技能時，將擴散圓形波動，對周圍廣大範圍的對象造成傷害或進行恢復，並賦予護盾與弱化效果：衰弱。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（治癒師主動技能：4）。",
+    "recommendedClassIds": [
+      "healer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "治癒師專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-hl-halo-glow-plus",
+    "name": "光暈的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-hl-halo-glow-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "治癒師主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更治癒師的召喚輝光技能。在治癒師和以生命連結連結的目標位置召喚支援戰鬥的光之結晶，持續一定時間。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更治癒師的召喚輝光技能。在治癒師和以生命連結連結的目標位置召喚支援戰鬥的光之結晶，持續一定時間。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（治癒師主動技能：5）。",
+    "recommendedClassIds": [
+      "healer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "治癒師專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-pr-wheel-plus",
+    "name": "車輪的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-pr-wheel-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "祭司主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更祭司的凱爾特十字技能。凱爾特十字攻擊成功時，符號的移動速度變慢，持續時間增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更祭司的凱爾特十字技能。凱爾特十字攻擊成功時，符號的移動速度變慢，持續時間增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（祭司主動技能：3）。",
+    "recommendedClassIds": [
+      "priest"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "祭司專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-pr-sacrifice-plus",
+    "name": "犧牲的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-pr-sacrifice-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "祭司主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更祭司的聖域技能。消耗雙倍體力，製造提供雙倍神聖力持續恢復效果和更強力恢復效果的強化聖域。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更祭司的聖域技能。消耗雙倍體力，製造提供雙倍神聖力持續恢復效果和更強力恢復效果的強化聖域。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（祭司主動技能：4）。",
+    "recommendedClassIds": [
+      "priest"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "祭司專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-pr-crusade-plus",
+    "name": "聖戰的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-pr-crusade-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "祭司主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更祭司的聖域技能。在聖域內時，祭司所有消耗神聖力技能的傷害量增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更祭司的聖域技能。在聖域內時，祭司所有消耗神聖力技能的傷害量增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（祭司主動技能：4）。",
+    "recommendedClassIds": [
+      "priest"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "祭司專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-pr-blessing-plus",
+    "name": "祝福的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-pr-blessing-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "祭司主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更祭司的召喚連結者技能。當連結者連接到隊友目標時，自己與連結對象對敵人造成的傷害會大幅增加。此外，追加攻擊效果變更為造成範圍傷害，且發動機率增加為100%，但發動週期增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更祭司的召喚連結者技能。當連結者連接到隊友目標時，自己與連結對象對敵人造成的傷害會大幅增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（祭司主動技能：1）。",
+    "recommendedClassIds": [
+      "priest"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "祭司專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-mk-radiance-plus",
+    "name": "光輝的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-mk-radiance-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "修道士主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更修道士的化身技能。冷卻時間與持續時間大幅減少，化身啟動時，修道士身上會迸發強烈的光芒，對周圍所有敵人造成傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更修道士的化身技能。冷卻時間與持續時間大幅減少，化身啟動時，修道士身上會迸發強烈的光芒，對周圍所有敵人造成傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（修道士主動技能：5）。",
+    "recommendedClassIds": [
+      "monk"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "修道士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-mk-consecrate-plus",
+    "name": "祝聖的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-mk-consecrate-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "修道士主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更修道士的化身技能。化身效果持續期間恢復力增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更修道士的化身技能。化身效果持續期間恢復力增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（修道士主動技能：5）。",
+    "recommendedClassIds": [
+      "monk"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "修道士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-mk-karma-fire-plus",
+    "name": "業火的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-mk-karma-fire-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "修道士主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將修道士的治癒技能替換為業火。消耗所有神聖力對目標造成傷害並恢復周圍隊友。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "將修道士的治癒技能替換為業火。消耗所有神聖力對目標造成傷害並恢復周圍隊友。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（修道士主動技能：4）。",
+    "recommendedClassIds": [
+      "monk"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "修道士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-mk-purify-plus",
+    "name": "淨化的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-mk-purify-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "修道士主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更修道士的守護陣技能。製造護盾時，解除隊友的所有屬性持續傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更修道士的守護陣技能。製造護盾時，解除隊友的所有屬性持續傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（修道士主動技能：3）。",
+    "recommendedClassIds": [
+      "monk"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "修道士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-mk-causality-plus",
+    "name": "因果的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-mk-causality-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "修道士主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更修道士的奔襲技能。啟動的真言越多，連擊次數越多。此外，奔襲會改為也視為基本攻擊，並受到攻擊速度影響。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更修道士的奔襲技能。啟動的真言越多，連擊次數越多。此外，奔襲會改為也視為基本攻擊，並受到攻擊速度影響。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（修道士主動技能：1）。",
+    "recommendedClassIds": [
+      "monk"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "修道士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-mk-retribution-plus",
+    "name": "報應的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-mk-retribution-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "修道士主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更修道士的霹靂擊技能。同時啟動力量、光、淨化真言時，可在10秒內使用一次霹靂掌。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更修道士的霹靂擊技能。同時啟動力量、光、淨化真言時，可在10秒內使用一次霹靂掌。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（修道士主動技能：2）。",
+    "recommendedClassIds": [
+      "monk"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "修道士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-dm-bind-plus",
+    "name": "束縛的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-dm-bind-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "暗黑術士主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更暗黑術士的黑暗之握技能。對範圍內所有敵人套用效果，且距離中心越近，造成的傷害越高。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更暗黑術士的黑暗之握技能。對範圍內所有敵人套用效果，且距離中心越近，造成的傷害越高。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（暗黑術士主動技能：2）。",
+    "recommendedClassIds": [
+      "dark-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "暗黑術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-dm-extract-plus",
+    "name": "榨取的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-dm-extract-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "暗黑術士主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更暗黑術士的生命力吸收技能。暗黑術士剩餘體力越少，威力越增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更暗黑術士的生命力吸收技能。暗黑術士剩餘體力越少，威力越增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（暗黑術士主動技能：1）。",
+    "recommendedClassIds": [
+      "dark-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "暗黑術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-dm-restraint-plus",
+    "name": "節制的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-dm-restraint-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "暗黑術士主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更暗黑術士的生命力吸收技能。冷卻時間與傷害量大幅增加，侵蝕減少效果消失。處於附身狀態下施放時，體力恢復量不再增加，但傷害量大幅增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更暗黑術士的生命力吸收技能。冷卻時間與傷害量大幅增加，侵蝕減少效果消失。處於附身狀態下施放時，體力恢復量不再增加，但傷害量大幅增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（暗黑術士主動技能：1）。",
+    "recommendedClassIds": [
+      "dark-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "暗黑術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-dm-abyss-plus",
+    "name": "深淵的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-dm-abyss-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "暗黑術士主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更暗黑術士的黑色長槍技能。於附身狀態下，將消耗部分剩餘體力，變化為造成龐大傷害的深淵之槍。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更暗黑術士的黑色長槍技能。於附身狀態下，將消耗部分剩餘體力，變化為造成龐大傷害的深淵之槍。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（暗黑術士主動技能：3）。",
+    "recommendedClassIds": [
+      "dark-mage"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "暗黑術士專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-bd-improv-plus",
+    "name": "即興的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-bd-improv-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "吟遊詩人主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更吟遊詩人的吟遊詩歌技能。沒有想起的樂想時，以不協調的變奏演奏對周圍所有敵人造成強力傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更吟遊詩人的吟遊詩歌技能。沒有想起的樂想時，以不協調的變奏演奏對周圍所有敵人造成強力傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（吟遊詩人主動技能：4）。",
+    "recommendedClassIds": [
+      "bard"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "吟遊詩人專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-bd-ecstasy-plus",
+    "name": "忘我的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-bd-ecstasy-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "吟遊詩人主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更吟遊詩人的吟遊詩歌技能。使用戰鬥交響曲或想起樂想時，有低機率獲得終極樂想。獲得終極樂想時，可演奏一次傳說的舞曲。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更吟遊詩人的吟遊詩歌技能。使用戰鬥交響曲或想起樂想時，有低機率獲得終極樂想。獲得終極樂想時，可演奏一次傳說的舞曲。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（吟遊詩人主動技能：4）。",
+    "recommendedClassIds": [
+      "bard"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "吟遊詩人專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-bd-chord-plus",
+    "name": "和弦的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-bd-chord-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "吟遊詩人主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更吟遊詩人的三連音技能。根據想起的樂想演奏三首曲子之一來獲得額外效果。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更吟遊詩人的三連音技能。根據想起的樂想演奏三首曲子之一來獲得額外效果。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（吟遊詩人主動技能：3）。",
+    "recommendedClassIds": [
+      "bard"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "吟遊詩人專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-ms-tuning-plus",
+    "name": "調律的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-ms-tuning-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "樂師主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更樂師的演奏：琶音技能。使用技能時，氛圍依指定機率增加，依氛圍增加的量，於一定時間內強化技巧技能的威力。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更樂師的演奏：琶音技能。使用技能時，氛圍依指定機率增加，依氛圍增加的量，於一定時間內強化技巧技能的威力。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（樂師主動技能：1）。",
+    "recommendedClassIds": [
+      "musician"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "樂師專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-ms-allegro-plus",
+    "name": "速奏的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-ms-allegro-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "樂師主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更樂師的技巧：漸強技能。使用技巧：漸強時，演奏技能的冷卻時間減少。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更樂師的技巧：漸強技能。使用技巧：漸強時，演奏技能的冷卻時間減少。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（樂師主動技能：4）。",
+    "recommendedClassIds": [
+      "musician"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "樂師專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-ms-philanthropy-plus",
+    "name": "博愛的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-ms-philanthropy-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "樂師主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更樂師的演奏：小夜曲技能。魅惑前方所有敵人。以漸強強化時威力大幅增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更樂師的演奏：小夜曲技能。魅惑前方所有敵人。以漸強強化時威力大幅增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（樂師主動技能：2）。",
+    "recommendedClassIds": [
+      "musician"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "樂師專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-ms-charm-plus",
+    "name": "魅惑的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-ms-charm-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "樂師主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更樂師的演奏：小夜曲技能。變更為單一目標技能，將為對象賦予弱化效果：餘韻，使其每次受到樂師攻擊時都受到追加傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更樂師的演奏：小夜曲技能。變更為單一目標技能，將為對象賦予弱化效果：餘韻，使其每次受到樂師攻擊時都受到追加傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（樂師主動技能：2）。",
+    "recommendedClassIds": [
+      "musician"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "樂師專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-dn-footstep-plus",
+    "name": "腳步的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-dn-footstep-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "舞者主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更舞者的前進步技能。進入熱情狀態時，可使用1次造成更強範圍傷害的強化：前進步。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更舞者的前進步技能。進入熱情狀態時，可使用1次造成更強範圍傷害的強化：前進步。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（舞者主動技能：3）。",
+    "recommendedClassIds": [
+      "dancer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "舞者專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-dn-switch-plus",
+    "name": "轉換的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-dn-switch-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "舞者主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更舞者的右轉步技能。使用右轉步技能時，依目前靈感狀態套用持續傷害：灼傷或持續傷害：冰凍，並切換狀態。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更舞者的右轉步技能。使用右轉步技能時，依目前靈感狀態套用持續傷害：灼傷或持續傷害：冰凍，並切換狀態。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（舞者主動技能：1）。",
+    "recommendedClassIds": [
+      "dancer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "舞者專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-dn-concise-plus",
+    "name": "簡潔的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-dn-concise-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "舞者主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更舞者的旋轉步技能。使用旋轉步後，下一個技能造成的傷害增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更舞者的旋轉步技能。使用旋轉步後，下一個技能造成的傷害增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（舞者主動技能：4）。",
+    "recommendedClassIds": [
+      "dancer"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "舞者專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-rg-blast-plus",
+    "name": "爆炸的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-rg-blast-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "盜賊主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更盜賊的奇襲技能。透過奇襲發動毒爆時，對目標施加持續傷害：中毒後引發毒性爆炸，對周圍大範圍的敵人也造成傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更盜賊的奇襲技能。透過奇襲發動毒爆時，對目標施加持續傷害：中毒後引發毒性爆炸，對周圍大範圍的敵人也造成傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（盜賊主動技能：3）。",
+    "recommendedClassIds": [
+      "rogue"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "盜賊專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-rg-inject-plus",
+    "name": "注入的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-rg-inject-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "盜賊主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更盜賊的隱身技能。一定時間內，毒爆造成的傷害增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更盜賊的隱身技能。一定時間內，毒爆造成的傷害增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（盜賊主動技能：5）。",
+    "recommendedClassIds": [
+      "rogue"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "盜賊專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-rg-twilight-plus",
+    "name": "暮色的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-rg-twilight-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "盜賊主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更盜賊的隱身技能。使用隱身技能時，除隱身技能以外的其他技能冷卻時間減少。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更盜賊的隱身技能。使用隱身技能時，除隱身技能以外的其他技能冷卻時間減少。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（盜賊主動技能：5）。",
+    "recommendedClassIds": [
+      "rogue"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "盜賊專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-rg-poison-mist-plus",
+    "name": "毒霧的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-rg-poison-mist-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "盜賊主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更盜賊的毒陷阱技能。毒霧在一定時間內跟隨自身移動，對範圍內的敵人造成持續傷害：中毒。在毒霧範圍內時，自身的要害迴避增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更盜賊的毒陷阱技能。毒霧在一定時間內跟隨自身移動，對範圍內的敵人造成持續傷害：中毒。在毒霧範圍內時，自身的要害迴避增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（盜賊主動技能：4）。",
+    "recommendedClassIds": [
+      "rogue"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "盜賊專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-db-haste-plus",
+    "name": "速行的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-db-haste-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "雙刀客主動技能：4",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更雙刀客的怒號疾風、狂嘯風暴技能。使用技能期間，除絕招外的主動技能冷卻時間恢復速度加快。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更雙刀客的怒號疾風、狂嘯風暴技能。使用技能期間，除絕招外的主動技能冷卻時間恢復速度加快。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（雙刀客主動技能：4）。",
+    "recommendedClassIds": [
+      "dual-blade"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "雙刀客專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-db-whirlwind-plus",
+    "name": "旋風的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-db-whirlwind-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "雙刀客主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "將雙刀客的螺旋突襲技能替換為3960颶風。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "將雙刀客的螺旋突襲技能替換為3960颶風。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（雙刀客主動技能：3）。 詳情頁標題為「旋風+」，底部使用率欄位顯示「漩渦的刻印+」。",
+    "recommendedClassIds": [
+      "dual-blade"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "雙刀客專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-db-basic-plus",
+    "name": "基本的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-db-basic-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "雙刀客主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更雙刀客的旋轉突襲、螺旋突襲技能。移動效果消失，旋轉突襲、螺旋突襲傷害判定視為基本攻擊。旋轉突襲冷卻時間增加。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更雙刀客的旋轉突襲、螺旋突襲技能。移動效果消失，旋轉突襲、螺旋突襲傷害判定視為基本攻擊。旋轉突襲冷卻時間增加。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（雙刀客主動技能：3）。",
+    "recommendedClassIds": [
+      "dual-blade"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "雙刀客專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-ft-burst-plus",
+    "name": "爆發力的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-ft-burst-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "格鬥家主動技能：3",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更格鬥家的後退步技能。以後退步對敵人造成傷害時，敵人的移動速度減慢。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更格鬥家的後退步技能。以後退步對敵人造成傷害時，敵人的移動速度減慢。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（格鬥家主動技能：3）。",
+    "recommendedClassIds": [
+      "fighter"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "格鬥家專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-ft-weakpoint-plus",
+    "name": "弱點的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-ft-weakpoint-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "格鬥家主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更格鬥家的蓄力拳技能。蓄力動作消失，迎擊時留下弱化效果：弱點暴露。對被賦予弱點暴露的敵人造成的下1次連段技能會無視部分防禦力並增加暴擊機率。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%",
+    "effect": "變更格鬥家的蓄力拳技能。蓄力動作消失，迎擊時留下弱化效果：弱點暴露。對被賦予弱點暴露的敵人造成的下1次連段技能會無視部分防禦力並增加暴擊機率。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（格鬥家主動技能：1）。",
+    "recommendedClassIds": [
+      "fighter"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "格鬥家專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-ft-ram-plus",
+    "name": "衝撞的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-ft-ram-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "格鬥家主動技能：1",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更格鬥家的蓄力拳技能。將擊中的敵人擊飛遠處，被擊飛的敵人撞擊地點周圍的敵人受到範圍傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更格鬥家的蓄力拳技能。將擊中的敵人擊飛遠處，被擊飛的敵人撞擊地點周圍的敵人受到範圍傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（格鬥家主動技能：1）。",
+    "recommendedClassIds": [
+      "fighter"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "格鬥家專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-ft-hotblood-plus",
+    "name": "熱血的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-ft-hotblood-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "格鬥家主動技能：5",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更格鬥家的空翻踢技能。將腳上蓄積的火焰之力以劍刃形態釋放，對前方敵人造成範圍傷害。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更格鬥家的空翻踢技能。將腳上蓄積的火焰之力以劍刃形態釋放，對前方敵人造成範圍傷害。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（格鬥家主動技能：5）。",
+    "recommendedClassIds": [
+      "fighter"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "格鬥家專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "acc-db-full-moon-plus",
+    "name": "滿月的刻印+",
+    "krName": "",
+    "icon": "/images/runes/acc-db-full-moon-plus.webp",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "skillSlot": "雙刀客主動技能：2",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "變更雙刀客的雙重新月、新月昇技能。對被破防的敵人使用時，雙重新月冷卻時間立即歸零。冷卻時間減少效果每隔一定時間只能發動一次。",
+    "transcendNote": "超越刻印時，對敵人造成的最終傷害量每階段增加1.5%。",
+    "effect": "變更雙刀客的雙重新月、新月昇技能。對被破防的敵人使用時，雙重新月冷卻時間立即歸零。冷卻時間減少效果每隔一定時間只能發動一次。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄（雙刀客主動技能：2）。",
+    "recommendedClassIds": [
+      "dual-blade"
+    ],
+    "tags": [
+      "S1飾品",
+      "8星傳說",
+      "雙刀客專屬"
+    ],
+    "source": "S1 深淵／飾品傳說符文合成／記憶中的符文"
+  },
+  {
+    "id": "guiding-light",
+    "name": "引導之光的刻印",
+    "krName": "",
+    "icon": "/images/runes/guiding-light.webp",
+    "slot": "emblem",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "使用絕招時，對自身與周圍15m內的隊友賦予15秒期間攻擊力增加8%的效果。恢復隊友時，15秒期間自身攻擊力增加20%。",
+    "effect": "使用絕招時，對自身與周圍15m內的隊友賦予15秒期間攻擊力增加8%的效果。恢復隊友時，15秒期間自身攻擊力增加20%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星徽章",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說徽章符文合成／記憶中的符文"
+  },
+  {
+    "id": "dancing-sword",
+    "name": "飛舞之劍的刻印",
+    "krName": "",
+    "icon": "/images/runes/dancing-sword.webp",
+    "slot": "emblem",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊時以50%機率覺醒，在35秒期間內攻擊力增加55%，攻擊速度增加20%，基本攻擊的追擊機率增加20%。（冷卻時間：90秒）常駐效果：攻擊速度增加24%，基本攻擊追擊機率增加24%。",
+    "effect": "攻擊時以50%機率覺醒，在35秒期間內攻擊力增加55%，攻擊速度增加20%，基本攻擊的追擊機率增加20%。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星徽章",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說徽章符文合成／記憶中的符文"
+  },
+  {
+    "id": "cracked-earth",
+    "name": "龜裂之地的刻印",
+    "krName": "",
+    "icon": "/images/runes/cracked-earth.webp",
+    "slot": "emblem",
+    "rarity": "legendary",
+    "stars": 8,
+    "baseStat": "追加體力 +756",
+    "serverStatus": "tw_live",
+    "season": "S1",
+    "officialEffect": "攻擊時以50%機率覺醒，在35秒期間內追擊機率增加30%，追擊命中時下次攻擊會發生造成前一次攻擊18%傷害的追加攻擊。（冷卻時間：90秒）常駐效果：追擊機率增加12%。",
+    "effect": "攻擊時以50%機率覺醒，在35秒期間內追擊機率增加30%，追擊命中時下次攻擊會發生造成前一次攻擊18%傷害的追加攻擊。",
+    "triggerNote": "台服 ★8 記憶中的符文圖鑑實測收錄。",
+    "recommendedClassIds": [
+      "warrior",
+      "greatsword",
+      "swordmaster",
+      "archer",
+      "crossbow",
+      "longbow",
+      "mage",
+      "fire-mage",
+      "ice-mage",
+      "lightning-mage",
+      "healer",
+      "priest",
+      "monk",
+      "dark-mage",
+      "bard",
+      "dancer",
+      "musician",
+      "rogue",
+      "fighter",
+      "dual-blade"
+    ],
+    "tags": [
+      "S1傳說",
+      "8星徽章",
+      "台服實測"
+    ],
+    "source": "S1 深淵／8星傳說徽章符文合成／記憶中的符文"
   }
 ]

@@ -26,3 +26,6 @@ pnpm-debug.log*
 # local livestream thumbnail working files
 stream-bg-*.jpg
 stream-thumbnail-*.png
+
+# raw screen recordings and extracted keyframes
+raw/

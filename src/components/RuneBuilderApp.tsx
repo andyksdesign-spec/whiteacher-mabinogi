@@ -448,9 +448,11 @@ export default function RuneBuilderApp({ runes, classes }: RuneBuilderAppProps) 
                       </div>
                       <h3 className="mt-1.5 flex flex-wrap items-baseline gap-2 text-lg font-bold text-[var(--ink-primary)]">
                         <span>{rune.name}</span>
-                        <span className="font-sans text-xs font-normal text-[var(--ink-muted)]">
-                          {rune.krName}
-                        </span>
+                        {rune.krName && (
+                          <span className="font-sans text-xs font-normal text-[var(--ink-muted)]">
+                            {rune.krName}
+                          </span>
+                        )}
                         {rune.baseStat && (
                           <span className="rounded-md bg-[var(--bg-subtle)] px-2 py-0.5 font-mono text-[11px] font-semibold text-[var(--brand-emerald)]">
                             {rune.baseStat}
@@ -596,10 +598,15 @@ export default function RuneBuilderApp({ runes, classes }: RuneBuilderAppProps) 
                       </span>
                       {rune ? (
                         <span className="block truncate text-sm font-bold text-[var(--ink-primary)]">
-                          {rune.name}{' '}
-                          <span className="font-normal text-xs text-[var(--ink-muted)]">
-                            ({rune.krName})
-                          </span>
+                          {rune.name}
+                          {rune.krName && (
+                            <>
+                              {' '}
+                              <span className="font-normal text-xs text-[var(--ink-muted)]">
+                                ({rune.krName})
+                              </span>
+                            </>
+                          )}
                         </span>
                       ) : (
                         <button

@@ -185,9 +185,11 @@ const slotLabels = {
                 </div>
                 <h3 class="mt-1 flex flex-wrap items-baseline gap-2 text-base font-bold text-[var(--ink-primary)]">
                   <span>{rune.name}</span>
-                  <span class="font-sans text-xs font-normal text-[var(--ink-muted)]">
-                    {rune.krName}
-                  </span>
+                  {rune.krName && (
+                    <span class="font-sans text-xs font-normal text-[var(--ink-muted)]">
+                      {rune.krName}
+                    </span>
+                  )}
                   {rune.baseStat && (
                     <span class="rounded bg-[var(--bg-subtle)] px-1.5 py-0.5 font-mono text-[11px] font-semibold text-[var(--brand-emerald)]">
                       {rune.baseStat}

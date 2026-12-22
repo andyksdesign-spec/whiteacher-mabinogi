@@ -42,11 +42,11 @@ const searchIndex: SearchIndexItem[] = [
   })),
   ...runesCol.map((r) => ({
     id: r.data.id,
-    title: `${r.data.name} (${r.data.krName})`,
+    title: r.data.krName ? `${r.data.name} (${r.data.krName})` : r.data.name,
     subtitle: r.data.effect,
     type: 'rune' as const,
     href: `/runes?slot=${r.data.slot}`,
-    keywords: `${r.data.name} ${r.data.krName} ${r.data.tags.join(' ')} ${r.data.effect}`,
+    keywords: `${r.data.name} ${r.data.krName} ${r.data.tags.join(' ')} ${r.data.effect}`.trim(),
     serverStatus: r.data.serverStatus,
   })),
   ...guidesCol.map((g) => ({
