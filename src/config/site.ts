@@ -27,7 +27,7 @@ export const SITE_CONFIG = {
 
   // 外部社群與投稿連結（集中於此處一鍵更新）
   links: {
-    discord: 'https://discord.gg/your-invite-link',
+    discord: 'https://discord.com/invite/JZgRvyDYbS',
     errorReport: 'https://forms.gle/your-error-report-form',
     mmlSubmit: 'https://forms.gle/your-mml-submit-form',
     officialSite: 'https://tw.nexon.com/mabinogimobile/home/',
